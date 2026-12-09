@@ -1,0 +1,21 @@
+# Sustitución de argumentos
+
+Varias funciones de MOS admiten la «sustitución de argumentos».  Esto incluye la forma en que el sistema gestiona [los alias](System-Variables.md#command-aliases), [las teclas de acceso rápido](System-Variables.md#hotkeys), [la carga y ejecución de archivos con determinadas extensiones](System-Variables.md#file-type-variables), y [la ejecución de archivos Obey](Star-Commands.md#obey).
+
+MOS utiliza la sustitución de argumentos como una forma de insertar argumentos en un nuevo comando.  Básicamente, se define una cadena de origen que incluye marcadores de posición para los argumentos que se van a insertar.  Cuando se ejecuta el comando, el sistema sustituirá estos marcadores por los argumentos reales que se hayan pasado al comando.
+
+Antes de MOS 3, el único comando que admitía la sustitución de argumentos era el [`Hotkey` comando](Star-Commands.md#hotkey).  Solo admitía un único tipo de marcador de sustitución en la cadena de comando dada, con el formato `%s`, que insertaba toda la línea de entrada actual en ese punto. Esto ha cambiado en MOS 3, donde el sistema admite ahora una forma más flexible de sustitución de argumentos.
+
+A partir de MOS 3, la sustitución de argumentos se realiza utilizando el carácter `%` seguido de un número del 0 al 9 para especificar qué argumento se debe insertar.  Estos argumentos se toman del comando original.  Por ejemplo, `%0` se sustituirá por el primer argumento del comando, `%1` se sustituirá por el segundo argumento, y así sucesivamente.  Si deseas incluir el carácter literal `%` en el comando, puedes escaparlo utilizando `%%`. También puedes utilizar `%*<n>` para insertar en el comando todos los argumentos a partir de un argumento concreto.  Por ejemplo, `%*2` insertará todos los argumentos a partir del segundo.  Por motivos de compatibilidad con versiones anteriores, `%s` sigue siendo compatible y es equivalente a `%*0`.
+
+Los argumentos pueden encerrarse entre comillas dobles `"` para permitir argumentos que contengan espacios.
+
+Los argumentos también pueden utilizarse varias veces en la cadena de comando.  Por ejemplo, el comando `*set Alias$DoubleEcho echo %0 %0` creará un alias de comando llamado `DoubleEcho` que mostrará el primer argumento dos veces, por lo que al ejecutar el comando `*DoubleEcho hello` se obtendría el resultado `hello hello`.
+
+Los alias de comando, incluidos los de tipo «cargar/ejecutar archivo», añadirán automáticamente cualquier argumento que se encuentre más allá del último argumento utilizado al final del comando resultante.
+
+Crear un alias de comando con el nombre de un comando ya existente te permite sobrescribir dicho comando, modificando su funcionamiento.  El comando original seguirá pudiendo utilizarse anteponiéndole el carácter `%`, ya que anteponer `%` a un comando hace que se omita la resolución del alias.  Un ejemplo en el que podría ser conveniente hacerlo es configurar el comando `Dir` para que muestre el directorio por defecto en formato largo, en lugar de en formato corto. Esto se puede lograr con `*set Alias$Dir %dir -l %0`.  Si se omite aquí el carácter `%` antes del comando `dir`, el sistema intentará llamar al alias de forma recursiva y se producirá un error `Too deep`.
+
+Anteponer el carácter `%` a los alias para omitir su resolución puede resultar útil en archivos de script, ya que ayuda a garantizar que se está utilizando definitivamente el comando original, en lugar de un alias que otro script pueda haber configurado.
+
+El sistema de sustitución de argumentos de MOS 3 está disponible para su uso por parte de los programas a través de la llamada a la API [`mos_substituteargs`](./API.md#0x35-mos_substituteargs). Aunque se utiliza habitualmente para construir comandos, también puede emplearse para otros fines.  En esencia, la sustitución de argumentos es un sencillo sistema de sustitución de texto y puede utilizarse para cualquier fin en el que sea necesario insertar texto en una cadena.  Toma una cadena de plantilla, una cadena separada para los argumentos y un buffer en el que escribir la cadena resultante, en la que los marcadores de posición de la cadena de plantilla se han sustituido por subcadenas extraídas de los argumentos.
