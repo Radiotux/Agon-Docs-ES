@@ -1,0 +1,2571 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="Enhanced-Audio-API.html">
+      
+      
+        <link rel="next" href="Buffered-Commands-API.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>API de mapas de bits y sprites - Community Agon Platform documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#mapas-de-bits" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Community Agon Platform documentation" class="md-header__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Community Agon Platform documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              API de mapas de bits y sprites
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="lime"  aria-label="Switch to your system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to your system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Community Agon Platform documentation" class="md-nav__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    Community Agon Platform documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome & getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Welcome & getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Empieza por aquí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FAQ.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preguntas frecuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Theory-of-operation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teoría de funcionamiento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MOS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Star-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Línea de comandos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/C-Functions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funciones de C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Executables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formato ejecutable
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Modules.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/System-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Argument-Substitution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sustitución de argumentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Keyboard.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entrada desde el teclado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VDP
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VDP
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../VDP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDU-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos principales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Screen-Modes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modos de pantalla
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="PLOT-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos PLOT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="System-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Enhanced-Audio-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de mapas de bits y sprites
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="Bitmaps-API.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de mapas de bits y sprites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mapas-de-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mapas de bits
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mapas de bits">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#select-bitmap-8bit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 0, n: Seleccionar mapa de bits n
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-1-w-h-b1-b2-bn-cargar-datos-de-mapa-de-bits-en-color-en-el-mapa-de-bits-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 1, w; h; b1, b2 ... bn: Cargar datos de mapa de bits en color en el mapa de bits actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-1-n-0-0-capturar-datos-de-pantalla-en-el-mapa-de-bits-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 1, n, 0, 0;: Capturar datos de pantalla en el mapa de bits n *
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-2-w-h-col1-col2-crear-un-mapa-de-bits-rectangular-de-color-solido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 2, w; h; col1; col2;: Crear un mapa de bits rectangular de color sólido
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-20-bufferid-seleccionar-un-mapa-de-bits-utilizando-un-identificador-de-buffer-de-16-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;20, bufferId;: Seleccionar un mapa de bits utilizando un identificador de buffer de 16 bits *
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-21-w-h-format-crear-un-mapa-de-bits-a-partir-del-buffer-seleccionado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;21, w; h; format: Crear un mapa de bits a partir del buffer seleccionado *
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-21-bitmapid-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;21, bitmapId; 0;
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sprites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sprites
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sprites">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-4-n-seleccionar-el-sprite-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 4, n: Seleccionar el sprite n
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-5-borrar-fotogramas-del-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 5: Borrar fotogramas del sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-6-n-anadir-el-mapa-de-bits-n-como-fotograma-al-sprite-actual-donde-el-id-del-buffer-del-mapa-de-bits-es-64000n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 6, n: Añadir el mapa de bits n como fotograma al sprite actual (donde el ID del buffer del mapa de bits es 64000+n)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-7-n-activar-n-sprites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 7, n: Activar n sprites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-8-seleccionar-el-siguiente-fotograma-del-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 8: Seleccionar el siguiente fotograma del sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-9-seleccionar-el-fotograma-anterior-del-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 9: Seleccionar el fotograma anterior del sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-10-n-seleccionar-el-enesimo-fotograma-del-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 10, n: Seleccionar el enésimo fotograma del sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-11-mostrar-el-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 11: Mostrar el sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-12-ocultar-el-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 12: Ocultar el sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-13-x-y-mover-el-sprite-actual-a-la-posicion-de-pixeles-x-y" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 13, x; y;: Mover el sprite actual a la posición de píxeles x, y
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-14-x-y-mueve-el-sprite-actual-x-y-pixeles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 14, x; y;: Mueve el sprite actual x y píxeles
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-15-actualizar-los-sprites-en-la-gpu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 15: Actualizar los sprites en la GPU
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-16-restablecer-mapas-de-bits-y-sprites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 16: Restablecer mapas de bits y sprites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-17-restablecer-sprites-solo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 17: Restablecer sprites (solo)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-18-n-establecer-el-modo-de-pintura-gcol-del-sprite-actual-en-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 18, n: Establecer el modo de pintura GCOL del sprite actual en n **
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-19-establece-el-sprite-como-sprite-de-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 19: Establece el sprite como sprite de hardware ***
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-20-establece-el-sprite-como-sprite-de-software" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 20: Establece el sprite como sprite de software ***
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-21-n-sustituye-el-fotograma-actualmente-seleccionado-del-sprite-actual-por-el-mapa-de-bits-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 21, n; Sustituye el fotograma actualmente seleccionado del sprite actual por el mapa de bits n ***
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-26-n-anade-el-mapa-de-bits-n-como-fotograma-al-sprite-actual-utilizando-un-identificador-de-buffer-de-16-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;26, n;: Añade el mapa de bits n como fotograma al sprite actual utilizando un identificador de buffer de 16 bits
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-35-n-sustituye-el-fotograma-actualmente-seleccionado-del-sprite-actual-por-el-mapa-de-bits-n-utilizando-un-identificador-de-buffer-de-16-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;35, n;: Sustituye el fotograma actualmente seleccionado del sprite actual por el mapa de bits n utilizando un identificador de buffer de 16 bits ***
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notas-sobre-los-sprites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notas sobre los sprites
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Notas sobre los sprites">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#limitaciones-de-los-sprites-de-software" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limitaciones de los sprites de software
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#limitaciones-de-los-sprites-de-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limitaciones de los sprites de hardware
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cursor-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cursor del ratón
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cursor del ratón">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mouse-cursor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;40, hotX, hotY: Configurar un nuevo cursor del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Buffered-Commands-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de comandos almacenados en buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Context-Management-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Copper-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de Copper Effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Font-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de fuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Tile-Engine.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tile Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDP-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables VDP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BBC-BASIC-for-Agon.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BBC Basic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GPIO.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPIO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Updating-Firmware.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actualización del Firmware
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional resources
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Additional resources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../External-Documentation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentación externa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Third-Party-Projects.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyectos de terceros
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mapas-de-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mapas de bits
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mapas de bits">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#select-bitmap-8bit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 0, n: Seleccionar mapa de bits n
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-1-w-h-b1-b2-bn-cargar-datos-de-mapa-de-bits-en-color-en-el-mapa-de-bits-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 1, w; h; b1, b2 ... bn: Cargar datos de mapa de bits en color en el mapa de bits actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-1-n-0-0-capturar-datos-de-pantalla-en-el-mapa-de-bits-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 1, n, 0, 0;: Capturar datos de pantalla en el mapa de bits n *
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-2-w-h-col1-col2-crear-un-mapa-de-bits-rectangular-de-color-solido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 2, w; h; col1; col2;: Crear un mapa de bits rectangular de color sólido
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-20-bufferid-seleccionar-un-mapa-de-bits-utilizando-un-identificador-de-buffer-de-16-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;20, bufferId;: Seleccionar un mapa de bits utilizando un identificador de buffer de 16 bits *
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-21-w-h-format-crear-un-mapa-de-bits-a-partir-del-buffer-seleccionado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;21, w; h; format: Crear un mapa de bits a partir del buffer seleccionado *
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-21-bitmapid-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;21, bitmapId; 0;
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sprites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sprites
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sprites">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-4-n-seleccionar-el-sprite-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 4, n: Seleccionar el sprite n
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-5-borrar-fotogramas-del-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 5: Borrar fotogramas del sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-6-n-anadir-el-mapa-de-bits-n-como-fotograma-al-sprite-actual-donde-el-id-del-buffer-del-mapa-de-bits-es-64000n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 6, n: Añadir el mapa de bits n como fotograma al sprite actual (donde el ID del buffer del mapa de bits es 64000+n)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-7-n-activar-n-sprites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 7, n: Activar n sprites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-8-seleccionar-el-siguiente-fotograma-del-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 8: Seleccionar el siguiente fotograma del sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-9-seleccionar-el-fotograma-anterior-del-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 9: Seleccionar el fotograma anterior del sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-10-n-seleccionar-el-enesimo-fotograma-del-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 10, n: Seleccionar el enésimo fotograma del sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-11-mostrar-el-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 11: Mostrar el sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-12-ocultar-el-sprite-actual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 12: Ocultar el sprite actual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-13-x-y-mover-el-sprite-actual-a-la-posicion-de-pixeles-x-y" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 13, x; y;: Mover el sprite actual a la posición de píxeles x, y
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-14-x-y-mueve-el-sprite-actual-x-y-pixeles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 14, x; y;: Mueve el sprite actual x y píxeles
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-15-actualizar-los-sprites-en-la-gpu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 15: Actualizar los sprites en la GPU
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-16-restablecer-mapas-de-bits-y-sprites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 16: Restablecer mapas de bits y sprites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-17-restablecer-sprites-solo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 17: Restablecer sprites (solo)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-18-n-establecer-el-modo-de-pintura-gcol-del-sprite-actual-en-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 18, n: Establecer el modo de pintura GCOL del sprite actual en n **
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-19-establece-el-sprite-como-sprite-de-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 19: Establece el sprite como sprite de hardware ***
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-20-establece-el-sprite-como-sprite-de-software" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 20: Establece el sprite como sprite de software ***
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-21-n-sustituye-el-fotograma-actualmente-seleccionado-del-sprite-actual-por-el-mapa-de-bits-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, 21, n; Sustituye el fotograma actualmente seleccionado del sprite actual por el mapa de bits n ***
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-26-n-anade-el-mapa-de-bits-n-como-fotograma-al-sprite-actual-utilizando-un-identificador-de-buffer-de-16-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;26, n;: Añade el mapa de bits n como fotograma al sprite actual utilizando un identificador de buffer de 16 bits
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-27-35-n-sustituye-el-fotograma-actualmente-seleccionado-del-sprite-actual-por-el-mapa-de-bits-n-utilizando-un-identificador-de-buffer-de-16-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;35, n;: Sustituye el fotograma actualmente seleccionado del sprite actual por el mapa de bits n utilizando un identificador de buffer de 16 bits ***
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notas-sobre-los-sprites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notas sobre los sprites
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Notas sobre los sprites">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#limitaciones-de-los-sprites-de-software" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limitaciones de los sprites de software
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#limitaciones-de-los-sprites-de-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limitaciones de los sprites de hardware
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cursor-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cursor del ratón
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cursor del ratón">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mouse-cursor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 27, &amp;40, hotX, hotY: Configurar un nuevo cursor del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/AgonPlatform/agon-docs/edit/main/docs/vdp/Bitmaps-API.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="vdu-23-27-mapas-de-bits-sprites-y-cursor-del-raton">VDU 23, 27: Mapas de bits, sprites y cursor del ratón</h1>
+<p>VDU 23, 27 está reservado para las funciones de mapas de bits, sprites y cursor del ratón.</p>
+<p>A partir de la versión 1.04 del VDP, el sistema de mapas de bits está integrado con la <a href="Buffered-Commands-API.html">API de comandos en búfer</a>.  Los datos de los mapas de bits se almacenan en buffers y pueden manipularse mediante la API de comandos en búfer del VDP.</p>
+<h2 id="mapas-de-bits">Mapas de bits</h2>
+<p>El sistema de mapas de bits que tenemos en el Agon utiliza comandos inspirados en el sistema Graphics eXtension ROM (GXR) de Acorn.  Se cometieron algunos errores en la interpretación original de los comandos GXR, por lo que, hasta el lanzamiento de la versión 2.2.0 del VDP de Console8, no era posible utilizar en el Agon código escrito para GXR.</p>
+<p>En realidad, Acorn solo disponía de dos comandos VDU para lo que denominaba «sprites», que en el Agon consideramos «mapas de bits».  El primer comando se utilizaba para seleccionar un mapa de bits (de modo que pudiera utilizarse posteriormente con un comando PLOT adecuado), y el segundo servía para definir un mapa de bits a partir de un área de la pantalla.</p>
+<p>El enfoque adoptado en el Agon (al menos inicialmente) consistió en redefinir el comando «definir mapa de bits a partir de la pantalla» para permitir, en su lugar, la carga de una imagen de mapa de bits binaria.  Al hacerlo, los parámetros del comando cambiaron y el identificador del mapa de bits desapareció de los parámetros del comando. En su lugar, en el Agon es necesario ejecutar siempre un comando «seleccionar mapa de bits» antes de cualquier otro comando relacionado con mapas de bits para establecer el mapa de bits que se va a utilizar.  Además, en el Agon, antes de la versión 2.2.0 de Console8 VDP, el trazado de mapas de bits solo podía realizarse con un comando personalizado, y no con los comandos estándar <code>PLOT</code>.</p>
+<p>A partir de la versión 2.2.0 de Console8 VDP, ya es posible utilizar código «sprite» al estilo Acorn GXR en un Agon.  Ahora se admite el código <code>PLOT</code> para dibujar mapas de bits, y el comando de mapa de bits 1 puede utilizarse para capturar datos de la pantalla en un mapa de bits de forma idéntica a como se hace en el GXR.  La documentación sobre el comando <a href="PLOT-Commands.html"><code>PLOT</code></a> (<code>VDU 25</code>) explica cómo utilizarlo para dibujar mapas de bits.</p>
+<p>Además de los dos comandos del GXR, el VDP del Agon dispone de varios comandos más para gestionar mapas de bits, así como de comandos adicionales para gestionar «sprites».</p>
+<p>Como se ha señalado anteriormente, los datos de los mapas de bits se almacenan en buffers.  El diseño original de la API de Acorn solo permite un máximo de 255 mapas de bits, ya que utilizaba un identificador de 8 bits; sin embargo, los buffers se identifican con un identificador de 16 bits.  Esto significa que el VDP del Agon puede admitir un número mucho mayor de mapas de bits, en teoría hasta 65 534. Para permitir el acceso a estos mapas de bits adicionales, el VDP del Agon dispone de varios comandos adicionales que trabajan con mapas de bits utilizando identificadores de 16 bits.  Esos identificadores de 16 bits se corresponden directamente con los identificadores de los buffers en los que se almacenan los mapas de bits.  Los mapas de bits con identificadores de 8 bits se asignan automáticamente a identificadores de buffer en el rango 64 000-64 255.</p>
+<p>En general, los comandos para gestionar mapas de bits mediante identificadores de 16 bits se numeran 32 más que el comando equivalente que utiliza un identificador de 8 bits (32 es <code>&amp;20</code> en hexadecimal).  Por ejemplo, el comando para seleccionar un mapa de bits con un identificador de 8 bits es <code>VDU 23, 27, 0, n</code>, mientras que el comando para seleccionar un mapa de bits con un identificador de 16 bits es <code>VDU 23, 27, &amp;20, bufferId;</code>.</p>
+<p>Almacenar mapas de bits en buffers permite manipular sus datos mediante la API de comandos de buffer.  Esto permite, por ejemplo, cambiar los colores de los mapas de bits, reflejar un mapa de bits o dividirlo en varios mapas de bits.</p>
+<p>* Los comandos marcados con un asterisco solo están disponibles en VDP 2.2.0 o posterior.
+** Los comandos marcados con un doble asterisco solo están disponibles en VDP 2.6.0 o posterior.
+*** Los comandos marcados con un asterisco triple solo están disponibles en VDP 2.12.0 o posterior.</p>
+<p>Los comandos para gestionar mapas de bits son los siguientes:</p>
+<h3 id="select-bitmap-8bit"><code>VDU 23, 27, 0, n</code>: Seleccionar mapa de bits n</h3>
+<p>Esto selecciona el mapa de bits con el identificador de 8 bits indicado como el mapa de bits «activo» actualmente para los comandos de mapas de bits posteriores.</p>
+<p>Como se ha señalado anteriormente, los mapas de bits con identificadores de 8 bits se almacenan en buffers con un identificador de 64000+<code>n</code>.</p>
+<p>Es necesario seleccionar un mapa de bits antes de poder trazarlo en la pantalla o utilizar cualquier otro comando de mapa de bits.</p>
+<h3 id="vdu-23-27-1-w-h-b1-b2-bn-cargar-datos-de-mapa-de-bits-en-color-en-el-mapa-de-bits-actual"><code>VDU 23, 27, 1, w; h; b1, b2 ... bn</code>: Cargar datos de mapa de bits en color en el mapa de bits actual</h3>
+<p>Este comando se utiliza para cargar datos de mapa de bits directamente en el mapa de bits seleccionado actualmente.</p>
+<p>Nota: en lugar de utilizar este comando para cargar datos de mapa de bits, se recomienda utilizar el enfoque de la <a href="Buffered-Commands-API.html#bitmap-buffers">API de comandos en buffer</a>].</p>
+<p>Antes de poder cargar datos de mapa de bits en un mapa de bits con este comando, primero debe seleccionar el mapa de bits mediante <code>VDU 23, 27, 0, n</code>, donde <code>n</code> es el identificador de 8 bits del mapa de bits que se va a cargar, o mediante <code>VDU 23, 27, &amp;20, bufferId;</code> utilizando un identificador de buffer de 16 bits.</p>
+<p>Los datos del mapa de bits se proporcionan como una serie de bytes como parte del comando en formato RGBA8888, lo que significa que cada píxel está representado por cuatro bytes, uno para cada uno de los componentes rojo, verde, azul y alfa del píxel.  El valor de cada componente está comprendido entre 0 y 255.  Los bytes se especifican en orden de filas, comenzando por la esquina superior izquierda del mapa de bits, y avanzando a lo largo de las filas y, a continuación, a lo largo de las columnas.</p>
+<p>La anchura y la altura del mapa de bits deben indicarse en píxeles y deben coincidir con el número de bytes especificado en los datos. Si la anchura y la altura no coinciden con los datos, el comando fallará.</p>
+<p>Cabe señalar que, aunque el formato de imagen compatible con este comando es el de imágenes a todo color de 24 bits con 256 niveles de transparencia (alfa) por píxel, el hardware del Agon solo es capaz de mostrar 2 bits por canal de color.  Además, el sistema gráfico no admite realmente la transparencia, por lo que cualquier valor alfa distinto de cero se interpreta como «totalmente visible».  Los datos cargados mediante este comando permanecen en formato RGBA8888 en el VDP, pero se convierten sobre la marcha cuando el mapa de bits se dibuja en la pantalla.</p>
+<p>(Dado que RGBA8888 es un formato muy ineficiente, teniendo en cuenta las limitaciones del hardware, ahora hay otras opciones disponibles.  La carga de mapas de bits con este comando puede llevar mucho tiempo, y no es posible intercalar otros comandos, como mostrar el progreso en pantalla, mientras se envían los datos.  Sin embargo, existen formas alternativas de gestionar los datos que evitan estos problemas.  Consulta la sección «Uso de buffers para mapas de bits» en el documento <a href="Buffered-Commands-API.html">API de comandos con buffer</a> para obtener más información.)</p>
+<h3 id="vdu-23-27-1-n-0-0-capturar-datos-de-pantalla-en-el-mapa-de-bits-n"><code>VDU 23, 27, 1, n, 0, 0;</code>: Capturar datos de pantalla en el mapa de bits n *</h3>
+<p>Este comando, añadido en Agon Console8 VDP 2.2.0, es compatible con el comando Acorn GXR del mismo número.  Captura los datos de pantalla en el mapa de bits con el ID de 8 bits especificado.</p>
+<p>Esta versión del comando <code>VDU 23, 27, 1</code> difiere de la documentada anteriormente en que no es necesario seleccionar explícitamente un mapa de bits antes de capturar los datos de la pantalla en él. El identificador del mapa de bits se pasa como parámetro a esta versión del comando.</p>
+<p>Como habrás podido observar, este comando no incluye ninguna dimensión para el mapa de bits. Estas se establecen a través del sistema gráfico, tomando las dos últimas posiciones del cursor gráfico para definir el rectángulo del mapa de bits.  Cualquier comando del tipo <code>PLOT</code> o <code>VDU 25</code> desplazará la posición del cursor gráfico; normalmente se utilizan comandos de trazado del tipo «move» para definir el rectángulo.</p>
+<p>Para que quede claro, este comando debe ejecutarse <em>después</em> de dos comandos PLOT del tipo «move».</p>
+<p>Si ya existe un mapa de bits con el ID indicado, se sobrescribirá; del mismo modo, si ya se ha definido un buffer con el ID 64000+<code>n</code>, este también se sobrescribirá.</p>
+<p>Hasta la versión 2.5.0 de Console8 VDP, ambos inclusive, los datos del mapa de bits capturados mediante este comando se almacenarán en formato «nativo».  La naturaleza del formato «nativo» varía en función del modo de pantalla.  En todos los modos de pantalla, el mapa de bits utilizará 1 byte por píxel, pero los datos contenidos en ese byte varían.  En los modos de 64 colores, los datos están esencialmente en formato RGB222 sin canal alfa.  Es posible convertir los mapas de bits capturados en modos de 64 colores al formato RGBA2222 utilizando la operación OR del comando «adjust» de la <a href="Buffered-Commands-API.html">API de comandos en buffer</a>, realizando una operación OR entre todos los bytes del buffer del mapa de bits y <code>&amp;C0</code> para establecer los bits alfa de los píxeles como «opacos», y, a continuación, recreando el mapa de bits a partir del buffer correspondiente para que tenga el formato RGBA2222 (formato 1).  Para todos los demás modos de pantalla, el byte representa un índice de paleta.  Un efecto indeseado de esto es que un mapa de bits capturado en un modo de pantalla puede no ser compatible con otros modos de pantalla.</p>
+<p>Además, hasta la versión 2.5.0 de Console8 VDP, inclusive, los mapas de bits capturados con este comando utilizaban coordenadas «exclusivas», por lo que resultaban 1 píxel más cortos y más estrechos que el área definida por las posiciones del cursor gráfico.  (Esto <em>no</em> es coherente con el comportamiento de este comando en los sistemas Acorn.)</p>
+<p>A partir de Console8 VDP 2.6.0, los datos de mapa de bits capturados con este comando se almacenarán en formato RGBA2222, independientemente del modo de pantalla.  Esto tiene como objetivo garantizar que los datos sean coherentes y predecibles, y permitir el uso del mapa de bits en cualquier modo de pantalla.</p>
+<p>Los mapas de bits capturados en Console8 VDP 2.6.0 o versiones posteriores también utilizan ahora coordenadas «inclusivas», por lo que serán 1 píxel más altos y más anchos que los mapas de bits capturados en versiones anteriores del VDP.  Esto garantiza que el mapa de bits capture toda el área definida por las posiciones del cursor gráfico.  Esto es coherente con el comportamiento de este comando en los sistemas Acorn.</p>
+<h3 id="vdu-23-27-2-w-h-col1-col2-crear-un-mapa-de-bits-rectangular-de-color-solido"><code>VDU 23, 27, 2, w; h; col1; col2;</code>: Crear un mapa de bits rectangular de color sólido</h3>
+<p>Crea un nuevo mapa de bits en formato RGBA8888 con el ancho y la altura indicados, y lo rellena con un color sólido.  El color se especifica mediante dos números de 16 bits, col1 y col2, que se combinan para formar un número de 32 bits en la gama de colores RGBA.</p>
+<p>El mapa de bits se crea en el buffer con el ID 64000+<code>n</code>, donde <code>n</code> es el ID de 8 bits especificado en el comando. <code>VDU 23, 27, 3, x; y;</code>: Dibuja el mapa de bits actual en pantalla en la posición de píxeles x, y</p>
+<p>Antes de la versión 2.2.0 del VDP de Agon Console8, esta era la única forma de dibujar un mapa de bits en pantalla. En versiones más recientes del VDP, se recomienda encarecidamente utilizar en su lugar el <a href="PLOT-Commands.html#bitmap-plot">comando PLOT</a>.</p>
+<p>Antes de poder utilizar este comando, se debe seleccionar un mapa de bits válido mediante <code>VDU 23, 27, 0, n</code>, donde <code>n</code> es el identificador de 8 bits del mapa de bits que se va a dibujar, o mediante <code>VDU 23, 27, &amp;20, bufferId;</code> utilizando un identificador de buffer de 16 bits.</p>
+<p>Los parámetros x e y indican la posición en píxeles en la pantalla en la que se dibujará la esquina superior izquierda del mapa de bits.  Esto contrasta con los comandos <code>PLOT</code>, que (por defecto) utilizan coordenadas del sistema operativo, donde el origen se encuentra en la esquina inferior izquierda de la pantalla y siempre se considera que la pantalla tiene unas dimensiones de 1280x1024.</p>
+<p>Ten en cuenta que este comando no tiene en cuenta la ventana gráfica actual, el sistema de coordenadas seleccionado, el modo de dibujo actual ni ninguna transformación que pueda estar activa para los trazados de mapas de bits.  El mapa de bits simplemente se dibujará en la posición de píxel indicada y <em>no</em> se recortará según la ventana gráfica.  Por estas razones, se recomienda encarecidamente utilizar en su lugar los comandos <a href="PLOT-Commands.html#bitmap-plot">PLOT de mapas de bits</a> adecuados.</p>
+<h3 id="vdu-23-27-20-bufferid-seleccionar-un-mapa-de-bits-utilizando-un-identificador-de-buffer-de-16-bits"><code>VDU 23, 27, &amp;20, bufferId;</code>: Seleccionar un mapa de bits utilizando un identificador de buffer de 16 bits *</h3>
+<p>Este comando es esencialmente idéntico a <code>VDU 23, 27, 0, n</code>, aunque utiliza un identificador de buffer de 16 bits en lugar de un identificador de mapa de bits de 8 bits.</p>
+<h3 id="vdu-23-27-21-w-h-format-crear-un-mapa-de-bits-a-partir-del-buffer-seleccionado"><code>VDU 23, 27, &amp;21, w; h; format</code>: Crear un mapa de bits a partir del buffer seleccionado *</h3>
+<p>Este comando crea un nuevo mapa de bits a partir de los datos del buffer seleccionado actualmente.</p>
+<p>Aunque los datos del mapa de bits se pueden cargar en un buffer en cualquier momento, antes de que dichos datos se puedan dibujar en pantalla deben convertirse en un mapa de bits.  El VDP necesita conocer la anchura y la altura del mapa de bits, así como el formato de los datos. Este comando realiza dicha conversión.</p>
+<p>Los valores válidos para el parámetro de formato son:</p>
+<table>
+<thead>
+<tr>
+<th>Valor</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>RGBA8888 (4 bytes por píxel)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>RGBA2222 (1 byte por píxel)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mono/Máscara (1 bit por píxel)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Reservado para uso interno del VDP (formato «nativo»)</td>
+</tr>
+</tbody>
+</table>
+<p>Cabe señalar que el VDP del Agon no utiliza correctamente el canal «alfa» ni en el formato RGBA8888 ni en el RGBA2222.  Cualquier valor distinto de cero en el canal alfa se interpreta como «totalmente visible».  El VDP de Agon no admite actualmente la transparencia.  El canal alfa sigue almacenándose en los datos del mapa de bits y se utiliza cuando este se dibuja en la pantalla, pero no se emplea para fusionar el mapa de bits con el fondo.  (Si en el futuro mejoramos la compatibilidad con la transparencia, para mantener la compatibilidad lo haremos añadiendo nuevos formatos de mapa de bits, en lugar de cambiar el comportamiento de los formatos existentes).</p>
+<p>Los mapas de bits mono/máscara pueden tener cualquier anchura, pero sus datos deben enviarse utilizando un número entero de bytes por fila.  Los mapas de bits Mono/Máscara también deben tener un color y utilizarán el color de primer plano de los gráficos seleccionado actualmente. Si deseas utilizar un color diferente, debes cambiar el color de primer plano de los gráficos antes de crear el mapa de bits.  Los mapas de bits mono/máscara solo dibujan sus píxeles «activados», y los píxeles «desactivados» son transparentes.</p>
+<p>El uso del formato «nativo» está reservado para uso interno del VDP.  Presenta algunas limitaciones importantes y no está pensado para uso general.</p>
+<p>Al igual que con <code>VDU 23, 27, 1, w; h; b1, b2...bn</code>, la anchura y la altura del mapa de bits deben indicarse en píxeles y deben coincidir con el número de bytes especificado en los datos. Si la anchura y la altura no coinciden con los datos, el comando fallará.</p>
+<p>Antes de la versión 2.2.0 del VDP de Console8, no se admitían mapas de bits mono/máscara.</p>
+<h3 id="vdu-23-27-21-bitmapid-0"><code>VDU 23, 27, &amp;21, bitmapId; 0;</code></h3>
+<p>Este comando captura un mapa de bits de la pantalla y lo almacena en el buffer con el identificador de buffer de 16 bits especificado.  Funciona igual que <code>VDU 23, 27, 1, n, 0, 0;</code>, pero utiliza un identificador de buffer de 16 bits en lugar de un identificador de mapa de bits de 8 bits.</p>
+<p>La compatibilidad con este comando se añadió en la versión 2.2.0 del VDP.</p>
+<h2 id="sprites">Sprites</h2>
+<p>El sistema de sprites del VDP de Agon es una extensión del sistema de mapas de bits.  En todas las versiones del VDP hasta la 2.11.0, ambas incluidas, no se trata de auténticos «sprites de hardware» como los que se pueden encontrar en algunas máquinas o consolas de 8 bits.  En su lugar, es mejor considerarlos como «mapas de bits dibujados automáticamente».  Esto conlleva algunas limitaciones y algunas consideraciones de rendimiento.</p>
+<p>A partir de la versión 2.12.0 del VDP, este admite la opción de marcar algunos sprites como «sprites de hardware».  Estos presentan algunas limitaciones y consideraciones de rendimiento diferentes.  Para mayor claridad, cuando necesitemos diferenciar entre los dos tipos de sprites, nos referiremos a los sprites originales como «sprites de software» y a los nuevos como «sprites de hardware».  En la versión 2.12.0 del VDP, la función de sprites de hardware no está habilitada por defecto, y es necesario activar un indicador de prueba utilizando <code>VDU 23, 0, &amp;F8, 2; 1;</code> para habilitarlos.</p>
+<p>Por motivos de compatibilidad con el software existente, todos los sprites están configurados por defecto como sprites de software.</p>
+<p>Técnicamente, el VDP admite hasta 256 sprites.  Deben definirse de forma contigua, por lo que el primer sprite es el sprite 0.  (Por el contrario, los mapas de bits pueden tener cualquier ID comprendido entre 0 y 65534.)  Una vez definida una selección de sprites, puedes activarlos mediante el comando <code>VDU 23, 27, 7, n</code>, donde <code>n</code> es el número de sprites que se van a activar. Esto activará los primeros <code>n</code> sprites, empezando por el sprite 0. Todos los sprites del 0 al n-1 deben estar definidos. Sin embargo, puedes configurar que los sprites dentro del rango «activo» queden ocultos, de modo que no se dibujen.</p>
+<p>Un mismo sprite puede tener varios «fotogramas», es decir, diferentes mapas de bits.  (No es necesario que estos mapas de bits tengan el mismo tamaño.)  Esto permite que un sprite incluya una secuencia de animación, que puede reproducirse fotograma a fotograma o seleccionarse en cualquier orden.</p>
+<p>Con los sprites de software, se puede utilizar cualquier formato de mapa de bits como fotograma de sprite.  No obstante, cabe señalar que no se recomienda utilizar mapas de bits en formato «nativo» como fotogramas de sprite, ya que no se pueden borrar de la pantalla.  (Como se ha señalado anteriormente, el formato de mapa de bits «nativo» no está realmente pensado para uso general.)  Esto explica, en parte, por qué, a partir de Agon Console8 VDP 2.6.0, los mapas de bits capturados de la pantalla se almacenan ahora en formato RGBA2222.</p>
+<p>Los sprites de hardware están limitados al uso de mapas de bits en formato RGBA8888 o RGBA2222.</p>
+<p>Para mover los sprites por la pantalla hay que cambiar su posición. Esto puede hacerse bien estableciendo la posición absoluta del sprite, bien desplazándolo un número determinado de píxeles. (Los sprites se posicionan mediante coordenadas de píxeles, y no mediante el sistema de coordenadas lógico del sistema operativo).  Los sprites de software no actualizarán su posición en pantalla hasta que se realice otra operación de dibujo o se ejecute explícitamente el comando <code>VDU 23, 27, 15</code>.</p>
+<p>Estos son los comandos de sprites:</p>
+<h3 id="vdu-23-27-4-n-seleccionar-el-sprite-n"><code>VDU 23, 27, 4, n</code>: Seleccionar el sprite n</h3>
+<p>Esto selecciona el sprite con el identificador de 8 bits indicado como el sprite «activo» actualmente para los comandos de sprites posteriores.</p>
+<h3 id="vdu-23-27-5-borrar-fotogramas-del-sprite-actual"><code>VDU 23, 27, 5</code>: Borrar fotogramas del sprite actual</h3>
+<p>Este comando borra todos los fotogramas del sprite actual. El sprite quedará sin fotogramas y, por lo tanto, no se dibujará en pantalla.</p>
+<h3 id="vdu-23-27-6-n-anadir-el-mapa-de-bits-n-como-fotograma-al-sprite-actual-donde-el-id-del-buffer-del-mapa-de-bits-es-64000n"><code>VDU 23, 27, 6, n</code>: Añadir el mapa de bits n como fotograma al sprite actual (donde el ID del buffer del mapa de bits es 64000+<code>n</code>)</h3>
+<p>Este comando añade un mapa de bits como fotograma al sprite actual.  El mapa de bits debe estar ya configurado y disponible para su uso.  Se ignorará cualquier intento de asignar a un fotograma un mapa de bits que aún no se haya definido.</p>
+<h3 id="vdu-23-27-7-n-activar-n-sprites"><code>VDU 23, 27, 7, n</code>: Activar n sprites</h3>
+<p>Este comando activa los primeros <code>n</code> sprites, empezando por el sprite 0.  Cualquier sprite dentro de ese rango que se haya configurado como oculto, o que no tenga ningún fotograma definido, no se dibujará.</p>
+<h3 id="vdu-23-27-8-seleccionar-el-siguiente-fotograma-del-sprite-actual"><code>VDU 23, 27, 8</code>: Seleccionar el siguiente fotograma del sprite actual</h3>
+<p>Este comando selecciona el siguiente fotograma del sprite seleccionado actualmente. Si el fotograma actual es el último del sprite, se seleccionará el primer fotograma.</p>
+<h3 id="vdu-23-27-9-seleccionar-el-fotograma-anterior-del-sprite-actual"><code>VDU 23, 27, 9</code>: Seleccionar el fotograma anterior del sprite actual</h3>
+<p>Este comando selecciona el fotograma anterior del sprite actualmente seleccionado. Si el fotograma actual es el primero del sprite, se seleccionará el último fotograma.</p>
+<h3 id="vdu-23-27-10-n-seleccionar-el-enesimo-fotograma-del-sprite-actual"><code>VDU 23, 27, 10, n</code>: Seleccionar el enésimo fotograma del sprite actual</h3>
+<p>Este comando selecciona el enésimo fotograma del sprite actualmente seleccionado, contando los fotogramas a partir de cero. Si el número de fotograma está fuera de rango, el comando se ignorará.</p>
+<h3 id="vdu-23-27-11-mostrar-el-sprite-actual"><code>VDU 23, 27, 11</code>: Mostrar el sprite actual</h3>
+<p>Este comando anula un comando «ocultar» anterior y hará que el sprite actual se dibuje en pantalla, siempre que se encuentre dentro del rango de sprites activos.</p>
+<h3 id="vdu-23-27-12-ocultar-el-sprite-actual"><code>VDU 23, 27, 12</code>: Ocultar el sprite actual</h3>
+<p>Este comando hace que el sprite actual se oculte y no se muestre en pantalla. El sprite seguirá estando activo y se podrá volver a mostrar utilizando el comando «mostrar».</p>
+<h3 id="vdu-23-27-13-x-y-mover-el-sprite-actual-a-la-posicion-de-pixeles-x-y"><code>VDU 23, 27, 13, x; y;</code>: Mover el sprite actual a la posición de píxeles x, y</h3>
+<p>Este comando mueve el sprite actual a la posición de píxeles indicada en la pantalla. El sprite se dibujará en la esquina superior izquierda del mapa de bits del sprite, por lo que la posición indicada corresponde a la esquina superior izquierda del sprite.</p>
+<p>Nota: en el caso de los sprites de software, es posible que el sprite no se mueva en pantalla inmediatamente después de este comando. Un sprite de software se volverá a dibujar, reflejando su nueva posición, bien cuando se realice otra operación de dibujo, bien cuando se llame al comando <code>VDU 23, 27, 15</code>.</p>
+<p>Los sprites de hardware se moverán inmediatamente.</p>
+<h3 id="vdu-23-27-14-x-y-mueve-el-sprite-actual-x-y-pixeles"><code>VDU 23, 27, 14, x; y;</code>: Mueve el sprite actual x y píxeles</h3>
+<p>Este comando desplaza la posición actual en pantalla del sprite seleccionado en ese momento el número de píxeles indicado.</p>
+<p>Las mismas notas sobre cuándo se actualizarán los sprites en pantalla tras este comando se aplican igual que para el comando <code>VDU 23, 27, 13</code> anterior.</p>
+<h3 id="vdu-23-27-15-actualizar-los-sprites-en-la-gpu"><code>VDU 23, 27, 15</code>: Actualizar los sprites en la GPU</h3>
+<p>Este comando hará que los sprites de software se vuelvan a dibujar en pantalla.</p>
+<p>Esto puede ser necesario tras mover un sprite utilizando <code>VDU 23, 27, 13</code> o <code>VDU 23, 27, 14</code>, ya que los sprites de software no actualizan automáticamente su posición enpantalla hasta que se realice otra operación de dibujo o se llame a este comando.  Ten en cuenta que, si estás moviendo varios sprites, solo necesitas llamar a este comando una vez después de moverlos todos; no es necesario llamarlo después de mover cada sprite, ya que provocaría un gran número de redibujados y podría causar parpadeos.</p>
+<p>Si utilizas sprites de hardware, no es necesario llamar a este comando.</p>
+<h3 id="vdu-23-27-16-restablecer-mapas-de-bits-y-sprites"><code>VDU 23, 27, 16</code>: Restablecer mapas de bits y sprites</h3>
+<p>Este comando borrará todas las definiciones de mapas de bits y sprites.  Todos los sprites se desactivarán y se borrarán todos sus fotogramas, y el ID del sprite activo actual se establecerá en cero.  También se borrarán todas las definiciones de mapas de bits, y el mapa de bits activo actual se establecerá en cero (o a <code>64000</code> cuando se utilicen identificadores de 16 bits).  Los datos de los mapas de bits almacenados en los buffers relacionados con ellos se mantendrán; simplemente, el buffer ya no estará marcado como mapa de bits, por lo que, si deseas borrar también los buffers, deberás hacerlo por separado.  También se restablecerán todos los usos de los mapas de bits, como la asignación de un carácter a un mapa de bits o el uso de un mapa de bits como cursor del ratón. Este comando también borrará la pantalla.</p>
+<p>Cualquier sprite que se hubiera configurado como sprite de hardware se restablecerá como sprite de software, a menos que se haya activado el indicador de prueba para habilitar los sprites de hardware y también se haya activado el indicador de función para utilizar sprites de hardware de forma predeterminada.</p>
+<h3 id="vdu-23-27-17-restablecer-sprites-solo"><code>VDU 23, 27, 17</code>: Restablecer sprites (solo)</h3>
+<p>Este comando borrará todas las definiciones de sprites.  Todos los sprites se desactivarán, se borrarán todos sus fotogramas y se establecerá en cero el ID del sprite activo actual.  Al igual que con <code>VDU 23, 27, 16</code>, los sprites se restablecerán como sprites de software a menos que se hayan activado las banderas correspondientes.</p>
+<p>Este comando no afectará a ninguna definición de mapa de bits.</p>
+<h3 id="vdu-23-27-18-n-establecer-el-modo-de-pintura-gcol-del-sprite-actual-en-n"><code>VDU 23, 27, 18, n</code>: Establecer el modo de pintura GCOL del sprite actual en n **</h3>
+<p>Este comando establece el modo de pintura del sprite actual.  Consulta la documentación sobre el comando <code>GCOL</code> para obtener más información sobre los modos de pintura.  Este comando solo es compatible con sprites de software.</p>
+<p>Si utilizas este comando en un sprite que se ha configurado como sprite de hardware, se configurará automáticamente como sprite de software.</p>
+<p>Nota: A partir de la versión VDP 2.15.0, los sprites de hardware que utilizan un mapa de bits en formato RGBA2222 pueden admitir el modo de pintura <code>XOR</code> (modo 3), que se utiliza para el nuevo cursor de texto basado en sprites de hardware..  No obstante, este comando seguirá configurando el sprite como sprite de software; sin embargo, puedes configurarlo como sprite de hardware utilizando <code>VDU 23, 27, 19</code> tras ejecutar este comando, con lo que se conservará el modo de pintura.  Un sprite de hardware configurado para utilizar cualquier otro modo de dibujo, o que esté en formato RGBA8888, se interpretará como si utilizara el modo normal «establecer píxel» (modo 0).</p>
+<h3 id="vdu-23-27-19-establece-el-sprite-como-sprite-de-hardware"><code>VDU 23, 27, 19</code>: Establece el sprite como sprite de hardware ***</h3>
+<p>Este comando establece que el sprite seleccionado actualmente se dibuje como un sprite de hardware.  Este comando solo es compatible con VDP 2.12.0 o posterior.</p>
+<p>Ten en cuenta que, por el momento, para utilizar sprites de hardware es necesario habilitar la bandera de prueba correspondiente.  Esto se puede hacer mediante <code>VDU 23, 0, &amp;F8, 2; 1;</code>.  Hasta que no se active esta bandera, este comando se ignorará.</p>
+<p>Los sprites de hardware solo pueden utilizar mapas de bits en formato RGBA8888 o RGBA2222. Si el fotograma actual del sprite no está en uno de esos formatos, el sprite no se dibujará en la pantalla.</p>
+<p>Como se ha señalado anteriormente, los sprites de hardware suelen ignorar cualquier modo de pintura que se haya establecido en un sprite.</p>
+<h3 id="vdu-23-27-20-establece-el-sprite-como-sprite-de-software"><code>VDU 23, 27, 20</code>: Establece el sprite como sprite de software ***</h3>
+<p>Este comando invierte el efecto del comando <code>VDU 23, 27, 19</code> y configura el sprite actual para que se dibuje como un sprite de software. Este comando solo es compatible con VDP 2.12.0 o posterior.</p>
+<h3 id="vdu-23-27-21-n-sustituye-el-fotograma-actualmente-seleccionado-del-sprite-actual-por-el-mapa-de-bits-n"><code>VDU 23, 27, 21, n</code>; Sustituye el fotograma actualmente seleccionado del sprite actual por el mapa de bits n ***</h3>
+<p>Este comando sustituye el fotograma actualmente seleccionado del sprite actual por el mapa de bits con el identificador de 8 bits indicado.  El mapa de bits debe estar ya configurado y disponible para su uso.  Se ignorará cualquier intento de asignar un mapa de bits que aún no se haya definido a un fotograma.  Este comando solo es compatible con VDP 2.12.0 o posterior.</p>
+<h3 id="vdu-23-27-26-n-anade-el-mapa-de-bits-n-como-fotograma-al-sprite-actual-utilizando-un-identificador-de-buffer-de-16-bits"><code>VDU 23, 27, &amp;26, n;</code>: Añade el mapa de bits n como fotograma al sprite actual utilizando un identificador de buffer de 16 bits</h3>
+<p>Este comando es idéntico a <code>VDU 23, 27, 6, n</code>, pero utiliza un identificador de buffer de 16 bits en lugar de un identificador de mapa de bits de 8 bits.</p>
+<h3 id="vdu-23-27-35-n-sustituye-el-fotograma-actualmente-seleccionado-del-sprite-actual-por-el-mapa-de-bits-n-utilizando-un-identificador-de-buffer-de-16-bits"><code>VDU 23, 27, &amp;35, n;</code>: Sustituye el fotograma actualmente seleccionado del sprite actual por el mapa de bits n utilizando un identificador de buffer de 16 bits ***</h3>
+<p>Este comando sustituye el fotograma actualmente seleccionado del sprite actual por el mapa de bits con el identificador del buffer de 16 bits indicado. El mapa de bits debe estar ya configurado y disponible para su uso. Se ignorará cualquier intento de asignar a un fotograma un mapa de bits que aún no se haya definido.  Este comando solo es compatible con VDP 2.12.0 o versiones posteriores.</p>
+<h2 id="notas-sobre-los-sprites">Notas sobre los sprites</h2>
+<p>El sistema de sprites de Agon, hasta la versión 2.11.0 inclusive, implementaba exclusivamente sprites de software.  Estos conllevan algunas limitaciones significativas y consideraciones de rendimiento.  Deben utilizarse con moderación y con precaución.</p>
+<p>A partir de la versión 2.12.0 del VDP, este también admitirá sprites de hardware, lo que conlleva un conjunto diferente de limitaciones y consideraciones de uso.</p>
+<p>El uso de sprites de software y de hardware puede combinarse para aprovechar las ventajas de cada sistema, de modo que ambos sean visibles en pantalla simultáneamente.</p>
+<p>Las siguientes notas tienen por objeto ayudarte a comprender las limitaciones de los sprites de software y las diferencias entre los sprites de software y los de hardware.</p>
+<h3 id="limitaciones-de-los-sprites-de-software">Limitaciones de los sprites de software</h3>
+<p>Lo mejor es pensar en los sprites de software como «mapas de bits dibujados automáticamente», ya que esa es, en esencia, la forma en que se implementan dentro del VDP.</p>
+<p>En los modos de pantalla de buffer único, al realizar una operación de dibujo se ocultan todos los sprites, se lleva a cabo la operación de dibujo y, a continuación, se vuelven a dibujar todos los sprites.  Cuando se dibuja un sprite en pantalla, se realiza una copia del área de la pantalla que cubre y, a continuación, el sprite se dibuja sobre esa área de la pantalla. Cuando se oculta un sprite, el área de la pantalla que cubría se vuelve a copiar en la pantalla.  Esto significa que, si hay muchos sprites activos, se copian grandes cantidades de datos de pantalla.</p>
+<p>En los modos de pantalla con buffer único, debido a las ineficiencias en la implementación de los sprites de software, <em>cualquier</em> operación que dibuje algo en la pantalla provocará que <em>todos</em> los sprites se oculten, se realice la operación de dibujo, y, a continuación, se vuelvan a dibujar todos los sprites. (Esto incluye, por ejemplo, el flasheo del cursor de texto.) Los sprites se vuelven a dibujar por orden según su ID al inicio de la pantalla que se está dibujando en el puerto VGA.  Esto significa que, si hay muchos sprites activos, los que aparecen más adelante en la lista se dibujan en el buffer de pantalla más tarde, posiblemente después de que esa parte de la pantalla ya se haya enviado al puerto VGA. Esto, en esencia, es la causa del parpadeo.</p>
+<p>Si tienes demasiados sprites de software en pantalla, es posible que observes que algunos parpadean, especialmente si están situados más cerca de la parte superior de la pantalla.  Los sprites siempre se dibujan en orden, por lo que aquellos con ID más bajos parpadearán menos que los que tienen ID más altos.</p>
+<p>Una forma de reducir el parpadeo es intentar evitar el uso de sprites cerca de la parte superior de la pantalla.  Esto da más oportunidad de que los sprites se vuelvan a dibujar antes de que la fila que ocupan sea escaneada y enviada por el puerto VGA.</p>
+<p>Debido al funcionamiento de los sprites de software, es difícil ofrecer un consejo definitivo sobre cuántos sprites puedes utilizar. El tamaño de los sprites que utilices también será un factor a tener en cuenta. Lo mejor es experimentar y ver qué te funciona mejor.</p>
+<p>Los sprites de software también se comportan de forma diferente en los modos de pantalla con doble búfer.  En esos modos, los sprites nunca se «ocultan», sino que se dibujan en pantalla antes de un intercambio de buffer.  Esto significa que tienden a no parpadear, pero hay que tener cuidado para asegurarse de que la pantalla se redibuje correctamente.</p>
+<p>En los modos de pantalla con doble buffer, los sprites de software no se ocultan en absoluto, sino que funcionan exactamente como si fueran simples mapas de bits dibujados automáticamente. Esto significa que no parpadearán, pero hay que tener cuidado para asegurarse de que la pantalla se redibuje correctamente.</p>
+<p>El rendimiento del emulador Agon difiere significativamente del del hardware real, debido a la forma en que se emula el sistema VDP. Podrás tener más sprites de software en pantalla en el emulador que en el hardware real.</p>
+<p>Hasta la versión 2.5.0 de Console8 VDP, inclusive, los sprites que utilizaban mapas de bits capturados de la pantalla no funcionaban correctamente y no se borraban de la pantalla.  Esto se debía a que los mapas de bits se almacenaban en formato «nativo» y el VDP no tenía la capacidad de borrarlos.  Esto se corrigió en la versión 2.6.0 del VDP de Console8, y ahora los mapas de bits capturados de la pantalla se almacenan en formato RGBA2222, por lo que pueden borrarse de la pantalla.</p>
+<p>Console8 VDP 2.6.0 también introduce la posibilidad de configurar el modo de pintura GCOL para los sprites de software. Esto permite realizar operaciones de dibujo más sofisticadas con los sprites y conseguir algunos efectos interesantes.</p>
+<p>En las versiones del VDP que solo admiten sprites de software, para obtener un rendimiento gráfico totalmente óptimo, suele ser mejor evitar el uso de sprites y utilizar directamente el sistema de mapas de bits.  El uso de un número reducido de sprites puede ser una solución intermedia razonable.</p>
+<h3 id="limitaciones-de-los-sprites-de-hardware">Limitaciones de los sprites de hardware</h3>
+<p>Los sprites de hardware son una nueva característica de la versión 2.12.0 del VDP.</p>
+<p>A partir de la versión 2.12.0, esta característica todavía se considera experimental, por lo que para utilizar el comando que marca un sprite como «sprite de hardware» es necesario activar un indicador de prueba.  Esto se puede hacer utilizando <code>VDU 23, 0, &amp;F8, 2; 1;</code>.</p>
+<p>Los sprites de hardware tienen diferentes limitaciones en comparación con los sprites de software, pero también presentan algunas ventajas.</p>
+<p>Las principales ventajas de los sprites de hardware son que siempre se muestran con los 64 colores completos, independientemente de la profundidad de color del modo de pantalla en el que te encuentres, y que funcionan como sprites propiamente dichos en modos de pantalla con doble buffer.  Además, los sprites de hardware no parpadean y los cambios que se les apliquen aparecerán inmediatamente en pantalla, sin necesidad de enviar un comando de «actualización de sprites». Aparecen por encima de todos los demás elementos gráficos de la pantalla, incluidos los sprites de software.  Cuando los sprites de hardware se superponen, el sprite con el ID más alto se dibujará encima del sprite con el ID más bajo.</p>
+<p>Las limitaciones de los sprites de hardware son que solo se pueden utilizar mapas de bits en formato RGBA8888 o RGBA2222, y no admiten diferentes modos de pintura GCOL: siempre se mostrarán con un estilo de dibujo de «píxel fijo».  También hay limitaciones en cuanto al número de sprites de hardware que se pueden mostrar en pantalla a la vez, y estas limitaciones son complejas y dependen de muchos factores.</p>
+<p>Técnicamente, los sprites de hardware funcionan de tal manera que el VDP solo dibuja los sprites durante la generación de la señal VGA.  Dado que no se dibujan en el búfer de fotogramas, esto significa que los sprites de hardware no necesitan ocultarse y redibujarse como ocurre con los sprites de software, por lo que no parpadean.</p>
+<p>Las limitaciones exactas sobre el número de sprites de hardware que se pueden mostrar a la vez son complejas y dependen del tamaño de los sprites, su formato de datos, la resolución, la frecuencia y la profundidad de color del modo de pantalla, así como de la posición de los sprites en pantalla.  Las limitaciones se refieren, esencialmente, al número de píxeles que deben dibujarse en una sola línea de barrido de la señal VGA y al tiempo disponible para generar dicha señal. El VDP intentará dibujar todos los sprites de hardware que estén activos, pero si hay demasiados, esto puede llevar demasiado tiempo y provocar problemas en la generación de la señal VGA.  Si hay demasiados píxeles de sprites activos en una fila, la generación de la señal puede fallar, y la señal VGA puede fallar y no mostrarse correctamente. Es posible que se observe una imagen entrecortada o que la pantalla no se muestre en absoluto.</p>
+<p>En general, podrás utilizar menos sprites de hardware en una misma línea de barrido en los modos de pantalla de mayor resolución, y más en los modos de menor resolución.  Podrás mostrar más sprites en formato RGBA2222 que en formato RGBA8888.  La profundidad de color del modo de pantalla no influye demasiado en el número de sprites que se pueden mostrar, pero la resolución sí.</p>
+<p>A modo de ejemplo, el programa de prueba BASIC <code>sprites_5.bas</code> del repositorio <code>agon-bbc-basic</code> está escrito para mostrar 32 sprites fantasma, todos ellos de 16x16 píxeles, en formato RGBA8888, y se ejecutan en el modo 8 (64 colores, resolución de 320x240).  Esta demostración suele presentar bastante parpadeo, y algunos de los sprites se vuelven completamente invisibles en la parte superior de la pantalla.  Al convertirla para utilizar sprites de hardware, los 32 fantasmas serán siempre visibles y no parpadearán en absoluto.  Puedes aumentar el número de sprites hasta 64 y seguirán siendo estables.  Incluso si llegas a los 90 sprites, a menudo seguirá siendo estable, aunque es posible que observes algún fallo ocasional en la salida de la pantalla.  Cuanto mayor sea el número de sprites de hardware activos, mayor será la probabilidad de que surjan problemas con la generación de la señal VGA.  Si te pasas, lo cual, según los experimentos, ocurre a partir de unos 140 sprites o más, el VDP puede acabar en un estado en el que sea incapaz de mostrar nada en absoluto, y tendrás que pulsar el botón de reinicio de tu Agon para recuperarlo; de lo contrario, el VDP podría bloquearse.</p>
+<p>Por el contrario, al ajustar la misma demo para que se ejecute en cualquiera de los modos 0, 1 o 2 —que son modos de resolución de 640x480 con 16, 4 y 2 colores respectivamente—, el número de sprites que se pueden mostrar en pantalla a la vez se reduce significativamente.  El recuento original de 32 sprites suele provocar bastantes fallos, y aún pueden observarse algunos fallos ocasionales incluso cuando solo se muestran 20 sprites de hardware.</p>
+<p>Los sprites más anchos también pueden causar problemas si se utilizan como sprites de hardware.  Las limitaciones exactas dependerán de la resolución del modo de pantalla, pero, en general, es mejor evitar utilizar sprites anchos como sprites de hardware.  Los sprites altos suponen menos problemas, siempre que sean estrechos.</p>
+<p>Dado que estas limitaciones son complejas y dependen de muchos factores, el VDP no establece ningún límite explícito en el número de sprites que un usuario puede configurar como sprites de hardware.  Hacerlo supondría una carga adicional para el sistema de salida y restringiría aún más el número de sprites de hardware que se podrían mostrar.  Depende de ti experimentar y ver qué te funciona mejor.</p>
+<h2 id="cursor-del-raton">Cursor del ratón</h2>
+<h3 id="mouse-cursor"><code>VDU 23, 27, &amp;40, hotX, hotY</code>: Configurar un nuevo cursor del ratón</h3>
+<p>Configura un nuevo cursor del ratón utilizando el mapa de bits seleccionado actualmente, con su posición de zona activa en <code>hotX</code>, <code>hotY</code>.  El <code>cursorId</code> del cursor recién creado será el mismo que el identificador de 16 bits del mapa de bits seleccionado actualmente; por lo tanto, si has <a href="#select-bitmap-8bit">seleccionado un mapa de bits mediante un identificador de 8 bits</a>, entonces el <code>cursorId</code> será <code>64000 + n</code>, donde <code>n</code> es el identificador de 8 bits del mapa de bits.</p>
+<p>Una vez configurado un cursor de ratón de esta manera, se puede seleccionar para su visualización utilizando <a href="System-Commands.html#select-mouse-cursor"><code>VDU 23, 0, &amp;89, 3, bitmapId;</code></a>.</p>
+<p>Ten en cuenta que los ID de cursor de ratón del 0 al 18 están reservados para los cursores de ratón del sistema, y no se pueden anular.</p>
+<p>A partir de la versión 2.15.0 de VDP, los cursores del ratón se dibujan mediante sprites de hardware.  Esto mejora considerablemente su rendimiento y apariencia, pero implica que solo pueden utilizar mapas de bits en formato RGBA8888 o RGBA2222, por lo que ya no se admiten los mapas de bits mono/máscara.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.instant", "navigation.top", "search.suggest", "search.highlight", "content.tabs.link", "content.code.annotate", "content.code.copy", "content.footnote.tooltips", "content.action.edit"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

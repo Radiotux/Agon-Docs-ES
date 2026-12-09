@@ -1,0 +1,1900 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="GPIO.html">
+      
+      
+        <link rel="next" href="External-Documentation.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Actualización del Firmware - Community Agon Platform documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/extra.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#como-utilizar-la-utilidad-de-actualizacion-del-firmware-de-agon" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="Community Agon Platform documentation" class="md-header__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Community Agon Platform documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Actualización del Firmware
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="lime"  aria-label="Switch to your system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to your system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="Community Agon Platform documentation" class="md-nav__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="assets/logo.png" alt="logo">
+
+    </a>
+    Community Agon Platform documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome & getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Welcome & getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Empieza por aquí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="FAQ.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preguntas frecuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Theory-of-operation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teoría de funcionamiento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="MOS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mos/Star-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Línea de comandos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mos/API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mos/C-Functions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funciones de C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mos/Executables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formato ejecutable
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mos/Modules.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mos/System-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mos/Argument-Substitution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sustitución de argumentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mos/Keyboard.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entrada desde el teclado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VDP
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VDP
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/VDU-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos principales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/Screen-Modes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modos de pantalla
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/PLOT-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos PLOT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/System-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/Enhanced-Audio-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/Bitmaps-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de mapas de bits y sprites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/Buffered-Commands-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de comandos almacenados en buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/Context-Management-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/Copper-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de Copper Effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/Font-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de fuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/Tile-Engine.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tile Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vdp/VDP-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables VDP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="BBC-BASIC-for-Agon.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BBC Basic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="GPIO.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPIO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actualización del Firmware
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="Updating-Firmware.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actualización del Firmware
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#como-utilizar-la-utilidad-de-actualizacion-del-firmware-de-agon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cómo utilizar la utilidad de actualización del firmware de Agon
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cómo utilizar la utilidad de actualización del firmware de Agon">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problemas-al-actualizar-desde-algunas-versiones-del-firmware-del-agon-vdp-utilizando-la-utilidad-de-actualizacion-de-firmware-del-agon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problemas al actualizar desde algunas versiones del firmware del Agon VDP utilizando la utilidad de actualización de firmware del Agon
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdp-installer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cómo utilizar el instalador en línea de Agon VDP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#update-old" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actualización desde versiones anteriores del firmware
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#otras-opciones-para-actualizar-el-firmware-del-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Otras opciones para actualizar el firmware del VDP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Otras opciones para actualizar el firmware del VDP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-platformio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de PlatformIO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-otras-herramientas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de otras herramientas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recuperacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recuperación
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#como-obtener-ayuda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cómo obtener ayuda
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional resources
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Additional resources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="External-Documentation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentación externa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Third-Party-Projects.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyectos de terceros
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#como-utilizar-la-utilidad-de-actualizacion-del-firmware-de-agon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cómo utilizar la utilidad de actualización del firmware de Agon
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cómo utilizar la utilidad de actualización del firmware de Agon">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problemas-al-actualizar-desde-algunas-versiones-del-firmware-del-agon-vdp-utilizando-la-utilidad-de-actualizacion-de-firmware-del-agon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problemas al actualizar desde algunas versiones del firmware del Agon VDP utilizando la utilidad de actualización de firmware del Agon
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdp-installer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cómo utilizar el instalador en línea de Agon VDP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#update-old" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actualización desde versiones anteriores del firmware
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#otras-opciones-para-actualizar-el-firmware-del-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Otras opciones para actualizar el firmware del VDP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Otras opciones para actualizar el firmware del VDP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-platformio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de PlatformIO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-otras-herramientas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de otras herramientas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recuperacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recuperación
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#como-obtener-ayuda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cómo obtener ayuda
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/AgonPlatform/agon-docs/edit/main/docs/Updating-Firmware.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="actualizacion-del-firmware-de-agon">Actualización del Firmware de Agon</h1>
+<p>Cuando se publiquen nuevas versiones del Firmware de Agon, tendrás que actualizar tu máquina Agon para poder disfrutar de las nuevas funciones y correcciones de errores. Todos los modelos de máquinas Agon lanzados hasta la fecha pueden ejecutar las últimas versiones del Firmware de la plataforma Agon.  Esto incluye el Agon Light original, el Olimex Agon Light 2, el Agon Console8 y el Agon Light Origins Edition.</p>
+<p>El firmware de Agon se compone de dos elementos:</p>
+<ul>
+<li>El Agon MOS (el sistema operativo, que se ejecuta en la CPU eZ80)</li>
+<li>El VDP (el chip gráfico, que se ejecuta en el ESP32)</li>
+</ul>
+<p>Estos dos componentes se actualizan por separado.  Los pasos exactos para actualizar tu Agon dependerán de las versiones del firmware que tu Agon esté ejecutando actualmente.</p>
+<p>!!! Peligro «Atención»</p>
+<p>Antes de continuar, ten en cuenta que si tu Agon ejecuta una versión de MOS anterior a la 1.03, o una versión del VDP anterior a la 1.04RC3, el proceso de actualización es ligeramente diferente. Es importante que sigas las instrucciones que se encuentran <a href="#update-old">más abajo</a>.  De no hacerlo, tu Agon podría quedar inutilizable.  <a href="#recovery">Existen herramientas de recuperación</a> para restaurar tu Agon a un estado operativo, pero es mejor evitar tener que recurrir a ellas en primer lugar.</p>
+<p>La herramienta principal para actualizar el firmware de tu Agon es la <a href="https://github.com/AgonPlatform/agon-flash">utilidad de actualización de firmware de Agon</a>, también conocida como «agon-flash».  Esta herramienta se ejecuta en tu Agon y puede utilizarse para actualizar tanto el MOS como el VDP, siempre que ya estén ejecutando versiones compatibles.  La última versión de esta herramienta se puede <a href="https://github.com/AgonPlatform/agon-flash/releases/latest">descargar aquí</a>.</p>
+<p>La actualización del firmware del VDP también se puede realizar mediante el <a href="#vdp-installer">instalador del VDP de Agon</a> en línea.  Muchos usuarios consideran que esta es la forma más sencilla de actualizar el firmware del VDP.</p>
+<h2 id="como-utilizar-la-utilidad-de-actualizacion-del-firmware-de-agon">Cómo utilizar la utilidad de actualización del firmware de Agon</h2>
+<p>La utilidad de actualización del firmware de Agon se ejecuta en tu Agon y debe instalarse en la tarjeta SD que utilices con tu Agon.  Dicha tarjeta SD debe estar formateada en FAT32.</p>
+<ol>
+<li>Asegúrate de crear un directorio <strong>mos</strong> en la tarjeta microSD, si aún no existe.</li>
+<li>Coloca el archivo <a href="https://github.com/AgonPlatform/agon-flash/releases/latest/download/flash.bin">flash.bin</a> en el directorio <strong>MOS</strong></li>
+<li>Coloca los archivos de firmware en el directorio <strong>raíz</strong> de la tarjeta microSD:<ul>
+<li>Firmware MOS: nombre de archivo predeterminado «MOS.bin» (descargar la <a href="https://github.com/AgonPlatform/agon-mos/releases/latest/download/MOS.bin">última</a> versión)</li>
+<li>Firmware VDP: nombre de archivo predeterminado «firmware.bin» (descargar [la última versión]</li>
+</ul>
+</li>
+</ol>
+<p>Una vez que hayas instalado la utilidad de actualización del firmware de Agon y te hayas asegurado de que tienes los archivos de firmware más recientes en tu tarjeta SD, podrás utilizarla para actualizar el firmware de tu Agon.</p>
+<p>Como se ha indicado anteriormente, para actualizar MOS con esta herramienta, tu Agon debe tener instalada, como mínimo, la versión 1.03 de MOS. Si tienes una versión anterior de MOS, tendrás que utilizar el método anterior para actualizarlo. Consulta <a href="#update-old">más abajo</a> para obtener más detalles.</p>
+<p>Para actualizar MOS, puede utilizar el siguiente comando desde la línea de comandos de MOS:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>*flash mos MOS.bin
+</code></pre></div>
+<p>La actualización del VDP mediante esta herramienta requiere una versión del firmware del VDP que admita el proceso de actualización. Se trata de la versión VDP 1.04RC3 o posterior.  Si está utilizando una versión anterior del VDP, deberá utilizar el método anterior para actualizar el VDP.  Consulte <a href="#update-old">más abajo</a> para obtener más detalles.</p>
+<p>Para actualizar el VDP, puede utilizar el siguiente comando desde la línea de comandos de MOS:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>*flash vdp firmware.bin
+</code></pre></div>
+<p>El proceso de actualización tardará unos segundos y se te pedirá que confirmes que deseas flashear una nueva versión del firmware. Una vez que pulses «Y» para confirmar, comenzará el proceso de actualización y el Agon se reiniciará automáticamente una vez finalizado.</p>
+<p>En contadas ocasiones, puede que el Agon no se reinicie automáticamente; es posible que veas la cuenta atrás, pero que luego se quede en la pantalla de actualización. Si esto ocurre, solo tienes que pulsar el botón «reset» del Agon para reiniciarlo, o apagar y volver a encender el Agon.</p>
+<p>Al solicitar la confirmación, la herramienta mostrará una suma de comprobación CRC del archivo que estás a punto de instalar; ya no publicamos las sumas de comprobación de los archivos de firmware, ya que, en general, hemos constatado que la mayoría de los usuarios no las encontraban útiles.  (Las versiones anteriores de la herramienta de flasheo exigían introducir manualmente el número CRC como parte del comando de flasheo, lo que resultaba frustrante para los usuarios, ya que era fácil cometer errores al teclear la suma de comprobación.)  Si deseas verificar la suma de comprobación del firmware que estás a punto de instalar, puedes generar una suma de comprobación CRC32 para el archivo de firmware en tu ordenador de sobremesa utilizando una herramienta como <code>crc32</code>.</p>
+<h3 id="problemas-al-actualizar-desde-algunas-versiones-del-firmware-del-agon-vdp-utilizando-la-utilidad-de-actualizacion-de-firmware-del-agon">Problemas al actualizar desde algunas versiones del firmware del Agon VDP utilizando la utilidad de actualización de firmware del Agon</h3>
+<p>Ha habido tres versiones del firmware de Agon VDP que, lamentablemente, contenían un error que impedía que la utilidad de actualización de firmware de Agon funcionara correctamente. Estas versiones son:</p>
+<ul>
+<li>VDP 2.8.0</li>
+<li>VDP 2.12.0</li>
+<li>VDP 2.13.0</li>
+</ul>
+<h2 id="vdp-installer">Cómo utilizar el instalador en línea de Agon VDP</h2>
+<p>El <a href="https://envenomator.github.io/">instalador en línea de Agon VDP</a> es una herramienta basada en web que te permite actualizar el firmware del VDP de tu Agon sin necesidad de descargar e instalar la utilidad de actualización de firmware de Agon.</p>
+<p>El instalador en línea de Agon VDP funciona con cualquier máquina Agon, independientemente de la versión de Firmware que tenga instalada.  Sin embargo, ten en cuenta que no debes utilizar esta herramienta a menos que tengas instalado al menos MOS 1.03; si tienes una versión anterior de MOS, es muy importante que <a href="#update-old">actualizarla primero</a>.</p>
+<p>Hay dos requisitos previos para utilizar esta herramienta.</p>
+<ol>
+<li>Debes utilizar un navegador web que admita «Web Serial», como Google Chrome/Chromium, Microsoft Edge y Opera.</li>
+<li>Tu Agon debe estar conectado a tu PC (o Mac) mediante un cable de datos USB. El tipo de cable USB puede variar en función de la plataforma Agon que utilices:<ul>
+<li>el Agon Light original tiene un conector de tipo USB-A *</li>
+</ul>
+</li>
+<li>el Olimex Agon Light 2 tiene un conector de tipo USB-C</li>
+<li>el Agon Console8 tiene un conector de tipo USB-B</li>
+<li>la edición Agon Origins tiene un conector de tipo USB-B</li>
+</ol>
+<p>* El uso de un conector USB-A en el Agon Light original puede causar algunos problemas, ya que un cable de USB-A a USB-A no es un cable estándar. Si tu PC tiene un conector USB-C, es posible que puedas utilizar un cable de USB-A a USB-C.</p>
+<p>Muchas personas alimentan su Agon a través del conector USB del propio dispositivo.  Si lo haces conectando tu Agon a uno de los puertos USB de tu ordenador, siempre que el cable sea un cable de datos y no un cable solo de alimentación, ya deberías poder utilizar el instalador del VDP de Agon.  Si estás utilizando un cable solo de alimentación, tendrás que utilizar otro cable.</p>
+<p>Utilizar el instalador en línea es muy sencillo. Solo tienes que acceder al instalador, seleccionar la última versión del firmware VDP y hacer clic en el botón de actualización. Una vez completada la actualización, el Agon se reiniciará automáticamente.</p>
+<h2 id="update-old">Actualización desde versiones anteriores del firmware</h2>
+<p>Si tu Agon ejecuta versiones anteriores del firmware, tendrás que seguir un proceso diferente para actualizarlo.  Esto se debe a que las versiones de MOS anteriores a la 1.03 y las del VDP anteriores a la 1.04RC3 no son compatibles con la utilidad actual de actualización del firmware del Agon.</p>
+<p>En general, la forma más sencilla de actualizar tu Agon es seguir estos dos pasos:</p>
+<ol>
+<li>Actualiza el MOS a la última versión utilizando la <a href="https://github.com/AgonPlatform/agon-flashlegacy">utilidad de actualización de firmware heredado de Agon</a></li>
+<li>Actualiza el firmware del VDP a la última versión utilizando el <a href="https://envenomator.github.io/">instalador en línea del VDP de Agon</a></li>
+</ol>
+<p>Es muy importante que actualices primero el MOS, ya que en las primeras versiones del firmware se produjo un cambio en la forma en que el MOS y el VDP se comunicaban. Si intentas actualizar primero el VDP, no podrás ejecutar la utilidad de actualización de firmware heredada de Agon y, por lo tanto, no podrás actualizar el MOS.</p>
+<p>Tras actualizar el MOS, es posible que tu Agon parezca no funcionar correctamente.  Puede que no se inicie por completo, que solo muestre la línea de la versión del VDP o que parezca realizar el arranque pero no responda a las entradas del teclado.  Esto es normal y es el comportamiento esperado.  Una vez que hayas actualizado el firmware del VDP, tu Agon volverá a funcionar correctamente.</p>
+<h2 id="otras-opciones-para-actualizar-el-firmware-del-vdp">Otras opciones para actualizar el firmware del VDP</h2>
+<p>Si por alguna razón no puedes utilizar el instalador en línea del VDP de Agon ni la utilidad de actualización del firmware de Agon, te quedan dos opciones para actualizar el firmware del VDP.  Ten en cuenta que ninguna de estas opciones es recomendable y solo debes recurrir a ellas como último recurso.</p>
+<p>Ambas opciones requieren que tu Agon esté conectado al ordenador mediante un cable de datos USB.</p>
+<h3 id="uso-de-platformio">Uso de PlatformIO</h3>
+<p>El firmware del VDP de Agon se puede compilar a partir de su <a href="https://github.com/AgonPlatform/agon-vdp">código fuente</a> utilizando la extensión <a href="https://platformio.org">PlatformIO IDE</a> para <a href="https://code.visualstudio.com">Microsoft Visual Studio Code</a>.  Este es el método que se utiliza para desarrollar y compilar el firmware con vistas a su lanzamiento.</p>
+<p>Tendrás que descargar el código fuente, ya sea clonando el repositorio mediante <code>git</code>, o descargando el código fuente como archivo ZIP y extrayéndolo.  Cuando abras el código fuente en Visual Studio Code, desde la extensión PlatformIO, en «Tareas del proyecto &gt; esp32dev &gt; General», podrás seleccionar «Subir» para compilar y subir el firmware a tu Agon.</p>
+<p>Si no te sientes cómodo utilizando herramientas de desarrollo, probablemente esta no sea la mejor opción para ti.</p>
+<h3 id="uso-de-otras-herramientas">Uso de otras herramientas</h3>
+<p>Puedes <a href="https://github.com/envenomator/envenomator.github.io">encontrar aquí</a> instrucciones sobre el uso de otras herramientas.</p>
+<p>En general, no se recomienda el uso de estas herramientas por parte de los usuarios finales, ya que no son muy intuitivas.</p>
+<h2 id="recuperacion">Recuperación</h2>
+<p>Normalmente, la actualización del firmware de tu Agon se realizará sin problemas y no tendrás ninguna dificultad.</p>
+<p>El proceso de actualización del firmware del VDP está diseñado para ser lo más sencillo y robusto posible, y está pensado para poder recuperarse de cualquier problema.  De hecho, el VDP mantiene instaladas dos copias de su firmware, por lo que, en el improbable caso de que algo salga mal al actualizar el firmware del VDP, este simplemente no cambiará al nuevo firmware.  Esto significa que puedes actualizar tu Agon con total seguridad y sin preocupaciones.  En el caso extremadamente raro de que esto no funcione, se puede utilizar el <a href="https://envenomator.github.io/">instalador en línea del VDP de Agon</a> puede utilizarse para instalar el firmware más reciente del VDP.</p>
+<p>No es posible que el proceso de actualización de MOS sea igual de robusto, ya que no puede mantener dos copias del firmware instaladas. Sin embargo, existe una <a href="https://github.com/AgonPlatform/agon-recovery">utilidad de recuperación de Agon</a> disponible.</p>
+<p>Las instrucciones completas sobre cómo utilizar la utilidad de recuperación se <a href="https://github.com/AgonPlatform/agon-recovery#readme">encuentran aquí</a>.</p>
+<p>Las instrucciones te indicarán que, si tienes un Agon Light, un Agon Light 2 o un Agon Light Origins Edition, además de conectar tu Agon al ordenador mediante un cable de datos USB, también necesitarás dos cables Dupont hembra-hembra para realizar algunas conexiones entre los puertos de tu Agon.  Todo el proceso, incluidas las conexiones que hay que realizar, se describe con claridad.</p>
+<p>Si tienes una Agon Console8, la recuperación es un poco más compleja.  Necesitarás un ESP32 externo para llevar a cabo la recuperación.  La mayoría de los kits de desarrollo ESP32 sirven perfectamente para este propósito (hay muchas opciones, están ampliamente disponibles y se pueden comprar por menos de 5 dólares en AliExpress), o si dispones de otro sistema Agon Light que también pueda utilizarse como programador para la Agon Console8.  El proceso de recuperación es un poco más complejo, pero sigue estando bien documentado.</p>
+<h2 id="como-obtener-ayuda">Cómo obtener ayuda</h2>
+<p>Si tienes algún problema al actualizar el firmware de tu Agon, o si tienes alguna pregunta, no dudes en pedir ayuda en el <a href="https://discord.gg/sN3vXru26s">servidor de Discord de la comunidad de Agon y Console8</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.expand", "navigation.instant", "navigation.top", "search.suggest", "search.highlight", "content.tabs.link", "content.code.annotate", "content.code.copy", "content.footnote.tooltips", "content.action.edit"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

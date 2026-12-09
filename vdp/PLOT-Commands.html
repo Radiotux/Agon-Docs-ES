@@ -1,0 +1,2289 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="Screen-Modes.html">
+      
+      
+        <link rel="next" href="System-Commands.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Comandos PLOT - Community Agon Platform documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#interaccion-con-los-modos-de-pintura-de-gcol" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Community Agon Platform documentation" class="md-header__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Community Agon Platform documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Comandos PLOT
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="lime"  aria-label="Switch to your system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to your system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Community Agon Platform documentation" class="md-nav__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    Community Agon Platform documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome & getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Welcome & getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Empieza por aquí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FAQ.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preguntas frecuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Theory-of-operation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teoría de funcionamiento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MOS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Star-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Línea de comandos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/C-Functions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funciones de C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Executables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formato ejecutable
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Modules.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/System-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Argument-Substitution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sustitución de argumentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Keyboard.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entrada desde el teclado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VDP
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VDP
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../VDP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDU-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos principales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Screen-Modes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modos de pantalla
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos PLOT
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="PLOT-Commands.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos PLOT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#interaccion-con-los-modos-de-pintura-de-gcol" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interacción con los modos de pintura de GCOL
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dibujo-de-lineas-codigos-plot-00-3f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dibujo de líneas (códigos PLOT &amp;00-&amp;3F)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#codigos-de-relleno-de-lineas-codigos-plot-48-4f-58-5f-68-6f-78-7f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Códigos de relleno de líneas (códigos PLOT &amp;48-&amp;4F, &amp;58-5F, &amp;68-6F, &amp;78-&amp;7F)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#codigos-de-relleno-por-inundacion-codigos-plot-80-87-87-8f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Códigos de relleno por inundación (códigos PLOT &amp;80-&amp;87, &amp;87-8F)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#triangulos-rellenos-codigos-plot-50-57" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Triángulos rellenos (códigos PLOT &amp;50-&amp;57)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rectangulos-rellenos-codigos-plot-60-67" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rectángulos rellenos (códigos PLOT &amp;60-&amp;67)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paralelogramos-rellenos-codigos-plot-70-77" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paralelogramos rellenos (códigos PLOT &amp;70-&amp;77)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dibujo-de-circulos-codigos-plot-90-9f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dibujo de círculos (códigos PLOT &amp;90-&amp;9F)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#arcos-segmentos-y-sectores-codigos-plot-a0-b7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arcos, segmentos y sectores (códigos PLOT &amp;A0-&amp;B7) §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#elipses-codigos-plot-c0-c7-c8-cf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Elipses (códigos PLOT &amp;C0-&amp;C7, &amp;C8-&amp;CF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#copiarmover-rectangulos-codigos-plot-b8-bf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copiar/mover rectángulos (códigos PLOT &amp;B8-&amp;BF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rellenar-trazado-experimental-codigos-plot-d8-df" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rellenar trazado - Experimental (códigos PLOT &amp;D8-&amp;DF) §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bitmap-plot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trazados de mapa de bits (códigos PLOT &amp;E8-&amp;EF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#compatibilidad-con-plot-anterior-a-la-version-104-de-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compatibilidad con PLOT anterior a la versión 1.04 de VDP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#compatibilidad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compatibilidad
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="System-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Enhanced-Audio-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Bitmaps-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de mapas de bits y sprites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Buffered-Commands-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de comandos almacenados en buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Context-Management-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Copper-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de Copper Effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Font-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de fuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Tile-Engine.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tile Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDP-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables VDP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BBC-BASIC-for-Agon.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BBC Basic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GPIO.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPIO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Updating-Firmware.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actualización del Firmware
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional resources
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Additional resources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../External-Documentation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentación externa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Third-Party-Projects.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyectos de terceros
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#interaccion-con-los-modos-de-pintura-de-gcol" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interacción con los modos de pintura de GCOL
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dibujo-de-lineas-codigos-plot-00-3f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dibujo de líneas (códigos PLOT &amp;00-&amp;3F)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#codigos-de-relleno-de-lineas-codigos-plot-48-4f-58-5f-68-6f-78-7f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Códigos de relleno de líneas (códigos PLOT &amp;48-&amp;4F, &amp;58-5F, &amp;68-6F, &amp;78-&amp;7F)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#codigos-de-relleno-por-inundacion-codigos-plot-80-87-87-8f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Códigos de relleno por inundación (códigos PLOT &amp;80-&amp;87, &amp;87-8F)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#triangulos-rellenos-codigos-plot-50-57" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Triángulos rellenos (códigos PLOT &amp;50-&amp;57)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rectangulos-rellenos-codigos-plot-60-67" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rectángulos rellenos (códigos PLOT &amp;60-&amp;67)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paralelogramos-rellenos-codigos-plot-70-77" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paralelogramos rellenos (códigos PLOT &amp;70-&amp;77)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dibujo-de-circulos-codigos-plot-90-9f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dibujo de círculos (códigos PLOT &amp;90-&amp;9F)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#arcos-segmentos-y-sectores-codigos-plot-a0-b7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arcos, segmentos y sectores (códigos PLOT &amp;A0-&amp;B7) §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#elipses-codigos-plot-c0-c7-c8-cf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Elipses (códigos PLOT &amp;C0-&amp;C7, &amp;C8-&amp;CF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#copiarmover-rectangulos-codigos-plot-b8-bf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copiar/mover rectángulos (códigos PLOT &amp;B8-&amp;BF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rellenar-trazado-experimental-codigos-plot-d8-df" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rellenar trazado - Experimental (códigos PLOT &amp;D8-&amp;DF) §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bitmap-plot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trazados de mapa de bits (códigos PLOT &amp;E8-&amp;EF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#compatibilidad-con-plot-anterior-a-la-version-104-de-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compatibilidad con PLOT anterior a la versión 1.04 de VDP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#compatibilidad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compatibilidad
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/AgonPlatform/agon-docs/edit/main/docs/vdp/PLOT-Commands.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="vdu-25-comandos-plot">VDU 25: Comandos PLOT</h1>
+<p><code>VDU 25, code, x; y;</code></p>
+<p>El sistema VDP de Agon admite una serie de comandos <code>PLOT</code> a través de <code>VDU 25</code>, que se utilizan para dibujar líneas, círculos y otras formas en la pantalla.  El conjunto de comandos se hereda del BBC Micro de Acorn, además de la ROM Graphics eXtension (GXR) de Acorn.</p>
+<p>Todos los comandos PLOT enviados al VDP requieren un byte de comando, seguido de dos valores de 16 bits para las coordenadas X e Y.  El byte de comando se utiliza para especificar la operación de dibujo y el modo en el que se lleva a cabo dicha operación.</p>
+<p>La mayoría de los comandos PLOT requieren coordenadas adicionales además del único par proporcionado con el comando. El sistema gráfico funciona utilizando el concepto de un «cursor gráfico» y realiza un seguimiento de las últimas posiciones de dicho cursor.  Cada comando PLOT «empuja» una copia de la posición actual del cursor gráfico a una pila (stack) y, a continuación, desplaza el cursor gráfico a la nueva posición.  Los comandos que requieren coordenadas adicionales consultarán las últimas posiciones de la pila (stack) para determinar dichas coordenadas.</p>
+<p>La compatibilidad con los comandos PLOT ha ido aumentando con el tiempo y, a partir de la versión VDP 2.16, el Agon admite ahora todas las operaciones disponibles en un BBC Micro con una ROM GXR o en RISC OS. También se admite el conjunto básico completo de modos de dibujo de GCOL, aunque por el momento no están disponibles los rellenos de patrones.</p>
+<p>Los comandos PLOT se dividen esencialmente en una operación de dibujo y un modo que controla cómo se realiza dicha operación.  Hay 8 modos diferentes para cada operación.  El byte de comando se divide efectivamente en dos partes: los 3 bits inferiores definen el modo y los 5 bits superiores definen la operación de dibujo.</p>
+<p>A continuación se muestra el conjunto completo de códigos PLOT compatibles con el VDP del Agon.</p>
+<table>
+<thead>
+<tr>
+<th>Código PLOT</th>
+<th>(Decimal)</th>
+<th>Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&amp;00-&amp;07</td>
+<td>0-7</td>
+<td>Línea continua, incluye ambos extremos</td>
+</tr>
+<tr>
+<td>&amp;08-&amp;0F</td>
+<td>8-15</td>
+<td>Línea continua, se omite el punto final</td>
+</tr>
+<tr>
+<td>&amp;10-&amp;17</td>
+<td>16-23</td>
+<td>Línea punteada, incluye ambos extremos, el patrón se reinicia §§§§</td>
+</tr>
+<tr>
+<td>&amp;18-&amp;1F</td>
+<td>24-31</td>
+<td>Línea punteada, se omite el punto final, el patrón se reinicia §§§§</td>
+</tr>
+<tr>
+<td>&amp;20-&amp;27</td>
+<td>32-39</td>
+<td>Línea continua, se omite el primer punto</td>
+</tr>
+<tr>
+<td>&amp;28-&amp;2F</td>
+<td>40-47</td>
+<td>Línea continua, se omiten ambos puntos</td>
+</tr>
+<tr>
+<td>&amp;30-&amp;37</td>
+<td>48-55</td>
+<td>Línea punteada, se omite el primer punto, el patrón continúa §§§§</td>
+</tr>
+<tr>
+<td>&amp;38-&amp;3F</td>
+<td>56-63</td>
+<td>Línea punteada, se omiten ambos puntos, el patrón continúa §§§§</td>
+</tr>
+<tr>
+<td>&amp;40-&amp;47</td>
+<td>64-71</td>
+<td>Trazado de puntos</td>
+</tr>
+<tr>
+<td>&amp;48-&amp;4F</td>
+<td>72-79</td>
+<td>Relleno de línea a la izquierda y a la derecha hasta el área que no es fondo §§</td>
+</tr>
+<tr>
+<td>&amp;50-&amp;57</td>
+<td>80-87</td>
+<td>Relleno de triángulo</td>
+</tr>
+<tr>
+<td>&amp;58-&amp;5F</td>
+<td>88-95</td>
+<td>Relleno de línea a la derecha hasta el fondo §§</td>
+</tr>
+<tr>
+<td>&amp;60-&amp;67</td>
+<td>96-103</td>
+<td>Relleno de rectángulo</td>
+</tr>
+<tr>
+<td>&amp;68-&amp;6F</td>
+<td>104-111</td>
+<td>Relleno de línea a la izquierda y a la derecha hasta el primer plano §§</td>
+</tr>
+<tr>
+<td>&amp;70-&amp;77</td>
+<td>112-119</td>
+<td>Relleno de paralelogramo</td>
+</tr>
+<tr>
+<td>&amp;78-&amp;7F</td>
+<td>120-127</td>
+<td>Relleno de línea a la derecha hasta fuera del primer plano §§</td>
+</tr>
+<tr>
+<td>&amp;80-&amp;87</td>
+<td>128-135</td>
+<td>Relleno completo hasta fuera del fondo §§§§§</td>
+</tr>
+<tr>
+<td>&amp;88-&amp;8F</td>
+<td>136-143</td>
+<td>Relleno hasta el primer plano §§§§§</td>
+</tr>
+<tr>
+<td>&amp;90-&amp;97</td>
+<td>144-151</td>
+<td>Contorno de círculo</td>
+</tr>
+<tr>
+<td>&amp;98-&amp;9F</td>
+<td>152-159</td>
+<td>Relleno de círculo</td>
+</tr>
+<tr>
+<td>&amp;A0-&amp;A7</td>
+<td>160-167</td>
+<td>Arco circular §§§§</td>
+</tr>
+<tr>
+<td>&amp;A8-&amp;AF</td>
+<td>168-175</td>
+<td>Segmento circular §§§§</td>
+</tr>
+<tr>
+<td>&amp;B0-&amp;B7</td>
+<td>176-183</td>
+<td>Sector circular §§§§</td>
+</tr>
+<tr>
+<td>&amp;B8-&amp;BF</td>
+<td>184-191</td>
+<td>Copiar/mover rectángulo</td>
+</tr>
+<tr>
+<td>&amp;C0-&amp;C7</td>
+<td>192-199</td>
+<td>Contorno de elipse §§§§§</td>
+</tr>
+<tr>
+<td>&amp;C8-&amp;CF</td>
+<td>200-207</td>
+<td>Relleno de elipse §§§§§</td>
+</tr>
+<tr>
+<td>&amp;D0-&amp;D7</td>
+<td>208-215</td>
+<td>Sin definir</td>
+</tr>
+<tr>
+<td>&amp;D8-&amp;DF</td>
+<td>216-223</td>
+<td>Relleno de trazado (Experimental: sin definir en sistemas Acorn) §§§§</td>
+</tr>
+<tr>
+<td>&amp;E0-&amp;E7</td>
+<td>224-231</td>
+<td>No definido</td>
+</tr>
+<tr>
+<td>&amp;E8-&amp;EF</td>
+<td>232-239</td>
+<td>Trazado de mapa de bits §</td>
+</tr>
+<tr>
+<td>&amp;F0-&amp;F7</td>
+<td>240-247</td>
+<td>No definido</td>
+</tr>
+<tr>
+<td>&amp;F8-&amp;FF</td>
+<td>248-255</td>
+<td>No definido</td>
+</tr>
+</tbody>
+</table>
+<p>Dentro de cada grupo de ocho códigos de trazado, los efectos son los siguientes:</p>
+<table>
+<thead>
+<tr>
+<th>Código de trazado</th>
+<th>Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0  (8)</td>
+<td>Desplazar relativo</td>
+</tr>
+<tr>
+<td>1  (9)</td>
+<td>Trazar relativo en el color de primer plano actual</td>
+</tr>
+<tr>
+<td>2  (A)</td>
+<td>Trazar relativo en el color inverso lógico §§§</td>
+</tr>
+<tr>
+<td>3  (B)</td>
+<td>Trazar relativo en el color de fondo actual</td>
+</tr>
+<tr>
+<td>4  (C)</td>
+<td>Mover en posición absoluta</td>
+</tr>
+<tr>
+<td>5  (D)</td>
+<td>Trazar en posición absoluta con el color de primer plano actual</td>
+</tr>
+<tr>
+<td>6  (E)</td>
+<td>Trazar en posición absoluta con el color lógico inverso §§§</td>
+</tr>
+<tr>
+<td>7  (F)</td>
+<td>Trazar en posición absoluta con el color de fondo actual</td>
+</tr>
+</tbody>
+</table>
+<p>Los códigos 0-3 utilizan los datos de posición proporcionados como parte del comando como una posición relativa, sumando la posición indicada a la posición actual del cursor gráfico.  Los códigos 4-7 utilizan los datos de posición proporcionados como parte del comando como una posición absoluta, estableciendo la posición actual del cursor gráfico en la posición indicada.</p>
+<p>Los distintos comandos de trazado «Relleno de línea» tienen un efecto adicional, que consiste en ajustar la posición del cursor gráfico al borde derecho de la línea rellenada, en caso de que se haya dibujado una.</p>
+<p>§ Compatibilidad añadida en Agon Console8 VDP 2.1.0<BR>
+§§ Compatibilidad añadida en Agon Console8 VDP 2.2.0<BR>
+§§§ Compatibilidad añadida en Agon Console8 VDP 2.6.0<BR>
+§§§§ Compatibilidad añadida en Agon Console8 VDP 2.7.0<BR>
+§§§§§ Compatibilidad añadida en Agon Platform VDP 2.16.0<BR></p>
+<h2 id="interaccion-con-los-modos-de-pintura-de-gcol">Interacción con los modos de pintura de GCOL</h2>
+<p>El comando GCOL (<code>VDU 18, mode, colour</code>) se utiliza para establecer el modo de pintura del comando PLOT. El modo de pintura se utiliza para controlar cómo interactúa el comando PLOT con los píxeles existentes en la pantalla.</p>
+<p>Hasta la versión Console8 VDP 2.6.0, el único modo de pintura GCOL totalmente compatible era el modo 0, que establece el píxel en el valor de color de destino.  Este es el modo predeterminado y se utiliza si no se ha emitido ningún comando GCOL.  Existía una compatibilidad limitada con el modo 4, que invierte el píxel, pero solo se admitía para operaciones de dibujo de líneas rectas.</p>
+<p>A partir de Console8 VDP 2.6.0, los siguientes modos están ahora disponibles para todas las operaciones de trazado actualmente compatibles:</p>
+<table>
+<thead>
+<tr>
+<th>Modo</th>
+<th>Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Establece el píxel en pantalla en el valor de color de destino</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Realiza una operación OR con el píxel en pantalla</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Realiza una operación AND con el píxel en pantalla</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Realiza una operación EOR con el píxel en pantalla</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Invierte el píxel en pantalla</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Sin operación</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Realiza una operación AND entre el inverso del color especificado y el píxel en pantalla</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Realiza una operación OR entre el inverso del color especificado y el píxel en pantalla</td>
+</tr>
+</tbody>
+</table>
+<p>Los comandos PLOT que utilizan un código de trazado «inverso» son esencialmente idénticos a establecer un modo de pintura GCOL de 4, y anularán temporalmente el modo de pintura GCOL actual si se ha establecido un modo de pintura GCOL diferente.</p>
+<p>Nota: actualmente, el Agon no admite números de modo de pintura GCOL fuera del rango 0-7; cualquier comando enviado con un número mayor se ignorará. En los sistemas Acorn, estos números podían utilizarse para otras acciones, como los rellenos de patrones.</p>
+<h2 id="dibujo-de-lineas-codigos-plot-00-3f">Dibujo de líneas (códigos PLOT &amp;00-&amp;3F)</h2>
+<p>Para todos los códigos PLOT de dibujo de líneas, la posición indicada con el comando PLOT es el punto final de la línea. El punto inicial de la línea es la última posición de la pila (stack) del cursor gráfico.</p>
+<p>En Agon Console8 VDP 2.7.0 se añadió la compatibilidad con el trazado de líneas punteadas.  El patrón predeterminado es 1 píxel encendido, 1 píxel apagado, pero esto se puede modificar mediante el comando <code>VDU 23, 6, n1-n8</code>, que admite 8 bytes de datos. La longitud del patrón se puede establecer mediante <code>VDU 23, 0, 242, n</code>, donde n es el número de píxeles del patrón.  Si se establece una longitud de cero, se restablecerá el patrón predeterminado con una longitud de 8.  Al trazar una línea, el patrón se repite tantas veces como sea necesario para trazarla y se utilizará a partir del bit más alto de los datos del patrón, repitiéndose tantas veces como sea necesario para trazar toda la línea.</p>
+<h2 id="codigos-de-relleno-de-lineas-codigos-plot-48-4f-58-5f-68-6f-78-7f">Códigos de relleno de líneas (códigos PLOT &amp;48-&amp;4F, &amp;58-5F, &amp;68-6F, &amp;78-&amp;7F)</h2>
+<p>Estos diversos códigos PLOT rellenarán líneas horizontales en la pantalla. Al ejecutar un relleno de línea, el sistema gráfico escaneará la línea para encontrar las posiciones de inicio y fin adecuadas, en función del código PLOT utilizado y del contenido de la pantalla. La posición final de fin calculada se insertará en la pila del cursor gráfico.</p>
+<h2 id="codigos-de-relleno-por-inundacion-codigos-plot-80-87-87-8f">Códigos de relleno por inundación (códigos PLOT &amp;80-&amp;87, &amp;87-8F)</h2>
+<p>Estos códigos PLOT realizarán un relleno por inundación a partir de la ubicación inicial especificada.</p>
+<p>Nota: debido a la forma en que funciona el sistema gráfico en el Agon, los distintos códigos PLOT de relleno de líneas y relleno en masa se ejecutarán de forma inmediata, lo que provocará que también se realicen cualquier otra operación de dibujo en cola. Esto es necesario para garantizar que la pila del cursor gráfico se mantenga debidamente actualizada.  En el futuro, es posible que ofrezcamos una opción que permita omitir la actualización de la pila del cursor gráfico y que estos PLOT se pongan en cola.</p>
+<h2 id="triangulos-rellenos-codigos-plot-50-57">Triángulos rellenos (códigos PLOT &amp;50-&amp;57)</h2>
+<p>Los triángulos rellenos se dibujan utilizando las dos últimas posiciones de la pila del cursor gráfico y la posición indicada con el comando PLOT.</p>
+<p>El comportamiento del comando de relleno de triángulos ha cambiado ligeramente en Agon Console8 VDP 2.6.0, y es posible que observes algunas diferencias sutiles en los píxeles exactos dibujados al utilizar este comando.  Lamentablemente, el comportamiento anterior no era compatible con los nuevos modos de pintura GCOL, por lo que hubo que modificarlo. Este comportamiento es coherente con las «buenas prácticas» generales para los algoritmos de relleno de triángulos, por lo que debería resultar más predecible y fiable.  A modo de ejemplo, con el nuevo método de trazado de triángulos es posible dibujar un abanico de triángulos utilizando un modo de pintura EOR, y no se observará que los bordes de los triángulos «se anulen entre sí», como ocurría con el comportamiento anterior.</p>
+<p>Este nuevo comportamiento no es del todo coherente con el de la BBC Micro o la ROM del GXR, pero sí lo es con los sistemas gráficos modernos y debería resultar más predecible y fiable.  En la práctica, las diferencias son mínimas y no deberían afectar a la mayoría de los programas.</p>
+<h2 id="rectangulos-rellenos-codigos-plot-60-67">Rectángulos rellenos (códigos PLOT &amp;60-&amp;67)</h2>
+<p>Los rectángulos rellenos se dibujan utilizando la última posición de la pila (stack) del cursor gráfico y la posición indicada con el comando PLOT para definir dos vértices de un rectángulo.</p>
+<h2 id="paralelogramos-rellenos-codigos-plot-70-77">Paralelogramos rellenos (códigos PLOT &amp;70-&amp;77)</h2>
+<p>Los paralelogramos requieren la definición de tres puntos. Por lo tanto, utilizarán los dos últimos puntos añadidos a la pila (stack) del cursor gráfico, junto con la posición indicada mediante el comando PLOT.</p>
+<p>Los tres puntos indicados representan tres vértices cualesquiera del paralelogramo. El primer y el último (tercer) punto se utilizan para definir vértices opuestos del paralelogramo.  El sistema gráfico calculará la cuarta esquina del paralelogramo como un punto opuesto a la segunda esquina y, a continuación, rellenará la figura.</p>
+<h2 id="dibujo-de-circulos-codigos-plot-90-9f">Dibujo de círculos (códigos PLOT &amp;90-&amp;9F)</h2>
+<p>Para dibujar un círculo es necesario definir dos puntos. Por lo tanto, se utilizará el último punto insertado en la pila (stack) del cursor gráfico, junto con la posición indicada mediante el comando PLOT. El primer punto es el centro del círculo y el segundo punto es un punto situado en la circunferencia del círculo.</p>
+<h2 id="arcos-segmentos-y-sectores-codigos-plot-a0-b7">Arcos, segmentos y sectores (códigos PLOT &amp;A0-&amp;B7) §§§§</h2>
+<p>Los arcos, segmentos y sectores requieren que se definan tres puntos. Por lo tanto, utilizarán los dos últimos puntos añadidos a la pila (stack) del cursor gráfico, junto con la posición indicada mediante el comando PLOT.</p>
+<p>Los arcos, segmentos y sectores se trazan siempre en sentido antihorario, desde un punto inicial hasta un punto final.</p>
+<p>El primer punto define el inicio del arco, segmento o sector, que es un punto situado en la circunferencia del círculo.  El segundo punto define el centro del círculo del que forma parte el arco, segmento o sector.  La distancia entre el primer punto y el segundo define el radio del círculo.  El punto final (especificado con el comando PLOT) define el final del arco, segmento o sector.  Este punto no tiene por qué estar en la circunferencia del círculo, y el sistema gráfico calculará el punto de la circunferencia en el que termina el arco, el segmento o el sector. En cambio, el punto final se utiliza, en la práctica, para definir el ángulo del arco.</p>
+<h2 id="elipses-codigos-plot-c0-c7-c8-cf">Elipses (códigos PLOT &amp;C0-&amp;C7, &amp;C8-&amp;CF)</h2>
+<p>El dibujo de elipses también requiere la definición de tres puntos. Se utilizan los dos últimos puntos insertados en la pila (stack) del cursor gráfico, junto con la posición indicada mediante el comando PLOT.</p>
+<p>El primer punto se utilizará para marcar el centro de la elipse.  El segundo punto es un punto «más exterior» situado a la misma altura que el punto central de la elipse que se desea dibujar.  El último punto proporcionado con el comando PLOT es el punto más alto o más bajo de la elipse.</p>
+<p>Esto permite dibujar elipses que no estén alineadas con los ejes; es decir, admite el dibujo de una elipse «deformada».</p>
+<h2 id="copiarmover-rectangulos-codigos-plot-b8-bf">Copiar/mover rectángulos (códigos PLOT &amp;B8-&amp;BF)</h2>
+<p>Estos códigos PLOT se interpretan de forma ligeramente diferente a los demás.  El objetivo de estos comandos es copiar o mover un rectángulo de píxeles de una ubicación a otra.  El rectángulo viene definido por las dos últimas posiciones de la pila (stack) del cursor gráfico, y la posición indicada con el comando PLOT es el destino al que se copiará el rectángulo.</p>
+<p>Una operación de «desplazamiento» copiará el rectángulo a la nueva ubicación y, a continuación, borrará el rectángulo original utilizando el color de fondo definido actualmente.  (Nota: el modo de pintura de fondo GCOL <em>no</em> se utiliza al rellenar el rectángulo original; los píxeles se establecerán con el color de fondo).  Una operación de «copia» copiará el rectángulo a la nueva ubicación, pero dejará el rectángulo original en su sitio.</p>
+<table>
+<thead>
+<tr>
+<th>Código PLOT</th>
+<th>Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&amp;B8</td>
+<td>Mover el cursor respecto a la última posición</td>
+</tr>
+<tr>
+<td>&amp;B9</td>
+<td>Desplazamiento relativo del rectángulo</td>
+</tr>
+<tr>
+<td>&amp;BA</td>
+<td>Copia relativa del rectángulo</td>
+</tr>
+<tr>
+<td>&amp;BB</td>
+<td>Copia relativa del rectángulo</td>
+</tr>
+<tr>
+<td>&amp;BC</td>
+<td>Mover el cursor a una posición absoluta</td>
+</tr>
+<tr>
+<td>&amp;BD</td>
+<td>Desplazamiento absoluto del rectángulo</td>
+</tr>
+<tr>
+<td>&amp;BE</td>
+<td>Copia absoluta del rectángulo</td>
+</tr>
+<tr>
+<td>&amp;BF</td>
+<td>Copia absoluta del rectángulo</td>
+</tr>
+</tbody>
+</table>
+<h2 id="rellenar-trazado-experimental-codigos-plot-d8-df">Rellenar trazado - Experimental (códigos PLOT &amp;D8-&amp;DF) §§§§</h2>
+<p>La capacidad de dibujar una ruta rellena se añadió en la versión 2.7.0 de Agon Console8 VDP. Este comando no formaba parte del conjunto original de comandos PLOT de Acorn, ni en el BBC Micro, ni en su ROM de extensión gráfica, ni en los sistemas operativos posteriores de Acorn Archimedes.  Por lo tanto, por el momento debe considerarse experimental. Aunque en el momento de redactar esta documentación se considera poco probable que este comando sufra cambios, <em>sí</em> es posible que se elimine o se modifique en futuras versiones.</p>
+<p>Este comando rellenará una ruta definida por un número arbitrario de puntos.  La ruta debe tener una longitud mínima de tres puntos.</p>
+<p>Dado que la ruta tiene una longitud arbitraria, el funcionamiento de este comando difiere del de otros comandos PLOT.</p>
+<p>Todas las nuevas trayectorias comenzarán con los dos últimos puntos añadidos a la pila (stack) del cursor gráfico, más la posición indicada con el comando PLOT.  De este modo, la trayectoria comienza con tres puntos y, por lo tanto, si no se reciben comandos posteriores para ampliarla, se dibujará un triángulo.</p>
+<p>Si el siguiente comando VDU recibido inmediatamente después de un comando de trazado de «trayectoria de relleno» es también un comando PLOT de «trayectoria de relleno» coincidente, la trayectoria se ampliará con la nueva posición indicada en el comando PLOT.  Si el siguiente comando VDU no es un comando PLOT de «trayectoria de relleno» coincidente, la trayectoria se considerará completa, es decir, se cerrará conectando el último punto con el primero y el sistema gráfico rellenará entonces el área definida por la trayectoria.</p>
+<p>Tenga en cuenta que cualquier comando PLOT de «desplazamiento» se interpretará como el cierre de la ruta actual.  Aunque los comandos PLOT de posicionamiento absoluto y relativo pueden combinarse al trazar una ruta, el cambio entre diferentes códigos (como de comandos PLOT de «primer plano» a «fondo») se interpretará como el cierre de la ruta actual y el inicio de una nueva.</p>
+<p>Si se reciben otros comandos VDU tras un comando PLOT de «rellenar trazado», se considerará que el trazado está completo y el sistema gráfico rellenará el área definida por el trazado. Del mismo modo, si hay un retraso significativo entre la recepción por parte del VDP de los comandos PLOT de «rellenar trazado» , incluso si el siguiente comando utiliza un código PLOT coincidente, se considerará que el trazado está completo y el sistema gráfico rellenará el área definida por el trazado.</p>
+<p>Como consecuencia de este modo de funcionamiento, no es posible introducir de forma interactiva varios comandos PLOT de «rellenar trazado» uno tras otro en el indicador de comandos de BASIC utilizando comandos separados en varias líneas, ya que el sistema interpretará la salida de caracteres para la introducción de comandos como el cierre del trazado actual.  En su lugar, los trazados de relleno deben definirse en una única secuencia de comandos, sin interrupciones por otros comandos VDU, normalmente como parte de un programa.</p>
+<h2 id="bitmap-plot">Trazados de mapa de bits (códigos PLOT &amp;E8-&amp;EF)</h2>
+<p>Los trazados de mapa de bits dibujarán en pantalla el mapa de bits seleccionado actualmente.</p>
+<p>Antes de poder utilizar un trazo de mapa de bits, se debe seleccionar un mapa de bits válido mediante <code>VDU 23, 27, 0, id</code> o <code>VDU 23, 27, &amp;20, bufferId;</code>.</p>
+<p>Los trazos de mapa de bits solo dibujarán en pantalla los píxeles no transparentes.  Cuando se utilizan PLOT de «primer plano», el mapa de bits se dibuja en pantalla utilizando el modo de pintura GCOL de primer plano actual y el color del mapa de bits.  Cuando se utilizan PLOT de «fondo», el mapa de bits se dibuja en pantalla utilizando el modo de pintura GCOL de fondo actual y el color de fondo seleccionado en ese momento.  Los modos de trazado inverso invierten los píxeles en pantalla que se corresponden con los píxeles no transparentes del mapa de bits.</p>
+<p>A partir de la versión 2.9.0 del VDP de Console8, es posible establecer una matriz de transformación afín que se aplicará a los trazados de mapas de bits.  Esto permite escalar, rotar, inclinar y desplazar los mapas de bits al dibujarlos en pantalla. La matriz de transformación se configura mediante <code>VDU 23, 0, &amp;96, 1, bufferId;</code>, tal y como se documenta en la documentación de <a href="System-Commands.html">Comandos del sistema</a>.  La API de comandos almacenados en buffer proporciona comandos para establecer y manipular la matriz de transformación, y está documentada en la documentación de <a href="Buffered-Commands-API.html">Comandos almacenados en buffer</a>.</p>
+<h2 id="compatibilidad-con-plot-anterior-a-la-version-104-de-vdp">Compatibilidad con PLOT anterior a la versión 1.04 de VDP</h2>
+<p>Antes de la versión VDP 1.04, la compatibilidad con el comando PLOT era muy limitada, no admitía el posicionamiento relativo y presentaba interpretaciones erróneas e incorrectas de algunos de los códigos PLOT. A partir de la versión VDP 1.04, la compatibilidad con el comando PLOT ha mejorado considerablemente y ahora es mucho más compatible con el BBC Micro y la ROM GXR.</p>
+<p>El error más significativo era la interpretación errónea de varios comandos «move», que se interpretaban como «draw».  Como resultado, es posible que algunos programas escritos para versiones anteriores del Firmware del VDP ya no funcionen correctamente.  Sin embargo, corregir estos programas suele ser muy sencillo y, por lo general, solo implica cambiar el código PLOT utilizado.</p>
+<h2 id="compatibilidad">Compatibilidad</h2>
+<p>Si el VDP no reconoce una operación de trazado, la ignorará. Esto te permite escribir programas que «detecten» si el VDP admite una operación de trazado concreta y, en caso afirmativo, la utilicen; o, en caso contrario, recurran a una alternativa.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.instant", "navigation.top", "search.suggest", "search.highlight", "content.tabs.link", "content.code.annotate", "content.code.copy", "content.footnote.tooltips", "content.action.edit"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

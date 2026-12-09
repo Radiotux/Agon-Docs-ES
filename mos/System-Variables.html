@@ -1,0 +1,2130 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="Modules.html">
+      
+      
+        <link rel="next" href="Argument-Substitution.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Variables del sistema - Community Agon Platform documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tipos-de-variables-de-sistema" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Community Agon Platform documentation" class="md-header__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Community Agon Platform documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Variables del sistema
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="lime"  aria-label="Switch to your system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to your system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Community Agon Platform documentation" class="md-nav__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    Community Agon Platform documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome & getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Welcome & getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Empieza por aquí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FAQ.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preguntas frecuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Theory-of-operation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teoría de funcionamiento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MOS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Star-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Línea de comandos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="C-Functions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funciones de C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Executables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formato ejecutable
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Modules.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables del sistema
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="System-Variables.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tipos-de-variables-de-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipos de variables de sistema
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#denominacion-de-las-variables-del-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Denominación de las variables del sistema
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-de-ruta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables de ruta
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Variables de ruta">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#system-path-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables de ruta del sistema: Run$Path y Moslet$Path
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-de-aplicacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables de aplicación
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#alias-de-comandos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alias de comandos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Alias de comandos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#file-type-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alias de tipo «cargar/ejecutar archivo»
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLI
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CLI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cliprompt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLI$Prompt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#autopaged" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLI$AutoPaged
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#obey-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Archivos «obey»: Obey$Dir
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#time-and-date" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hora y fecha: Sys$Date, Sys$Time y Sys$Year
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hotkeys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Teclas de acceso rápido: Hotkey$&lt;n&gt;
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sistema
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#codigos-de-retorno" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Códigos de retorno
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Argument-Substitution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sustitución de argumentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Keyboard.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entrada desde el teclado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VDP
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VDP
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../VDP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/VDU-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos principales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/Screen-Modes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modos de pantalla
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/PLOT-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos PLOT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/System-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/Enhanced-Audio-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/Bitmaps-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de mapas de bits y sprites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/Buffered-Commands-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de comandos almacenados en buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/Context-Management-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/Copper-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de Copper Effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/Font-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de fuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/Tile-Engine.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tile Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vdp/VDP-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables VDP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BBC-BASIC-for-Agon.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BBC Basic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GPIO.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPIO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Updating-Firmware.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actualización del Firmware
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional resources
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Additional resources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../External-Documentation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentación externa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Third-Party-Projects.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyectos de terceros
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tipos-de-variables-de-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipos de variables de sistema
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#denominacion-de-las-variables-del-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Denominación de las variables del sistema
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-de-ruta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables de ruta
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Variables de ruta">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#system-path-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables de ruta del sistema: Run$Path y Moslet$Path
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-de-aplicacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables de aplicación
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#alias-de-comandos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alias de comandos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Alias de comandos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#file-type-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alias de tipo «cargar/ejecutar archivo»
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLI
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CLI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cliprompt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLI$Prompt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#autopaged" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLI$AutoPaged
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#obey-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Archivos «obey»: Obey$Dir
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#time-and-date" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hora y fecha: Sys$Date, Sys$Time y Sys$Year
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hotkeys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Teclas de acceso rápido: Hotkey$&lt;n&gt;
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sistema
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#codigos-de-retorno" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Códigos de retorno
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/AgonPlatform/agon-docs/edit/main/docs/mos/System-Variables.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="variables-del-sistema">Variables del sistema</h1>
+<p>Las variables del sistema son variables globales que almacenan diversos ajustes relacionados con diferentes partes del entorno actual del sistema operativo. MOS admite varios tipos de variables del sistema, y el sistema las utiliza de diversas formas.</p>
+<p>Las aplicaciones y los programas pueden utilizar las variables de sistema para sus propias necesidades. MOS proporciona dos llamadas a la API que permiten leer y escribir variables desde el código de la aplicación, y la línea de comandos también cuenta con varios comandos que hacen uso de las variables de sistema.</p>
+<p>Las variables de sistema son una nueva característica añadida a MOS 3.0.</p>
+<h2 id="tipos-de-variables-de-sistema">Tipos de variables de sistema</h2>
+<p>Las variables de sistema pueden ser de varios tipos de datos diferentes. A continuación se enumeran los tipos de variables de sistema compatibles con MOS:</p>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Descripción</th>
+<th>Cómo establecer</th>
+<th>Cómo eliminar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cadena</td>
+<td>Una cadena de caracteres</td>
+<td><a href="Star-Commands.html#set"><code>*Set</code></a></td>
+<td><a href="Star-Commands.html#unset"><code>*Unset</code></a></td>
+</tr>
+<tr>
+<td>Entero</td>
+<td>Enteros de tres bytes</td>
+<td><a href="Star-Commands.html#seteval"><code>*SetEval</code></a></td>
+<td><a href="Star-Commands.html#unset"><code>*Unset</code></a></td>
+</tr>
+<tr>
+<td>Macros</td>
+<td>Las macros son cadenas que pueden expandirse, pasando por el mecanismo GSTrans, cuando se leen</td>
+<td><a href="Star-Commands.html#setmacro"><code>*SetMacro</code></a></td>
+<td><a href="Star-Commands.html#unset"><code>*Unset</code></a></td>
+</tr>
+<tr>
+<td>Código</td>
+<td>Se llamará a una rutina de código máquina cuando se lea o se establezca la variable. Esto permite al sistema operativo ofrecer un comportamiento más sofisticado, como el acceso a datos del reloj en tiempo real</td>
+<td>n/a</td>
+<td>n/a</td>
+</tr>
+</tbody>
+</table>
+<p>La línea de comandos utiliza el mecanismo GSTrans de diversas formas.  Por ejemplo, al establecer una variable del sistema mediante el comando <a href="Star-Commands.html#set"><code>*Set</code></a>, el valor de la cadena en la línea de comandos se pasará primero por el mecanismo GSTrans, lo que permite que las variables se expandan en la cadena antes de que se establezca la variable.  El comando <a href="Star-Commands.html#echo"><code>*Echo</code></a> también utiliza el mecanismo GSTrans, lo que permite que las variables se expandan en la cadena que se muestra en pantalla.</p>
+<h2 id="denominacion-de-las-variables-del-sistema">Denominación de las variables del sistema</h2>
+<p>Los usuarios pueden nombrar sus variables del sistema como deseen, pero hay algunas limitaciones que deben tenerse en cuenta.</p>
+<ul>
+<li>No se recomienda utilizar nombres compuestos exclusivamente por números, ya que esto puede causar dificultades en las operaciones de GSTrans a la hora de buscar una variable.  Por ejemplo, GSTrans siempre interpretará <code>&lt;123&gt;</code> como el carácter ASCII con el valor 123, en lugar de buscar el nombre como una variable.</li>
+<li>Al definir una variable, se conserva el uso de mayúsculas y minúsculas del nombre; sin embargo, la búsqueda de variables no distingue entre mayúsculas y minúsculas.  Esto significa que <code>MyVar</code> y <code>myvar</code> se consideran la misma variable.</li>
+<li>Los nombres pueden contener prácticamente cualquier carácter que no sea un espacio ni un carácter de control</li>
+<li>Al buscar variables, se pueden utilizar los caracteres comodín <code>#</code> y <code>*</code>.  <code>#</code> coincidirá con cualquier carácter único, y <code>*</code> coincidirá con cualquier número de caracteres.</li>
+</ul>
+<p>Por defecto, las variables del sistema de MOS siguen una convención de nomenclatura en la que la variable se nombra, a grandes rasgos, con el formato <code>Class$VariableName</code>.  No es obligatorio seguir esta convención, pero hacerlo puede ayudar a mantener tus variables organizadas.</p>
+<h2 id="variables-de-ruta">Variables de ruta</h2>
+<p>Las variables cuyo nombre sigue el formato <code>Name$Path</code> se consideran variables de ruta.  Al cargar o ejecutar un archivo, MOS admite anteponer a los nombres de archivo una ruta y dos puntos.  Supongamos que tenemos una variable llamada <code>Foo$Path</code>, cuyo valor está establecido en <code>/home/foo/</code>.  Si intentas cargar un archivo llamado <code>Foo:Bar</code>, el sistema buscará el archivo <code>/home/foo/Bar</code>.</p>
+<p>Las variables de ruta pueden contener varias rutas de búsqueda, separadas por comas.  Por ejemplo, si <code>Foo$Path</code> está establecida en <code>/home/foo/,/home/bar/</code>, el sistema buscará <code>Foo:Bar</code> en <code>/home/foo/Bar</code> y en <code>/home/bar/Bar</code>, y abrirá el primero que encuentre.  Si el archivo no se encuentra en ninguna de las rutas y se ha abierto para su creación o actualización, el sistema creará el archivo en la primera ruta de la lista.</p>
+<p>Es importante tener en cuenta que los directorios utilizados en las variables de ruta deben terminar con un carácter <code>/</code>. Si se omite, el sistema no podrá encontrar archivos en ese directorio.  Por ejemplo, si <code>Foo$Path</code> se establece en <code>/home/foo</code>, el sistema buscará <code>Foo:Bar</code> en <code>/home/fooBar</code>, lo cual es poco probable que sea correcto.</p>
+<h3 id="system-path-variables">Variables de ruta del sistema: <code>Run$Path</code> y <code>Moslet$Path</code></h3>
+<p>El sistema MOS utiliza dos variables de ruta, a las que asigna valores por defecto al iniciarse.  Estas son <code>Run$Path</code> y <code>Moslet$Path</code>.</p>
+<p>La variable <code>Moslet$Path</code> se utiliza para identificar el directorio donde se encuentran los programas «moslet».  Por defecto, se establecerá en <code>/mos/</code>.  Los «moslets» se diferencian de los programas normales en que están escritos para cargarse y ejecutarse desde una ubicación de memoria diferente, lo que normalmente debería permitir su uso mientras se está ejecutando otro programa.  Su finalidad es, esencialmente, permitir que se añadan nuevos comandos «star» a MOS.  Cuando ejecutas un programa, el sistema utilizará esta variable para comprobar si el programa que intentas ejecutar es un «moslet» y, de ser así, cargará el «moslet» y lo ejecutará en el espacio de memoria del «moslet».</p>
+<p>La variable <code>Run$Path</code> se utiliza para identificar los directorios en los que la línea de comandos debe buscar al intentar ejecutar un programa. Por defecto, es una variable de macro establecida en <code>&lt;Moslet$Path&gt;, ./, /bin/</code>, que proporciona la misma ruta de búsqueda predeterminada para ejecutar programas que MOS 2.</p>
+<p>Estas variables pueden redefinirse para permitirle cambiar la ubicación en la que el sistema busca moslets y programas para ejecutar.</p>
+<h2 id="variables-de-aplicacion">Variables de aplicación</h2>
+<p>Por convención, las variables de aplicación se nombran con el formato <code>App$VariableName</code>, donde <code>App</code> es el nombre de la aplicación a la que está asociada la variable.  Esto ayuda a evitar conflictos entre variables que tienen fines similares para diferentes aplicaciones.</p>
+<p>Si una aplicación se inicia mediante un archivo <code>obey</code>, a menudo el archivo «obey» establecerá una variable con el formato <code>App$Dir</code> o <code>App$Path</code> para indicar el directorio en el que se encuentra el programa, que este podrá utilizar para localizar sus recursos.  Normalmente, esto se consigue con un comando como <code>set App$Dir &lt;Obey$Dir&gt;</code>.</p>
+<h2 id="alias-de-comandos">Alias de comandos</h2>
+<p>Si se configura una variable de sistema con el formato <code>Alias$Name</code>, se creará un nuevo alias de comando que podrá utilizarse desde la línea de comandos con el nombre indicado.  Por ejemplo, se podría añadir un nuevo comando <code>Mode</code> utilizando <code>*set Alias$Mode vdu 22 %0</code>. Esto permitiría ejecutar el comando <code>mode 1</code> para cambiar el modo de pantalla al modo 1.  El comando se expandirá a <code>vdu 22 1</code> cuando se ejecute.</p>
+<p>Al intentar interpretar un comando, el intérprete de comandos de MOS comprueba primero si hay alias.  Al igual que con los comandos normales, la coincidencia del nombre del comando no distingue entre mayúsculas y minúsculas, y el comando se puede abreviar con un carácter <code>.</code>.  Así pues, si has definido el alias de comando <code>Mode</code> anteriormente y no hay otros alias que empiecen por <code>m</code>, entonces <code>*m. 1</code> se interpretará como <code>*mode 1</code>.  Solo si no se encuentra ningún alias que coincida, el sistema buscará un comando integrado que coincida.</p>
+<p>La resolución de alias se puede desactivar anteponiendo al comando el carácter <a href="Star-Commands.html#skip-aliases"><code>%</code></a>.  Así, <code>*%m.</code> omitirá la resolución de alias y ejecutará el primer comando integrado que coincida con <code>m.</code>, que en MOS 3.0 sería el <a href="Star-Commands.html#mem"><code>Mem</code></a>.  Desactivar la resolución de alias puede resultar útil en archivos de script para garantizar que se ejecuta el comando esperado y no un alias que el usuario haya podido definir.</p>
+<p>Los alias admiten <a href="Argument-Substitution.html">la sustitución de argumentos</a>.  Cualquier argumento no utilizado (más allá del último argumento utilizado) se añadirá automáticamente al final del comando resultante.</p>
+<p>Un alias puede incluir varios comandos, separados por caracteres de retorno de carro (<code>|M</code>).  Si falla un comando de una secuencia de alias, el resto de los comandos no se ejecutarán y se notificará el error.</p>
+<p>Dado que un alias añade cualquier argumento no utilizado al final del comando, el ejemplo anterior para un comando <code>mode</code> es, en realidad, erróneo.  Mientras que <code>mode 1</code> daría lugar a un comando <code>vdu 22 1</code>, <code>mode 1 2 3 4</code> daría lugar al comando <code>vdu 22 1 2 3 4</code>, que técnicamente sigue siendo un comando VDU válido, pero enviaría 3 bytes adicionales al VDP, ejecutando los comandos <code>VDU 2</code>, los comandos <code>VDU 3</code> y <code>VDU 4</code> (activar impresora, desactivar impresora y «escribir texto en el cursor de texto»), y es poco probable que ese sea el comportamiento deseado.  Por lo tanto, una versión mejor del comando sería <code>*set Alias$Mode vdu 22 %0|M#</code>.  Esto divide el alias en dos comandos separados: el primero es un <code>vdu 22</code> que pasa el primer argumento, y el segundo comando será un <code>#</code> seguido de todos los demás argumentos.  El intérprete de comandos considera que los comandos que comienzan por <code>#</code> son comentarios y los ignora.</p>
+<h3 id="file-type-variables">Alias de tipo «cargar/ejecutar archivo»</h3>
+<p>Las variables del sistema se utilizan para definir cómo deben cargarse o ejecutarse determinados archivos al utilizar los comandos <code>LoadFile</code> o <code>RunFile</code>.  Además, la CLI de MOS 3 utilizará alias de tipo de ejecución para determinar cómo ejecutar un archivo si el usuario introduce un nombre de archivo sin un comando precedente.</p>
+<p>Las variables de tipo de carga y ejecución son un tipo especial de <a href="#command-aliases">alias de comando</a> con nombres en el formato <code>Alias$@LoadType_extension</code> o <code>Alias$@RunType_extension</code>, donde <code>extension</code> coincide con la extensión del sistema de archivos para ese tipo de archivo.  Al igual que los alias de comando, estos admiten <a href="Argument-Substitution.html">la sustitución de argumentos</a>. El sistema define algunos de estos alias de forma predeterminada.</p>
+<p>Si se intenta cargar o ejecutar un archivo con una extensión que no tiene un alias correspondiente (utilizando <code>LoadFile</code> o <code>RunFile</code>), se producirá un error <code>Invalid command</code>.</p>
+<p>El sistema asignará a una variable denominada <code>LastFile$Run</code> o <code>LastFile$Load</code> la expansión del alias que se utilizó para ejecutar o cargar el archivo.  Esto puede resultar útil para la depuración, ya que permite ver exactamente qué comando (o secuencia de comandos) se ejecutó al cargar o ejecutar el archivo.</p>
+<p>Dado que los alias de carga y ejecución son, en esencia, un tipo especial de alias de comando, funcionan de la misma manera que los demás alias.  Por lo tanto, también pueden contener varios comandos, separados por caracteres de retorno de carro (<code>|M</code>), y añadirán automáticamente cualquier argumento no utilizado al final de la cadena de comando expandida.</p>
+<p>MOS 3.0 contiene algunos tipos de carga y ejecución de archivos integrados.  Estos son:</p>
+<table>
+<thead>
+<tr>
+<th>Tipo de variable</th>
+<th>Extensión de archivo</th>
+<th>Definición</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Alias$@LoadType_bin</code></td>
+<td><code>.bin</code></td>
+<td><code>Load %*0</code></td>
+<td>Cargar un archivo binario</td>
+</tr>
+<tr>
+<td><code>Alias$@LoadType_obey</code></td>
+<td><code>.obey</code></td>
+<td><code>Type %*0</code></td>
+<td>Muestra en pantalla el contenido de un archivo «obey»</td>
+</tr>
+<tr>
+<td><code>Alias$@RunType_bas</code></td>
+<td><code>.bas</code></td>
+<td><code>BBCBasic %*0</code></td>
+<td>Ejecuta un programa de BBC BASIC en formato de texto *</td>
+</tr>
+<tr>
+<td><code>Alias$@RunType_bbc</code></td>
+<td><code>.bbc</code></td>
+<td><code>BBCBasic %*0</code></td>
+<td>Ejecuta un programa en BBC BASIC *</td>
+</tr>
+<tr>
+<td><code>Alias$@RunType_bin</code></td>
+<td><code>.bin</code></td>
+<td><code>RunBin %*0</code></td>
+<td>Ejecutar un archivo binario</td>
+</tr>
+<tr>
+<td><code>Alias$@RunType_exec</code></td>
+<td><code>.exec</code></td>
+<td><code>Exec %*0</code></td>
+<td>Ejecutar un script utilizando el comando <code>*exec</code></td>
+</tr>
+<tr>
+<td><code>Alias$@RunType_obey</code></td>
+<td><code>.obey</code></td>
+<td><code>Obey %*0</code></td>
+<td>Ejecutar un script utilizando el comando <code>*obey</code></td>
+</tr>
+</tbody>
+</table>
+<p>* Los alias para ejecutar BBC BASIC dan por hecho que existe un ejecutable <code>BBCBasic.bin</code> en tu <a href="#system-path-variables">ruta de ejecución</a> actual. A menudo se trata de la versión básica de BASIC para Z80.  Si deseas utilizar la versión eZ80 de BASIC, o BASIC V, puedes cambiar el nombre de su ejecutable a <code>BBCBasic.bin</code> o redefinir las variables <code>Alias$@RunType_bas</code> y <code>Alias$@RunType_bbc</code> para que apunten al ejecutable correcto.  Por ejemplo, si tienes una copia de BBC BASIC V en tu ruta de ejecución actual, con un ejecutable llamado <code>BBCBasicV.bin</code>, podrías utilizar los siguientes comandos para redefinir los alias:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>*set Alias$@RunType_bas BBCBasicV %*0
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>*set Alias$@RunType_bbc BBCBasicV %*0
+</code></pre></div>
+<p>Es habitual que los <a href="../MOS.html#boot-script">scripts de arranque</a> configuren variables de tipo de carga y ejecución para añadir compatibilidad con otros tipos de archivo o modificar el comportamiento predeterminado.</p>
+<h2 id="cli">CLI</h2>
+<h3 id="cliprompt"><code>CLI$Prompt</code></h3>
+<p>El indicador de comandos que muestra la CLI de MOS se define mediante la variable denominada <code>CLI$Prompt</code>.  De forma predeterminada, se trata de una macro configurada como <code>&lt;Current$Dir&gt; *</code> para que coincida con el indicador predeterminado a partir de MOS 2.2.  El indicador se puede cambiar por el que se desee y, si se configura como una macro, puede incluir variables que se expandirán cuando se muestre el indicador.</p>
+<p>Si desactivas la variable <code>CLI$Prompt</code>, el sistema volverá a mostrar la línea de comandos predeterminada, que es <code>*</code>.</p>
+<p>Por ejemplo, para configurar que tu indicador se muestre en amarillo sobre fondo negro, y que los comandos vuelvan a aparecer en blanco sobre fondo negro, puedes añadir la siguiente línea a tu <a href="../MOS.html#boot-script">script de arranque</a>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>setmacro CLI$Prompt &lt;17&gt;&lt;128&gt;&lt;17&gt;&lt;11&gt;&lt;Current$Dir&gt; *&lt;17&gt;&lt;15&gt;
+</code></pre></div>
+<p>Ten en cuenta que el cambio de indicador anterior depende de que se utilicen los colores predeterminados, en los modos de 16 o 64 colores. En los modos de 2 o 4 colores, el indicador aparecerá en blanco sobre fondo negro. Funciona aprovechando el mecanismo GSTrans, que interpreta las entradas <code>&lt;123&gt;</code> como caracteres literales que deben enviarse. Esto significa que la primera parte del nuevo indicador es equivalente a <code>vdu 17 128 17 11</code>, y tras el <code>*</code>, el final es equivalente a <code>vdu 17 15</code>.</p>
+<h3 id="autopaged"><code>CLI$AutoPaged</code></h3>
+<p>Al establecer la variable <code>CLI$AutoPaged</code> en cualquier valor, se activará la función de paginación automática de la CLI, si utilizas VDP 2.14.0 o posterior, mediante <a href="../vdp/System-Commands.html#vdu-23-0-9a">activando temporalmente el modo de paginación</a>.  De forma predeterminada, esta variable no está configurada.</p>
+<p>Cuando se configura esta variable, los comandos que pueden generar una gran cantidad de salida utilizarán automáticamente el «modo de paginación» de VDP para la salida.  Esto significa que la salida se detendrá tras mostrar una página de texto y continuará cuando el usuario pulse la tecla «Shift».  Este comportamiento se aplica específicamente a <a href="Star-Commands.html#dir"><code>*Dir</code></a> (y sus diversos alias), <a href="Star-Commands.html#help"><code>*Help</code></a>, <a href="Star-Commands.html#show"><code>*Show</code></a> y <a href="Star-Commands.html#type"><code>*Type</code></a>.  Otros comandos que podrían generar una gran cantidad de salida, como la ejecución de un programa o un script, no utilizan explícitamente esta función para permitir que el usuario controle la salida.</p>
+<p>La paginación automática se aplica tanto si se utiliza la línea de comandos de MOS como si se ejecutan comandos de MOS a través de otros medios, como la API <a href="API.html#0x10-mos_oscli"><code>mos_oscli</code></a> o mediante un comando desde un programa de BBC BASIC.</p>
+<p>La compatibilidad con esta variable se añadió en MOS 3.0.1. En MOS 3.0.0, el sistema siempre utilizaba la paginación automática y esta función no se podía desactivar.</p>
+<p>Para habilitar automáticamente el modo paginado para la CLI, puedes añadir la siguiente línea a tu <a href="../MOS.html#boot-script">script de arranque</a>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>*set CLI$AutoPaged 1
+</code></pre></div>
+<h2 id="obey-files">Archivos «obey»: <code>Obey$Dir</code></h2>
+<p>Cuando se ejecuta un archivo «obey» con el comando <code>obey</code>, el sistema establece la variable <code>Obey$Dir</code> en el directorio en el que se encuentra dicho archivo. El archivo «obey» puede utilizar esta variable para localizar los recursos que necesita para ejecutarse.</p>
+<p>Cabe señalar que la variable <code>Obey$Dir</code> no incluirá el carácter <code>/</code> al final, por lo que, si la utilizas para construir una ruta de acceso a un archivo, deberás añadir tú mismo el carácter <code>/</code>.  Por ejemplo, si tienes un archivo «obey» ubicado en <code>/home/foo/</code> y deseas que, desde ese archivo, se ejecute un programa llamado <code>foo.bin</code> ubicado en el mismo directorio, tu script debería utilizar el comando <code>*RunBin &lt;Obey$Dir&gt;/foo.bin</code>.</p>
+<h2 id="time-and-date">Hora y fecha: <code>Sys$Date</code>, <code>Sys$Time</code> y <code>Sys$Year</code></h2>
+<p>MOS proporciona tres variables de sistema que muestran la información actual del reloj en tiempo real. Estas son <code>Sys$Date</code>, <code>Sys$Time</code> y <code>Sys$Year</code>.  La variable de fecha tiene el formato <code>Day, n Mon</code>. Es posible configurar estas variables, y el reloj en tiempo real debería actualizarse en consecuencia. La excepción a esto es la configuración de <code>Sys$Date</code> si el valor no puede interpretarse como una fecha válida.</p>
+<p>La información del reloj en tiempo real también se puede mostrar y actualizar mediante el comando <a href="Star-Commands.html#time"><code>*Time</code></a></p>
+<h2 id="hotkeys">Teclas de acceso rápido: <code>Hotkey$&lt;n&gt;</code></h2>
+<p>Las definiciones de teclas de acceso rápido se almacenan como variables del sistema en el formato <code>Hotkey$n</code>, donde <code>n</code> es un número del 1 al 12 que se corresponde con las teclas F1-F12 del teclado.  Las teclas de acceso rápido también se pueden definir mediante el comando <a href="Star-Commands.html#hotkey"><code>*Hotkey</code></a>.</p>
+<p>Las definiciones de teclas de acceso rápido admiten <a href="Argument-Substitution.html">sustitución de argumentos</a>.  Los argumentos no utilizados se descartan.</p>
+<p>Si una definición de tecla de acceso rápido se establece como una variable de macro (utilizando <a href="Star-Commands.html#setmacro"><code>SetMacro</code></a>), el sistema expandirá la macro cuando se pulse la tecla de acceso rápido.</p>
+<p>Una definición de tecla de acceso rápido que termine con un carácter de retorno de carro (<code>|M</code>) pulsará automáticamente la tecla de retorno de carro al pulsar la tecla de acceso rápido.  Cuando se utiliza en una CLI, esto significa que el comando se ejecutará de inmediato.  Las teclas de acceso rápido configuradas mediante el comando <a href="Star-Commands.html#hotkey"><code>*Hotkey</code></a>] añadirán automáticamente un retorno de carro al final del comando.</p>
+<p>En MOS 3.0, aunque una variable de tecla de acceso rápido puede contener técnicamente varias líneas, separadas por <code>|M</code>, el sistema solo utilizará la primera línea de la variable y el resto se descartará. Esta limitación se debe al funcionamiento del editor de líneas de MOS.</p>
+<p>Si deseas crear una tecla de acceso rápido que pueda ejecutar una secuencia de comandos, tienes dos opciones.  En primer lugar, podrías crear un archivo «obey» y definir una tecla de acceso rápido para ejecutar dicho archivo pasando todos los argumentos.  Como alternativa, podrías definir un alias de comando capaz de ejecutar una secuencia de comandos y definir una tecla de acceso rápido para utilizar ese alias.  Ten en cuenta que ambas opciones solo son adecuadas para ejecutar varios comandos de MOS y no pueden utilizarse para entradas de varias líneas en otros entornos, como la línea de comandos de BBC BASIC.</p>
+<p>Es posible que en una futura versión de MOS se añada la compatibilidad con varios comandos en una tecla de acceso rápido.</p>
+<h2 id="sistema">Sistema</h2>
+<p>Como se ha señalado anteriormente, MOS proporciona varias variables de «sistema» que permiten acceder a la información del sistema y controlar el comportamiento de MOS.</p>
+<p>Otras dos variables de sistema son la variable <code>Console</code> y la variable <code>Keyboard</code>.  Se trata de dos variables especiales de solo escritura que activan o desactivan el «modo consola» y establecen la distribución actual del teclado, respectivamente.  Estas variables reciben este nombre para que sean compatibles con versiones anteriores de MOS.</p>
+<h2 id="codigos-de-retorno">Códigos de retorno</h2>
+<p>Cuando un comando o programa finaliza su ejecución, MOS establece la variable numérica <code>Sys$ReturnCode</code> para indicar si el programa se ha ejecutado con éxito o ha fallado.  Esta variable se establece en 0 si el programa se ha ejecutado correctamente, y en un valor distinto de cero si el programa ha notificado un error.</p>
+<p>El comando <code>Try</code> también se puede utilizar para ejecutar un comando y establecer la variable de sistema <code>Try$ReturnCode</code> con el código de retorno de dicho comando.  Si se produce un error, la variable <code>Try$Error</code> también se establecerá con el mensaje de error. Esto puede resultar útil en archivos de script para detectar errores y tomar las medidas adecuadas.  La ejecución de comandos sin utilizar el comando <code>Try</code> dentro de un archivo de script (ejecutado mediante <code>exec</code> o <code>obey</code>) que fallen provocará que el script deje de ejecutarse.  A continuación, puedes utilizar el comando <code>if</code> para comprobar el código de retorno y tomar las medidas adecuadas.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.instant", "navigation.top", "search.suggest", "search.highlight", "content.tabs.link", "content.code.annotate", "content.code.copy", "content.footnote.tooltips", "content.action.edit"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

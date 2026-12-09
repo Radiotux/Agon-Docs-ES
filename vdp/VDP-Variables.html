@@ -1,0 +1,3412 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="Tile-Engine.html">
+      
+      
+        <link rel="next" href="../BBC-BASIC-for-Agon.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Variables VDP - Community Agon Platform documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#api-de-variables" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Community Agon Platform documentation" class="md-header__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Community Agon Platform documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Variables VDP
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="lime"  aria-label="Switch to your system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to your system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Community Agon Platform documentation" class="md-nav__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    Community Agon Platform documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome & getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Welcome & getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Empieza por aquí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FAQ.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preguntas frecuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Theory-of-operation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teoría de funcionamiento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MOS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Star-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Línea de comandos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/C-Functions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funciones de C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Executables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formato ejecutable
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Modules.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/System-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Argument-Substitution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sustitución de argumentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Keyboard.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entrada desde el teclado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VDP
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VDP
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../VDP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDU-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos principales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Screen-Modes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modos de pantalla
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="PLOT-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos PLOT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="System-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Enhanced-Audio-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Bitmaps-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de mapas de bits y sprites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Buffered-Commands-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de comandos almacenados en buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Context-Management-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Copper-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de Copper Effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Font-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de fuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Tile-Engine.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tile Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables VDP
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="VDP-Variables.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables VDP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#api-de-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        API de variables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rangos-de-id-de-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rangos de ID de variables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#banderas-de-prueba" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Banderas de prueba
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-del-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables del sistema
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Variables del sistema">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#comms-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes del sistema de comunicaciones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rtc-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Datos del reloj en tiempo real
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdp-mem-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Información de la memoria VDP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#keyboard-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes del teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#context-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gestión del contexto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mouse-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#key-event" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Información sobre eventos del teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#byte-de-sondeo-general" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Byte de sondeo general
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#graphics-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes/banderas de mejora del sistema gráfico
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bitmap-sprite-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes de control del sistema de mapas de bits/sprites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#response-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables de último valor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#key-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mapa de teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-vdu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables VDU
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BBC-BASIC-for-Agon.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BBC Basic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GPIO.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPIO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Updating-Firmware.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actualización del Firmware
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional resources
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Additional resources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../External-Documentation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentación externa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Third-Party-Projects.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyectos de terceros
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#api-de-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        API de variables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rangos-de-id-de-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rangos de ID de variables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#banderas-de-prueba" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Banderas de prueba
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-del-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables del sistema
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Variables del sistema">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#comms-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes del sistema de comunicaciones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rtc-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Datos del reloj en tiempo real
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdp-mem-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Información de la memoria VDP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#keyboard-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes del teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#context-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gestión del contexto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mouse-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#key-event" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Información sobre eventos del teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#byte-de-sondeo-general" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Byte de sondeo general
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#graphics-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes/banderas de mejora del sistema gráfico
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bitmap-sprite-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes de control del sistema de mapas de bits/sprites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#response-vars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables de último valor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#key-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mapa de teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-vdu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables VDU
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/AgonPlatform/agon-docs/edit/main/docs/vdp/VDP-Variables.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="variables-del-vdp">Variables del VDP</h1>
+<p>Las variables del VDP permiten tanto leer como modificar el estado del VDP.  Se pueden utilizar para habilitar una función experimental, leer o modificar el estado actual del VDP, o almacenar información para su uso en una secuencia de <a href="Buffered-Commands-API.html">comandos almacenados en buffer</a>.</p>
+<p>Las variables del VDP son valores de 16, aunque algunas variables pueden utilizar únicamente los 8 bits inferiores.  Si bien las variables se almacenan de forma nativa como valores sin signo, el VDP las interpretará como valores con signo cuando sea necesario; por ejemplo, las coordenadas gráficas pueden ser negativas, y el VDP las interpretará como tales.</p>
+<p>Actualmente, las variables se dividen en tres categorías generales: banderas de prueba, ajustes del sistema y variables de VDU.  En el futuro añadiremos más variables para mostrar el estado del sistema de audio.  A estas categorías se les han asignado amplios rangos de identificadores de variables para permitir una futura expansión y facilitar la identificación del tipo de variable.</p>
+<p>Las banderas se utilizan para habilitar una función que puede ser experimental, no estar aún totalmente implementada, cuya API pueda cambiar o que no haya sido probada por completo.</p>
+<p>Las variables de configuración del sistema proporcionan acceso a información del sistema VDP, como el uso de memoria, los datos del reloj en tiempo real y la configuración del teclado.</p>
+<p>Las variables VDU proporcionan acceso al estado del sistema gráfico, incluida información específica del contexto que puede cambiar al cambiar <a href="Context-Management-API.html">context</a>.</p>
+<p>El sistema de variables VDP se añadió en Console8 VDP 2.9.0 y, en un principio, se utilizaba únicamente para banderas de prueba.</p>
+<p>La versión Console8 VDP 2.12.0 ha añadido muchas variables nuevas que revelan el estado del VDP y permiten realizar cambios en dicho estado.  Ahora también es posible utilizar variables del VDP en comandos almacenados en buffer.  Esto permite utilizar comandos condicionales para comprobar el valor de una variable, así como leer el contenido de una variable en un buffer.</p>
+<p>En la versión VDP 2.15.0 se realizaron nuevas ampliaciones del sistema de variables del VDP, que revelan más información y funcionalidades relacionadas con <a href="Buffered-Commands-API.html#command-80">los eventos del VDP</a>.</p>
+<h2 id="api-de-variables">API de variables</h2>
+<p>Solo hay dos llamadas a la API para trabajar directamente con variables VDP: una para establecer una variable y otra para borrarla. A partir de la versión VDP 2.12.0, la API de comandos almacenados en buffer también permite leer variables en un buffer y utilizar comandos condicionales para realizar comprobaciones con respecto a una variable.</p>
+<p>Los comandos para establecer y borrar variables se describen en la <a href="System-Commands.html#vdp-var-set">documentación de comandos del sistema</a>.  En resumen, son los siguientes:</p>
+<ul>
+<li><code>VDU 23, 0, &amp;F8, variableId; value;</code>: Establecer una variable VDP</li>
+<li><code>VDU 23, 0, &amp;F9, variableId;</code>: Borrar una variable VDP</li>
+</ul>
+<p>La <a href="Buffered-Commands-API.html">API de comandos almacenados en buffer</a> también se ha actualizado para admitir el uso de variables.  Todos los comandos condicionales, como la <a href="Buffered-Commands-API.html#command-6">llamada condicional</a> y el <a href="Buffered-Commands-API.html#command-10">salto condicional a un desplazamiento</a>, admiten condiciones que se comprueban con variables VDP.  También se ha añadido un nuevo comando para <a href="Buffered-Commands-API.html#command-48">leer el valor de una variable VDP y almacenarlo en un búfer</a>, que puede utilizarse para insertar valores de variables en secuencias de comandos.</p>
+<h2 id="rangos-de-id-de-variables">Rangos de ID de variables</h2>
+<p>Todas las variables enumeradas están disponibles a partir de la versión 2.12.0 del VDP.  Las variables que se introdujeron en las versiones 2.9.0 y 2.11.0 están marcadas como tales.</p>
+<p>Los rangos generales de ID de variables son los siguientes:</p>
+<table>
+<thead>
+<tr>
+<th>Rango de ID de variables</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0001-0x00FF</td>
+<td><a href="#test-flags">Indicadores de prueba</a></td>
+</tr>
+<tr>
+<td>0x0100-0x0FFF</td>
+<td><a href="#system-variables">Variables del sistema</a></td>
+</tr>
+<tr>
+<td>0x1000-0x1FFF</td>
+<td><a href="#vdu-variables">Variables VDU</a> (sistema de gráficos/texto)</td>
+</tr>
+<tr>
+<td>0x2000-0x2FFF</td>
+<td>Reservado para variables del sistema de audio</td>
+</tr>
+<tr>
+<td>0x3000-0x3FFF</td>
+<td>Reservado para uso futuro</td>
+</tr>
+<tr>
+<td>0x4000-0xFFFF</td>
+<td>Disponibles para uso general</td>
+</tr>
+</tbody>
+</table>
+<p>El sistema no impedirá el uso de variables en los rangos reservados; sin embargo, dentro del rango de las «variables VDU», los valores que el sistema no admita directamente no se almacenarán y no podrán leerse.</p>
+<h2 id="banderas-de-prueba">Banderas de prueba</h2>
+<p>En general, las banderas de prueba se utilizan para habilitar funciones que aún no están totalmente implementadas o que pueden considerarse experimentales con una API sujeta a cambios.  Normalmente, una nueva función requerirá que se active una bandera de prueba para habilitarla hasta que la función esté totalmente implementada y se considere estable; en ese momento, el programa ya no necesitará activar la bandera para utilizar la función.  A medida que una función se desarrolla con el tiempo, es posible que los programas tengan que cambiar el valor al que han establecido el indicador de prueba para poder adoptar los nuevos cambios en la API.  Es posible que una nueva función siga reconociendo su indicador de prueba después de haber sido implementada por completo, con el fin de permitir que los programas que utilizaban versiones anteriores de su API sigan funcionando, pero esto no está garantizado.</p>
+<p>Los indicadores de prueba son, en esencia, simples variables. Por lo tanto, establecer un indicador de prueba para una función que ya se ha implementado por completo y que ya no requiere que se establezca dicho indicador no tendrá ningún efecto perjudicial. El indicador de prueba se ignorará y la función funcionará con normalidad.</p>
+<p>A partir de Console8 VDP 2.9.0, se admiten las siguientes banderas de prueba:</p>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0 (cualquiera)</td>
+<td>Habilita la función «Transformaciones afines» (disponible a partir de la versión 2.9.0)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0 (cualquiera)</td>
+<td>Habilita los sprites de hardware</td>
+</tr>
+</tbody>
+</table>
+<p>Si se establece una bandera que no se reconoce, no tendrá ningún efecto.  Esto significa que, si una función deja de ser una función de prueba y ya no requiere que se establezca una bandera para su uso, siempre que la API de la función siga siendo la misma, el software que establezca la bandera para habilitar la función seguirá funcionando.</p>
+<p>En el caso de las banderas de prueba actuales que admite el VDP, se puede establecer cualquier valor para habilitar la función, pero se recomienda encarecidamente establecer dichas banderas con un valor de cero. Es posible que las banderas futuras requieran valores específicos para controlar el funcionamiento de la función.</p>
+<p>(Algunas funciones que pueden considerarse experimentales utilizan variables fuera de este rango para activarlas. En general, esto se debe a que la función puede utilizar una variable para controlar su funcionamiento, lo cual seguirá siendo necesario una vez que la función esté plenamente implementada. No obstante, por lo general se evitará esta práctica.)</p>
+<h2 id="variables-del-sistema">Variables del sistema</h2>
+<p>En términos generales, las variables del sistema se utilizan para leer y modificar el estado y la configuración del VDP que no están relacionados <em>directamente</em> con el estado actual del contexto gráfico o el modo de pantalla. Dentro del bloque de variables del sistema hay subbloques para diferentes tipos de información del sistema.</p>
+<p>Los subrangos dentro de las variables del sistema son, a grandes rasgos, los siguientes:</p>
+<table>
+<thead>
+<tr>
+<th>Bloque</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0100-0x01FF</td>
+<td><a href="#comms-vars">Ajustes del sistema de comunicaciones</a></td>
+</tr>
+<tr>
+<td>0x0200-0x0208</td>
+<td><a href="#rtc-vars">Datos del reloj en tiempo real</a></td>
+</tr>
+<tr>
+<td>0x0209-0x020F</td>
+<td>Reservado para uso futuro</td>
+</tr>
+<tr>
+<td>0x0210-0x021F</td>
+<td><a href="#vdp-mem-vars">Información de memoria VDP</a></td>
+</tr>
+<tr>
+<td>0x0220-0x022F</td>
+<td><a href="#keyboard-vars">Configuración del teclado</a></td>
+</tr>
+<tr>
+<td>0x0230-0x023F</td>
+<td><a href="#context-vars">Gestión de contexto</a></td>
+</tr>
+<tr>
+<td>0x0240-0x024F</td>
+<td><a href="#mouse-vars">Configuración del ratón</a> *</td>
+</tr>
+<tr>
+<td>0x0250-0x025F</td>
+<td><a href="#key-event">Información de eventos del teclado</a></td>
+</tr>
+<tr>
+<td>0x0250-0x02FF</td>
+<td>Reservado para uso futuro</td>
+</tr>
+<tr>
+<td>0x0300-0x03FF</td>
+<td><a href="#graphics-settings">Configuración/indicadores de mejora del sistema gráfico</a></td>
+</tr>
+<tr>
+<td>0x0400-0x04FF</td>
+<td><a href="#bitmap-sprite-settings">Configuración de control del sistema de mapas de bits/sprites</a></td>
+</tr>
+<tr>
+<td>0x0500-0x05FF</td>
+<td><a href="#response-vars">Variables de último valor</a></td>
+</tr>
+<tr>
+<td>0x0600-0x07FF</td>
+<td>Reservado para uso futuro</td>
+</tr>
+<tr>
+<td>0x0800-0x08FF</td>
+<td><a href="#key-map">Mapa de teclado</a></td>
+</tr>
+<tr>
+<td>0x0900-0x0FFF</td>
+<td>Reservado para uso futuro</td>
+</tr>
+</tbody>
+</table>
+<p>* Las variables de configuración del ratón se añadieron a este rango en la versión 2.15.0 de VDP, ya que representan ajustes globales para el sistema del ratón.</p>
+<p>Muchas variables del sistema se pueden configurar y ajustar mediante otros comandos de VDU</p>
+<p>A partir de Console8 VDP 2.12.0, se admiten las siguientes variables del sistema:</p>
+<h3 id="comms-vars">Ajustes del sistema de comunicaciones</h3>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Se puede borrar</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0101</td>
+<td>0/1</td>
+<td></td>
+<td>X</td>
+<td>Bandera de control de flujo de hardware UART en dúplex completo. Está destinado al uso interno de MOS. Nota: al activar este indicador se interrumpirá la comunicación con MOS, a menos que se utilice una versión adecuada de MOS que admita el control de flujo en dúplex completo. La primera versión de MOS que admite esta función es MOS 3.0 alpha 3</td>
+</tr>
+<tr>
+<td>0x0102</td>
+<td>n/a</td>
+<td></td>
+<td>X</td>
+<td>Reservado para uso futuro (Tamaño del buffer en MOS para paquetes del protocolo VDP)</td>
+</tr>
+<tr>
+<td>0x0103</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>Suprime el siguiente paquete del protocolo VDP. Esta variable se borra automáticamente tras el siguiente intento de enviar un paquete del protocolo VDP (añadido en VDP 2.15.0)</td>
+</tr>
+<tr>
+<td>0x0110</td>
+<td>0/1</td>
+<td></td>
+<td>X</td>
+<td>Reservado para uso futuro (Reenvía los datos recibidos, para redireccionamiento/spool, con una versión adecuada de MOS que admita esta función)</td>
+</tr>
+</tbody>
+</table>
+<p>Al establecer la variable 0x0103 en cualquier valor, se suprimirá y descartará el siguiente paquete de protocolo VDP que se enviaría a MOS. Esto puede utilizarse para evitar que eventos específicos envíen datos a MOS, lo que podría resultar útil en determinadas circunstancias. Por ejemplo, una implementación de que intercepte eventos del teclado para mover el cursor del ratón podría utilizar esto para evitar que los eventos de teclado pertinentes se envíen a MOS.</p>
+<h3 id="rtc-vars">Datos del reloj en tiempo real</h3>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Borrable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0200</td>
+<td>0-999</td>
+<td></td>
+<td></td>
+<td>Año del reloj en tiempo real</td>
+</tr>
+<tr>
+<td>0x0201</td>
+<td>1-12</td>
+<td></td>
+<td></td>
+<td>Mes del reloj en tiempo real</td>
+</tr>
+<tr>
+<td>0x0202</td>
+<td>1-31</td>
+<td></td>
+<td></td>
+<td>Día del reloj en tiempo real</td>
+</tr>
+<tr>
+<td>0x0203</td>
+<td>0-23</td>
+<td></td>
+<td></td>
+<td>Hora del reloj en tiempo real</td>
+</tr>
+<tr>
+<td>0x0204</td>
+<td>0-59</td>
+<td></td>
+<td></td>
+<td>Minuto del reloj en tiempo real</td>
+</tr>
+<tr>
+<td>0x0205</td>
+<td>0-59</td>
+<td></td>
+<td></td>
+<td>Segundo del reloj en tiempo real</td>
+</tr>
+<tr>
+<td>0x0206</td>
+<td>0-999</td>
+<td>X</td>
+<td></td>
+<td>Milisegundos del reloj en tiempo real</td>
+</tr>
+<tr>
+<td>0x0207</td>
+<td>0-6</td>
+<td>X</td>
+<td></td>
+<td>Día de la semana del reloj en tiempo real</td>
+</tr>
+<tr>
+<td>0x0208</td>
+<td>0-366</td>
+<td>X</td>
+<td></td>
+<td>Día del año del reloj en tiempo real</td>
+</tr>
+</tbody>
+</table>
+<h3 id="vdp-mem-vars">Información de la memoria VDP</h3>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Borrable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0210</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Bytes bajos de PSRAM libre</td>
+</tr>
+<tr>
+<td>0x0211</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Bytes altos de PSRAM libre</td>
+</tr>
+<tr>
+<td>0x0212</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Número de buffers utilizados</td>
+</tr>
+</tbody>
+</table>
+<h3 id="keyboard-vars">Ajustes del teclado</h3>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Borrable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0220</td>
+<td>0-17</td>
+<td></td>
+<td></td>
+<td>Distribución del teclado (si se establece un número no válido, se pondrá a cero)</td>
+</tr>
+<tr>
+<td>0x0221</td>
+<td>0/1</td>
+<td></td>
+<td></td>
+<td>Activar/desactivar teclas de control (si se establece cualquier valor distinto de cero, se pone a 1)</td>
+</tr>
+<tr>
+<td>0x0222</td>
+<td>240-1000</td>
+<td></td>
+<td></td>
+<td>Retardo de repetición del teclado (milisegundos, redondeado al 250 más cercano)</td>
+</tr>
+<tr>
+<td>0x0223</td>
+<td>33-500</td>
+<td></td>
+<td></td>
+<td>Velocidad de repetición del teclado (caracteres por segundo)</td>
+</tr>
+<tr>
+<td>0x0224</td>
+<td>0-7</td>
+<td></td>
+<td></td>
+<td>Estado del LED del teclado (máscara de bits, valores combinados de NumLock, CapsLock y ScrollLock)</td>
+</tr>
+<tr>
+<td>0x0225</td>
+<td>0/1</td>
+<td></td>
+<td></td>
+<td>Estado del LED de NumLock del teclado (1 = encendido, 0 = apagado)</td>
+</tr>
+<tr>
+<td>0x0226</td>
+<td>0/1</td>
+<td></td>
+<td></td>
+<td>Estado del LED de CapsLock del teclado (1 = encendido, 0 = apagado)</td>
+</tr>
+<tr>
+<td>0x0227</td>
+<td>0/1</td>
+<td></td>
+<td></td>
+<td>Estado del LED de ScrollLock del teclado (1 = encendido, 0 = apagado)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="context-vars">Gestión del contexto</h3>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Borrable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0230</td>
+<td>0-255</td>
+<td></td>
+<td></td>
+<td>ID del contexto activo actual</td>
+</tr>
+</tbody>
+</table>
+<h3 id="mouse-vars">Ajustes del ratón</h3>
+<p>La compatibilidad con los ajustes del ratón en este rango se añadió en la versión 2.15 de VDP.</p>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Se puede borrar</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0240</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>ID del cursor del ratón *</td>
+</tr>
+<tr>
+<td>0x0241</td>
+<td>0/1</td>
+<td></td>
+<td>X</td>
+<td>Ratón activado. El ratón solo se puede activar si hay un ratón conectado físicamente al puerto PS/2 de tu Agon</td>
+</tr>
+<tr>
+<td>0x0242</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Posición X del cursor del ratón en coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x0243</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Posición Y del cursor del ratón en coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x0244</td>
+<td>0-7</td>
+<td>X</td>
+<td></td>
+<td>Estado de los botones del cursor del ratón.  El bit 0 indica que el botón izquierdo está pulsado, el bit 1 que el derecho y el bit 2 que el central</td>
+</tr>
+<tr>
+<td>0x0245</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Delta de la rueda del ratón</td>
+</tr>
+<tr>
+<td>0x0246</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Frecuencia de muestreo del ratón</td>
+</tr>
+<tr>
+<td>0x0247</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Resolución del ratón</td>
+</tr>
+<tr>
+<td>0x0248</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Escala del ratón</td>
+</tr>
+<tr>
+<td>0x0249</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Aceleración del ratón</td>
+</tr>
+<tr>
+<td>0x024A</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Aceleración de la rueda del ratón</td>
+</tr>
+<tr>
+<td>0x024B</td>
+<td>0/1</td>
+<td></td>
+<td>X</td>
+<td>Cursor del ratón visible</td>
+</tr>
+</tbody>
+</table>
+<p>* Al establecer el ID del cursor del ratón en un ID válido (a partir de la versión VDP 2.15), el cursor del ratón siempre se mostrará; al establecerlo en un ID no válido, se ocultará, pero no se modificará el valor almacenado. Al borrar el valor, el ID del cursor del ratón se restablecerá al valor por defecto (0) y se ocultará el cursor.  Esto también afectará a la variable «cursor del ratón visible» en consecuencia.</p>
+<h3 id="key-event">Información sobre eventos del teclado</h3>
+<p>En la versión VDP 2.15 se añadió la compatibilidad con la información sobre eventos y estados del teclado en este rango.</p>
+<p>Los valores de este rango proporcionan información sobre el último evento de teclado que se produjo.  Esto incluye todos los datos enviados a MOS al pulsar una tecla, además de algo más de información.</p>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Se puede borrar</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0250</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Byte inferior: último valor del código de tecla ASCII enviado a MOS *<BR>Byte superior: valor ASCII sin procesar del último evento de tecla</td>
+</tr>
+<tr>
+<td>0x0251</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Código de tecla virtual FabGL</td>
+</tr>
+<tr>
+<td>0x0252</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Indicador de tecla pulsada (1) o suelta (0)</td>
+</tr>
+<tr>
+<td>0x0253</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Byte de modificadores de tecla (Shift, Ctrl, Alt, etc.)</td>
+</tr>
+<tr>
+<td>0x0254</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Estado de la tecla CTRL (1 = pulsada, 0 = no pulsada)</td>
+</tr>
+<tr>
+<td>0x0255</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Estado de la tecla SHIFT (1 = pulsada, 0 = no pulsada)</td>
+</tr>
+<tr>
+<td>0x0256</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Estado de la tecla ALT IZQUIERDA (1 = pulsada, 0 = no pulsada)</td>
+</tr>
+<tr>
+<td>0x0257</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Estado de la tecla ALT DERECHA (1 = pulsada, 0 = no pulsada)</td>
+</tr>
+<tr>
+<td>0x0258</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Estado de la tecla BLOQ MAYÚS (1 = pulsada, 0 = no pulsada)</td>
+</tr>
+<tr>
+<td>0x0259</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Estado de la tecla Bloq Num (1 = pulsada, 0 = no pulsada)</td>
+</tr>
+<tr>
+<td>0x025A</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Estado de la tecla Bloq Despl (1 = pulsada, 0=sin pulsar)</td>
+</tr>
+<tr>
+<td>0x025B</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Estado de la tecla GUI (1=pulsada, 0=sin pulsar)</td>
+</tr>
+<tr>
+<td>0x025C</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Valor del código de escaneo de tecla PS/2 sin procesar, bytes 1 y 2</td>
+</tr>
+<tr>
+<td>0x025D</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Bytes 3 y 4 del código de escaneo</td>
+</tr>
+<tr>
+<td>0x025E</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Bytes 5 y 6 del código de escaneo</td>
+</tr>
+<tr>
+<td>0x025F</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Bytes 7 y 8 del código de escaneo</td>
+</tr>
+</tbody>
+</table>
+<p>* El VDP del Agon realiza algunos ajustes menores en el valor del código de tecla que envía a MOS; establece valores específicos para las cuatro teclas de flecha, además de las teclas Tab y Retroceso.  El valor sin procesar, antes de que se realizaran estos ajustes, está disponible en el byte superior de esta variable. Es posible leer por separado los dos bytes almacenados en esta variable utilizando el comando <a href="Buffered-Commands-API.html#command-48">read VDP variable</a>.  Si se solicita la variable como un valor de 8 bits en orden big-endian, se leerá el byte superior que contiene el valor sin procesar. Si se lee como un valor de 8 bits en orden little-endian, se devolverá el byte inferior que contiene el valor ajustado.</p>
+<h3 id="byte-de-sondeo-general">Byte de sondeo general</h3>
+<p>En VDP 2.15 se añadió la compatibilidad con la variable del byte de sondeo general.</p>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Borrable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0280</td>
+<td>0-255</td>
+<td></td>
+<td>X</td>
+<td>Byte de sondeo general. Será el último byte recibido con el <a href="System-Commands.html#vdu-23-0-80">comando de sondeo general</a>, y/o el devuelto a MOS en el paquete de respuesta del protocolo VDP correspondiente</td>
+</tr>
+</tbody>
+</table>
+<p>En la mayoría de los casos, configurar esta variable no tendrá ningún efecto.  Sin embargo, un <a href="Buffered-Commands-API.html#command-80">gestor de eventos de devolución de llamada</a> que esté a la espera del evento <code>0x100</code> verá esta variable como el valor recibido como parte del comando de sondeo general y podrá modificar dicho valor antes de que se reenvíe a MOS.  Esto significa, en principio, que un programador ingenioso podría utilizar el comando «sondeo general» como una forma de enviar datos desde el VDP a MOS, un byte cada vez...</p>
+<h3 id="graphics-settings">Ajustes/banderas de mejora del sistema gráfico</h3>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Borrable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0300</td>
+<td>0 (cualquiera)</td>
+<td></td>
+<td>X</td>
+<td>Indicador del motor de mosaicos (habilita los comandos de capas, disponible a partir de VDP 2.11.0)</td>
+</tr>
+<tr>
+<td>0x0310</td>
+<td>0 (cualquiera)</td>
+<td></td>
+<td>X</td>
+<td>Indicador que habilita las características de cobre</td>
+</tr>
+</tbody>
+</table>
+<h3 id="bitmap-sprite-settings">Ajustes de control del sistema de mapas de bits/sprites</h3>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Borrable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0400</td>
+<td>0 (cualquiera)</td>
+<td></td>
+<td>X</td>
+<td>Indicador de preferencia por sprites de hardware. Cuando está activada, todos los sprites se configurarán como sprites de hardware tras llamar a la API «Reset sprites», siempre que también se haya activado el indicador de prueba «Habilitar sprites de hardware»</td>
+</tr>
+</tbody>
+</table>
+<h3 id="response-vars">Variables de último valor</h3>
+<p>La compatibilidad con estas variables se añadió en la versión 2.15 del VDP.</p>
+<p>Las variables de este rango se utilizan para almacenar los valores recientes relacionados con un comando o evento que haya tenido lugar en el VDP.  Esto permite ver las respuestas o los resultados de los comandos VDU que, de otro modo, podrían no estar disponibles como <a href="#vdu-variables">variables VDU</a>.  En este momento, los siguientes comandos provocarán la actualización de estas variables:</p>
+<ul>
+<li><a href="System-Commands.html#vdu-23-0-83">Obtener el valor de un carácter en pantalla utilizando coordenadas de texto</a></li>
+<li><a href="System-Commands.html#vdu-23-0-93">Obtener el valor de un carácter en pantalla utilizando coordenadas gráficas</a></li>
+<li><a href="System-Commands.html#vdu-23-0-84">Obtener el color de un píxel en una coordenada gráfica</a></li>
+<li><a href="System-Commands.html#vdu-23-0-94">Leer una entrada de la paleta de colores</a></li>
+<li><a href="VDU-Commands.html#vdu-19">Modificar una entrada de la paleta de colores</a></li>
+<li><a href="VDU-Commands.html#vdu-20">Restablecer la paleta</a></li>
+</ul>
+<p>Cuando cualquiera de estos comandos se ejecute correctamente, se actualizarán las variables correspondientes que se describen a continuación.  A excepción de los comandos para <a href="VDU-Commands.html#vdu-19">modificar una entrada de la paleta de colores</a> y <a href="VDU-Commands.html#vdu-20">reiniciar la paleta</a>, el resto también enviará un paquete de datos del protocolo VDP de vuelta a MOS con los datos de respuesta.  Puedes evitar que se envíe el paquete de datos del protocolo VDP <a href="Buffered-Commands-API.html#command-4">cambiando temporalmente el flujo de salida</a> a <code>65535</code> y, a continuación, restableciéndolo al flujo original volviéndolo a configurar en <code>0</code> (el flujo predeterminado).  Esto impedirá que el VDP envíe el paquete de datos, pero las variables seguirán estando establecidas.</p>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Borrable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x0500</td>
+<td>0-255</td>
+<td></td>
+<td>X</td>
+<td id="last-char">Valor del último carácter leído</td>
+</tr>
+<tr>
+<td>0x0510</td>
+<td>0-255</td>
+<td></td>
+<td>X</td>
+<td id="last-colour">Último valor del color rojo</td>
+</tr>
+<tr>
+<td>0x0511</td>
+<td>0-255</td>
+<td></td>
+<td>X</td>
+<td>Último valor del color verde</td>
+</tr>
+<tr>
+<td>0x0512</td>
+<td>0-255</td>
+<td></td>
+<td>X</td>
+<td>Último valor del azul del color</td>
+</tr>
+<tr>
+<td>0x0513</td>
+<td>0-63</td>
+<td></td>
+<td>X</td>
+<td>Último valor lógico del color (es el índice de la paleta)</td>
+</tr>
+<tr>
+<td>0x0514</td>
+<td>0-63</td>
+<td></td>
+<td>X</td>
+<td>Valor físico del último color (equivalente RGB222 de las variables 0x0510-0x0512)</td>
+</tr>
+<tr>
+<td>0x0515</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>Coordenada X del último color (coordenadas gráficas)</td>
+</tr>
+<tr>
+<td>0x0516</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>Coordenada Y del último color (coordenadas gráficas)</td>
+</tr>
+</tbody>
+</table>
+<p>En el caso del comando para <a href="System-Commands.html#vdu-23-0-94">leer una entrada de la paleta de colores</a>, la paleta ya se puede leer a partir de <a href="#palette-entries">las variables VDU</a>, pero eso solo te proporcionará el valor físico del color de una entrada de la paleta.  El comando también puede leer los colores de primer plano y de fondo del texto y los gráficos seleccionados actualmente, que de otro modo solo están disponibles como sus <a href="#logical-col">valores de color lógicos</a>.</p>
+<p>Los cambios en la paleta desde <a href="VDU-Commands.html#vdu-19"><code>VDU 19</code></a> o <a href="VDU-Commands.html#vdu-20"><code>VDU 20</code></a> actualizarán las últimas variables de color y también ejecutarán cualquier <a href="Buffered-Commands-API.html#command-80">callback</a> que esté a la espera de un evento de «cambio de paleta».  En caso de reinicio de la paleta, los valores de las últimas variables de color para el rojo, el verde y el azul se establecerán todos en 0, y los valores de color lógicos y físicos se establecerán en 255.  Dado que esos no son valores válidos para los colores lógicos ni físicos, esto puede utilizarse para detectar un reinicio de la paleta.</p>
+<p>Los comandos que lean o establezcan entradas de la paleta fijarán las variables de coordenadas X e Y del último color en 32768.</p>
+<p>Establecer una entrada de la paleta cambiando directamente la variable <a href="#palette-entries">VDU</a> correspondiente hará que la paleta se actualice correctamente, pero no actualizará las variables de color de la última imagen ni provocará un evento de cambio de paleta.</p>
+<h3 id="key-map">Mapa de teclado</h3>
+<p>Las variables a partir del ID <code>0x0800</code>, hasta un total de 259 variables, contienen un mapa de valores relacionados con el teclado.  El índice dentro de este rango es el valor del código de tecla virtual de FabGL.  Cabe señalar que este <em>no</em> es el valor ASCII de una tecla.</p>
+<p>Dentro de este rango, el byte inferior de la variable es un valor booleano que indicará si esa tecla virtual está pulsada (1) o no (0). El byte superior proporciona el equivalente ASCII actual del código de tecla virtual, si procede.  Este valor puede verse modificado al pulsar una tecla modificadora, como la tecla Ctrl.  Los códigos de tecla que no tienen un equivalente ASCII, como las teclas modificadoras, las teclas de función o las teclas que no están asignadas en la distribución de teclado seleccionada actualmente, tendrán el byte superior establecido en 0.</p>
+<p>Todos los valores de este rango son de solo lectura.</p>
+<h2 id="variables-vdu">Variables VDU</h2>
+<p>Las variables VDU están numeradas en el rango &amp;1000-&amp;1FFF y se utilizan para mostrar información sobre el estado actual del sistema gráfico.  Esto incluye tanto información sobre el modo de pantalla actual como sobre el estado del contexto actual.</p>
+<p>El conjunto de variables se basa vagamente en las variables VDU disponibles en el sistema operativo RISC OS de Acorn y, cuando procede, se numeran de la misma forma. El VDP de Agon incluye numerosas ampliaciones para incorporar información adicional específica de la plataforma Agon.</p>
+<p>En general, la mayoría de las variables de este rango son específicas del [contexto gráfico] seleccionado actualmente](./Context-Management-API.md).  Esto significa que, cuando se cambia el contexto, los valores de estas variables pueden variar.  Dentro de este rango hay algunas variables específicas del modo de pantalla actual que no cambian cuando se modifica el contexto, además de variables que se derivan tanto del contexto actual como del modo de pantalla, como el número de columnas y filas de texto; en general, estas variables son de solo lectura.</p>
+<p>Parte de la información es específica del modo de pantalla actual y no cambiará si se modifica el contexto.  Esto incluye la anchura y la altura de la pantalla, el número de bancos de pantalla y el número máximo de colores lógicos para el modo de pantalla actual, así como la definición de la paleta gráfica.  Parte de la información se deriva tanto del contexto actual como del modo de pantalla, como el número de columnas y filas de texto.</p>
+<p>Todas las variables de este rango están reservadas para su uso por parte del sistema VDU.  Los valores que no se reconozcan no se almacenarán y no podrán leerse.</p>
+<p>Las variables de indicador utilizan el valor 0 para indicar que están desactivadas y el 1 para indicar que están activadas. Establecer un indicador en cualquier valor distinto de cero se considera equivalente a establecerlo en 1.</p>
+<p>Algunas variables proporcionan coordenadas.  En el caso de las variables marcadas como «coordenadas de pantalla», el origen se encuentra en la esquina superior izquierda de la pantalla y la ubicación se mide en píxeles.  En el caso de las variables marcadas como «coordenadas de caracteres», el origen se encuentra en la esquina superior izquierda de la pantalla y la ubicación se mide en caracteres.  Las variables que aparecen como «coordenadas del sistema operativo» reflejarán el sistema de coordenadas seleccionado actualmente, tal y como se define en la variable &amp;1057.  Cuando se selecciona el sistema de coordenadas predeterminado, el origen se encuentra en la esquina inferior izquierda de la pantalla y la posición se mide en unidades del sistema operativo, donde la pantalla se define como 0-1279 para X y 0-1023 para Y.</p>
+<table>
+<thead>
+<tr>
+<th>ID de variable</th>
+<th>Valor</th>
+<th>Solo lectura</th>
+<th>Borrable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x1001</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Columnas de texto de la pantalla - (caracteres)</td>
+</tr>
+<tr>
+<td>0x1002</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Filas de texto de la pantalla - (caracteres)</td>
+</tr>
+<tr>
+<td>0x1003</td>
+<td>1/3/15/63</td>
+<td>X</td>
+<td></td>
+<td>Número máximo de colores lógicos para el modo de pantalla actual</td>
+</tr>
+<tr>
+<td>0x100B</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Ancho de la pantalla en píxeles - 1</td>
+</tr>
+<tr>
+<td>0x100C</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Altura de la pantalla en píxeles - 1</td>
+</tr>
+<tr>
+<td>0x100D</td>
+<td>1/2</td>
+<td>X</td>
+<td></td>
+<td>Número de bancos de pantalla (1 para modos de buffer único, 2 para modo de doble buffer)</td>
+</tr>
+<tr>
+<td>0x1017</td>
+<td>0-255</td>
+<td></td>
+<td></td>
+<td>Grosor actual de la línea (píxeles)</td>
+</tr>
+<tr>
+<td>0x1018</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor de texto, posición X absoluta (caracteres)</td>
+</tr>
+<tr>
+<td>0x1019</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor de texto, posición X absoluta (caracteres)</td>
+</tr>
+<tr>
+<td>0x1020</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Palabra baja del contador de fotogramas (el contador de fotogramas es un valor de 32 bits)</td>
+</tr>
+<tr>
+<td>0x1021</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Palabra alta del contador de fotogramas</td>
+</tr>
+<tr>
+<td>0x1022</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Número de fotogramas de pausa en un salto de línea cuando se mantiene pulsada la tecla «Ctrl» *</td>
+</tr>
+<tr>
+<td>0x1023</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Número actual de fotogramas en espera *</td>
+</tr>
+<tr>
+<td>0x1055</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Número del modo de pantalla actual</td>
+</tr>
+<tr>
+<td>0x1056</td>
+<td>0/1</td>
+<td></td>
+<td></td>
+<td>Indicador de modos heredados</td>
+</tr>
+<tr>
+<td>0x1057</td>
+<td>0/1</td>
+<td></td>
+<td></td>
+<td>Sistema de coordenadas (0 = coordenadas de pantalla/píxel, 1 = lógicas/SO (por defecto))</td>
+</tr>
+<tr>
+<td>0x1058</td>
+<td>0/1/2<em>/3</em></td>
+<td></td>
+<td></td>
+<td>Indicador de modo paginado (0 = desactivado, 1 = activado, 2 = desactivado, pero el modo paginado temporal está activado *, 3 = activado y el modo paginado temporal está activado *)</td>
+</tr>
+<tr>
+<td>0x1059</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Recuento de filas del contexto del modo paginado *</td>
+</tr>
+<tr>
+<td>0x1066</td>
+<td>0-255</td>
+<td></td>
+<td></td>
+<td>Bandera de comportamiento del cursor, tal y como se configura mediante <a href="VDU-Commands.html#cursor-behaviour">VDU 23,16,configuración,máscara</a></td>
+</tr>
+<tr>
+<td>0x1067</td>
+<td>0/1</td>
+<td></td>
+<td></td>
+<td>Visibilidad del cursor de texto</td>
+</tr>
+<tr>
+<td>0x1068</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Columna inicial horizontal del bloque del cursor de texto</td>
+</tr>
+<tr>
+<td>0x1069</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Columna final horizontal del bloque del cursor de texto</td>
+</tr>
+<tr>
+<td>0x106A</td>
+<td>0-31</td>
+<td></td>
+<td></td>
+<td>Fila inicial vertical del bloque del cursor de texto</td>
+</tr>
+<tr>
+<td>0x106B</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Fila de fin vertical del bloque del cursor de texto</td>
+</tr>
+<tr>
+<td>0x106C</td>
+<td>0-3</td>
+<td></td>
+<td></td>
+<td>Aspecto del cursor de texto, solo escritura (0 = fijo, 1 = apagado, 2 = parpadeo rápido, 3 = parpadeo lento)</td>
+</tr>
+<tr>
+<td>0x1070</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Tipo de cursor activo (0 = cursor de texto, 1 = cursor gráfico)</td>
+</tr>
+<tr>
+<td>0x1080</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Ventana gráfica, columna izquierda, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x1081</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Ventana gráfica, fila inferior, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x1082</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Ventana gráfica, columna derecha, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x1083</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Ventana gráfica, fila superior, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x1084</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Ventana de texto, columna izquierda, coordenadas de carácter</td>
+</tr>
+<tr>
+<td>0x1085</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Ventana de texto, fila inferior, coordenadas de carácter</td>
+</tr>
+<tr>
+<td>0x1086</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Ventana de texto, columna derecha, coordenadas de carácter</td>
+</tr>
+<tr>
+<td>0x1087</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Ventana de texto, fila superior, coordenadas de carácter</td>
+</tr>
+<tr>
+<td>0x1088</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Origen de gráficos, X, coordenadas del sistema operativo</td>
+</tr>
+<tr>
+<td>0x1089</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Origen de gráficos, Y, coordenadas del sistema operativo</td>
+</tr>
+<tr>
+<td>0x108A</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor de gráficos, X, coordenadas del sistema operativo</td>
+</tr>
+<tr>
+<td>0x108B</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor gráfico, Y, coordenadas del sistema operativo</td>
+</tr>
+<tr>
+<td>0x108C</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor gráfico más antiguo, X, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x108D</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor gráfico más antiguo, Y, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x108E</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor gráfico anterior, X, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x108F</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor gráfico anterior, Y, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x1090</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor gráfico, X, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x1091</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Cursor gráfico, Y, coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x1097</td>
+<td>0-7</td>
+<td></td>
+<td></td>
+<td>Acción GCOL para el color de primer plano</td>
+</tr>
+<tr>
+<td>0x1098</td>
+<td>0-7</td>
+<td></td>
+<td></td>
+<td>Acción GCOL para el color de fondo</td>
+</tr>
+<tr>
+<td>0x1099</td>
+<td>0-63</td>
+<td></td>
+<td></td>
+<td id="logical-col">Color de primer plano (lógico) de los gráficos</td>
+</tr>
+<tr>
+<td>0x109A</td>
+<td>0-63</td>
+<td></td>
+<td></td>
+<td>Color de fondo de los gráficos (lógico)</td>
+</tr>
+<tr>
+<td>0x109B</td>
+<td>0-63</td>
+<td></td>
+<td></td>
+<td>Color de primer plano del texto (lógico)</td>
+</tr>
+<tr>
+<td>0x109C</td>
+<td>0-63</td>
+<td></td>
+<td></td>
+<td>Color de fondo del texto (lógico)</td>
+</tr>
+<tr>
+<td>0x10A1</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Número máximo de modo (sin doble buffer)</td>
+</tr>
+<tr>
+<td>0x10A2</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Tamaño de fuente X, cursor gráfico</td>
+</tr>
+<tr>
+<td>0x10A3</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Tamaño de fuente Y, cursor gráfico</td>
+</tr>
+<tr>
+<td>0x10A4</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Espaciado de fuente X, cursor gráfico</td>
+</tr>
+<tr>
+<td>0x10A5</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Espaciado de fuente Y, cursor gráfico</td>
+</tr>
+<tr>
+<td>0x10A7</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Tamaño de fuente X, cursor de texto</td>
+</tr>
+<tr>
+<td>0x10A8</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Tamaño de fuente Y, cursor de texto</td>
+</tr>
+<tr>
+<td>0x10A9</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Espaciado de fuente X, cursor de texto</td>
+</tr>
+<tr>
+<td>0x10AA</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Espaciado de fuente Y, cursor de texto</td>
+</tr>
+<tr>
+<td>0x10F2</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Longitud del patrón de línea punteada</td>
+</tr>
+<tr>
+<td>0x10F3</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Patrón de línea, bytes 0-1</td>
+</tr>
+<tr>
+<td>0x10F4</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Patrón de línea, bytes 2-3</td>
+</tr>
+<tr>
+<td>0x10F5</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Patrón de línea, bytes 4-5</td>
+</tr>
+<tr>
+<td>0x10F6</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Patrón de línea, bytes 6-7</td>
+</tr>
+<tr>
+<td>0x1100</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Ancho de la ventana de texto en caracteres</td>
+</tr>
+<tr>
+<td>0x1101</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Altura de la ventana de texto en caracteres</td>
+</tr>
+<tr>
+<td>0x1118</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Posición X del cursor de texto dentro de la ventana de texto</td>
+</tr>
+<tr>
+<td>0x1119</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Posición Y del cursor de texto dentro de la ventana de texto</td>
+</tr>
+<tr>
+<td>0x111A</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Posición X del cursor de texto en coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x111B</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Posición Y del cursor de texto en coordenadas de pantalla</td>
+</tr>
+<tr>
+<td>0x1200-0x123F</td>
+<td>0-63</td>
+<td></td>
+<td></td>
+<td id="palette-entries">Entradas de la paleta.  Asigna los colores lógicos a los colores físicos de la pantalla. Las entradas utilizadas dependerán del número de colores del modo de pantalla actual</td>
+</tr>
+<tr>
+<td>0x1300-0x13FF</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Asignación de caracteres a mapas de bits.  El valor es un identificador de mapa de bits de 16 bits, o 65535 si el carácter no está asignado.  Véase <a href="System-Commands.html#vdu-23-0-92"><code>VDU 23, 0, &amp;92, char, bitmapId;</code></a></td>
+</tr>
+<tr>
+<td>0x1400</td>
+<td></td>
+<td></td>
+<td></td>
+<td>ID del mapa de bits seleccionado actualmente (ID de mapa de bits de 16 bits)</td>
+</tr>
+<tr>
+<td>0x1401</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Número de mapas de bits utilizados</td>
+</tr>
+<tr>
+<td>0x1402</td>
+<td></td>
+<td></td>
+<td></td>
+<td>ID de transformación del mapa de bits actual. Debe establecerse en un ID de buffer que contenga una transformación afín válida. Para cambiar este valor, debe activarse la bandera de transformaciones afines</td>
+</tr>
+<tr>
+<td>0x1410</td>
+<td>0-255</td>
+<td></td>
+<td></td>
+<td>ID del sprite actual</td>
+</tr>
+<tr>
+<td>0x1411</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Número de sprites activos (no necesariamente visibles)</td>
+</tr>
+<tr>
+<td>0x1440</td>
+<td></td>
+<td></td>
+<td></td>
+<td>ID del cursor del ratón **</td>
+</tr>
+<tr>
+<td>0x1441</td>
+<td>0/1</td>
+<td></td>
+<td></td>
+<td>Ratón habilitado.  El ratón solo se puede habilitar si hay un ratón conectado físicamente al puerto PS/2 de tu Agon **</td>
+</tr>
+<tr>
+<td>0x1442</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Posición X del cursor del ratón en coordenadas de pantalla **</td>
+</tr>
+<tr>
+<td>0x1443</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Posición Y del cursor del ratón en coordenadas de pantalla **</td>
+</tr>
+<tr>
+<td>0x1444</td>
+<td>0-7</td>
+<td>X</td>
+<td></td>
+<td>Estado de los botones del cursor del ratón. El bit 0 indica que el botón izquierdo está pulsado, el bit 1 que el derecho y el bit 2 que el central **</td>
+</tr>
+<tr>
+<td>0x1445</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td>Delta de la rueda del ratón **</td>
+</tr>
+<tr>
+<td>0x1446</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Frecuencia de muestreo del ratón **</td>
+</tr>
+<tr>
+<td>0x1447</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Resolución del ratón **</td>
+</tr>
+<tr>
+<td>0x1448</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Escala del ratón **</td>
+</tr>
+<tr>
+<td>0x1449</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Aceleración del ratón **</td>
+</tr>
+<tr>
+<td>0x144A</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Aceleración de la rueda del ratón **</td>
+</tr>
+</tbody>
+</table>
+<p>* La compatibilidad con estas variables se añadió en la versión 2.14.0 de VDP<BR>
+** A partir de la versión 2.15.0 del VDP, las variables del cursor del ratón de este rango han quedado obsoletas; se recomienda utilizar las variables equivalentes del sistema del ratón <a href="#mouse-vars">mouse system variables</a>]. En versiones anteriores del VDP, la configuración del ID del cursor del ratón solo funcionaba si el ratón estaba activado<BR></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.instant", "navigation.top", "search.suggest", "search.highlight", "content.tabs.link", "content.code.annotate", "content.code.copy", "content.footnote.tooltips", "content.action.edit"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,3526 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="PLOT-Commands.html">
+      
+      
+        <link rel="next" href="Enhanced-Audio-API.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Comandos del sistema - Community Agon Platform documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#vdu-23-0-0a-n-establecer-la-linea-de-inicio-y-el-aspecto-del-cursor-de-texto" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Community Agon Platform documentation" class="md-header__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Community Agon Platform documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Comandos del sistema
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="lime"  aria-label="Switch to your system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to your system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Community Agon Platform documentation" class="md-nav__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    Community Agon Platform documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome & getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Welcome & getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Empieza por aquí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FAQ.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preguntas frecuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Theory-of-operation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teoría de funcionamiento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MOS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Star-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Línea de comandos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/C-Functions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funciones de C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Executables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formato ejecutable
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Modules.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/System-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Argument-Substitution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sustitución de argumentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Keyboard.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entrada desde el teclado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VDP
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VDP
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../VDP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDU-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos principales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Screen-Modes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modos de pantalla
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="PLOT-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos PLOT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos del sistema
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="System-Commands.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-0a-n-establecer-la-linea-de-inicio-y-el-aspecto-del-cursor-de-texto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;0A, n: Establecer la línea de inicio y el aspecto del cursor de texto §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-0b-n-establecer-la-linea-final-del-cursor-de-texto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;0B, n: Establecer la línea final del cursor de texto §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-80" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;80, n: Sondeo general
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-81-n-establecer-la-configuracion-regional-del-teclado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;81, n: Establecer la configuración regional del teclado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-82-solicitar-la-posicion-del-cursor-de-texto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;82: Solicitar la posición del cursor de texto
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-83" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;83, x; y;: Obtener el código ASCII del carácter en la posición x, y
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-84" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;84, x; y;: Obtener el color del píxel en la coordenada gráfica x, y
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-85-channel-command-args-comandos-de-audio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;85, channel, command, &lt;args&gt;: Comandos de audio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-86-obtener-las-dimensiones-de-la-pantalla-y-la-informacion-del-modo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;86: Obtener las dimensiones de la pantalla y la información del modo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-87-control-del-rtc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;87: Control del RTC *
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-88-delay-rate-led-control-del-teclado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;88, delay; rate; led: Control del teclado *
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-89-command-args-control-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, command, [&lt;args&gt;]: Control del ratón **
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="VDU 23, 0, &amp;89, command, [&lt;args&gt;]: Control del ratón **">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#enable-mouse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 0: Activar el ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-1-desactivar-el-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 1: Desactivar el ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reset-mouse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 2: Restablecer el ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#select-mouse-cursor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 3, cursorId;: Seleccionar un cursor de ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-4-x-y-establecer-la-posicion-del-cursor-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 4, x; y;: Establecer la posición del cursor del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-5-x1-y1-x2-y2-reservado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 5, x1; y1; x2; y2;: Reservado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-6-samplerate-establecer-la-frecuencia-de-muestreo-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 6, sampleRate: Establecer la frecuencia de muestreo del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-7-resolution-establecer-la-resolucion-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 7, resolution: Establecer la resolución del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-8-scaling-establecer-el-factor-de-escala-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 8, scaling: Establecer el factor de escala del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-9-acceleration-configurar-la-aceleracion-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 9, acceleration;: Configurar la aceleración del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-10-wheelacceleration-wheelacchighbyte-configurar-la-aceleracion-de-la-rueda-del-raton-admite-un-valor-de-24-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 10, wheelAcceleration; wheelAccHighByte: Configurar la aceleración de la rueda del ratón (admite un valor de 24 bits)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paquetes-de-datos-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paquetes de datos del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-8a-n-establecer-la-columna-inicial-del-cursor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;8A, n: Establecer la columna inicial del cursor §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-90" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;90, n, b1, b2, b3, b4, b5, b6, b7, b8: Redefinir el carácter n (0-255) con 8 bytes de datos §
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-91" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;91: Restablecer todos los caracteres de la fuente del sistema a su definición original §
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-92" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;92, char, bitmapId;: Asignar el carácter «char» al ID de mapa de bits que se va a mostrar §§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-93" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;93, x; y;: Obtener el código ASCII del carácter en la posición gráfica x, y §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-94" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;94, n: Lee la entrada n de la paleta de colores (devuelve un paquete de datos de color de píxel) §§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-95-command-args-comandos-de-gestion-de-fuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;95, &lt;command&gt;, [&lt;args&gt;]: Comandos de gestión de fuentes §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-96-flags-bufferid-establecer-una-matriz-de-transformacion-afin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;96, &lt;flags&gt;, &lt;bufferId&gt;;: Establecer una matriz de transformación afín §§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-98-n-activar-y-desactivar-las-teclas-de-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;98, n: Activar y desactivar las teclas de control §§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-99-virtualkey-solicitar-datos-actualizados-del-teclado-para-una-tecla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;99, virtualKey: Solicitar datos actualizados del teclado para una tecla §§§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23,0, &amp;9A: Activar temporalmente el modo paginado §§§§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9B, bufferId;: Imprime el contenido de un buffer en pantalla §§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9c-establecer-el-area-de-visualizacion-de-texto-utilizando-coordenadas-graficas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9C: Establecer el área de visualización de texto utilizando coordenadas gráficas §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9d-establece-el-area-de-visualizacion-grafica-utilizando-coordenadas-graficas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9D: Establece el área de visualización gráfica utilizando coordenadas gráficas §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9e-establecer-el-origen-grafico-utilizando-coordenadas-graficas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9E: Establecer el origen gráfico utilizando coordenadas gráficas §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9f-desplazar-el-origen-grafico-y-las-ventanas-de-visualizacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9F: Desplazar el origen gráfico y las ventanas de visualización §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-a0-bufferid-command-args-api-de-comandos-almacenados-en-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;A0, &lt;bufferId&gt;, &lt;command&gt;, [&lt;args&gt;]: API de comandos almacenados en buffer **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-a1-actualizar-el-vdp-para-uso-exclusivo-de-la-herramienta-agon-flash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;A1: Actualizar el VDP (para uso exclusivo de la herramienta Agon-flash) **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c0-n-activar-y-desactivar-el-escalado-logico-de-pantalla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C0, n: Activar y desactivar el escalado lógico de pantalla *
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c1-n-activar-o-desactivar-los-modos-heredados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C1, n: Activar o desactivar los modos heredados **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c2-command-args-motor-de-mosaicos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C2, &lt;command&gt;, [&lt;args&gt;]: Motor de mosaicos §§§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c3-intercambiar-el-buffer-de-pantalla-yo-esperar-a-vsync" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C3: Intercambiar el buffer de pantalla y/o esperar a VSYNC **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c4-command-args-funciones-copper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C4, command, [&lt;args&gt;]: Funciones «Copper» §§§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c8-command-args-api-de-gestion-de-contexto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C8, &lt;command&gt;, [&lt;args&gt;]: API de gestión de contexto §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-ca-vaciar-los-comandos-de-dibujo-actuales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;CA: Vaciar los comandos de dibujo actuales §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-f2-n-establecer-la-longitud-del-patron-de-puntos-y-rayas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;F2, n: Establecer la longitud del patrón de puntos y rayas §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdp-var-set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;F8, variableId; value;: Establecer una variable VDP §§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-f9-variableid-borrar-una-variable-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;F9, variableId;: Borrar una variable VDP §§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-fe-n-modo-consola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;FE, n: Modo consola **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-ff-cambiar-a-o-reanudar-el-modo-terminal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;FF: Cambiar a o reanudar el «modo terminal»
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#protocolo-serie-del-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protocolo serie del VDP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Protocolo serie del VDP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#eventos-del-protocolo-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Eventos del protocolo VDP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#datos-de-los-paquetes-del-teclado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Datos de los paquetes del teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Enhanced-Audio-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Bitmaps-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de mapas de bits y sprites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Buffered-Commands-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de comandos almacenados en buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Context-Management-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Copper-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de Copper Effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Font-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de fuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Tile-Engine.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tile Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDP-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables VDP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BBC-BASIC-for-Agon.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BBC Basic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GPIO.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPIO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Updating-Firmware.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actualización del Firmware
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional resources
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Additional resources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../External-Documentation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentación externa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Third-Party-Projects.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyectos de terceros
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-0a-n-establecer-la-linea-de-inicio-y-el-aspecto-del-cursor-de-texto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;0A, n: Establecer la línea de inicio y el aspecto del cursor de texto §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-0b-n-establecer-la-linea-final-del-cursor-de-texto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;0B, n: Establecer la línea final del cursor de texto §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-80" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;80, n: Sondeo general
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-81-n-establecer-la-configuracion-regional-del-teclado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;81, n: Establecer la configuración regional del teclado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-82-solicitar-la-posicion-del-cursor-de-texto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;82: Solicitar la posición del cursor de texto
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-83" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;83, x; y;: Obtener el código ASCII del carácter en la posición x, y
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-84" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;84, x; y;: Obtener el color del píxel en la coordenada gráfica x, y
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-85-channel-command-args-comandos-de-audio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;85, channel, command, &lt;args&gt;: Comandos de audio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-86-obtener-las-dimensiones-de-la-pantalla-y-la-informacion-del-modo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;86: Obtener las dimensiones de la pantalla y la información del modo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-87-control-del-rtc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;87: Control del RTC *
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-88-delay-rate-led-control-del-teclado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;88, delay; rate; led: Control del teclado *
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-89-command-args-control-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, command, [&lt;args&gt;]: Control del ratón **
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="VDU 23, 0, &amp;89, command, [&lt;args&gt;]: Control del ratón **">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#enable-mouse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 0: Activar el ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-1-desactivar-el-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 1: Desactivar el ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reset-mouse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 2: Restablecer el ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#select-mouse-cursor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 3, cursorId;: Seleccionar un cursor de ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-4-x-y-establecer-la-posicion-del-cursor-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 4, x; y;: Establecer la posición del cursor del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-5-x1-y1-x2-y2-reservado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 5, x1; y1; x2; y2;: Reservado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-6-samplerate-establecer-la-frecuencia-de-muestreo-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 6, sampleRate: Establecer la frecuencia de muestreo del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-7-resolution-establecer-la-resolucion-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 7, resolution: Establecer la resolución del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-8-scaling-establecer-el-factor-de-escala-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 8, scaling: Establecer el factor de escala del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-9-acceleration-configurar-la-aceleracion-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 9, acceleration;: Configurar la aceleración del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vdu-23-0-89-10-wheelacceleration-wheelacchighbyte-configurar-la-aceleracion-de-la-rueda-del-raton-admite-un-valor-de-24-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;89, 10, wheelAcceleration; wheelAccHighByte: Configurar la aceleración de la rueda del ratón (admite un valor de 24 bits)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paquetes-de-datos-del-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paquetes de datos del ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-8a-n-establecer-la-columna-inicial-del-cursor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;8A, n: Establecer la columna inicial del cursor §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-90" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;90, n, b1, b2, b3, b4, b5, b6, b7, b8: Redefinir el carácter n (0-255) con 8 bytes de datos §
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-91" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;91: Restablecer todos los caracteres de la fuente del sistema a su definición original §
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-92" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;92, char, bitmapId;: Asignar el carácter «char» al ID de mapa de bits que se va a mostrar §§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-93" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;93, x; y;: Obtener el código ASCII del carácter en la posición gráfica x, y §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-94" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;94, n: Lee la entrada n de la paleta de colores (devuelve un paquete de datos de color de píxel) §§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-95-command-args-comandos-de-gestion-de-fuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;95, &lt;command&gt;, [&lt;args&gt;]: Comandos de gestión de fuentes §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-96-flags-bufferid-establecer-una-matriz-de-transformacion-afin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;96, &lt;flags&gt;, &lt;bufferId&gt;;: Establecer una matriz de transformación afín §§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-98-n-activar-y-desactivar-las-teclas-de-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;98, n: Activar y desactivar las teclas de control §§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-99-virtualkey-solicitar-datos-actualizados-del-teclado-para-una-tecla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;99, virtualKey: Solicitar datos actualizados del teclado para una tecla §§§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23,0, &amp;9A: Activar temporalmente el modo paginado §§§§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9B, bufferId;: Imprime el contenido de un buffer en pantalla §§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9c-establecer-el-area-de-visualizacion-de-texto-utilizando-coordenadas-graficas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9C: Establecer el área de visualización de texto utilizando coordenadas gráficas §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9d-establece-el-area-de-visualizacion-grafica-utilizando-coordenadas-graficas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9D: Establece el área de visualización gráfica utilizando coordenadas gráficas §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9e-establecer-el-origen-grafico-utilizando-coordenadas-graficas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9E: Establecer el origen gráfico utilizando coordenadas gráficas §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-9f-desplazar-el-origen-grafico-y-las-ventanas-de-visualizacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;9F: Desplazar el origen gráfico y las ventanas de visualización §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-a0-bufferid-command-args-api-de-comandos-almacenados-en-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;A0, &lt;bufferId&gt;, &lt;command&gt;, [&lt;args&gt;]: API de comandos almacenados en buffer **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-a1-actualizar-el-vdp-para-uso-exclusivo-de-la-herramienta-agon-flash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;A1: Actualizar el VDP (para uso exclusivo de la herramienta Agon-flash) **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c0-n-activar-y-desactivar-el-escalado-logico-de-pantalla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C0, n: Activar y desactivar el escalado lógico de pantalla *
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c1-n-activar-o-desactivar-los-modos-heredados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C1, n: Activar o desactivar los modos heredados **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c2-command-args-motor-de-mosaicos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C2, &lt;command&gt;, [&lt;args&gt;]: Motor de mosaicos §§§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c3-intercambiar-el-buffer-de-pantalla-yo-esperar-a-vsync" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C3: Intercambiar el buffer de pantalla y/o esperar a VSYNC **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c4-command-args-funciones-copper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C4, command, [&lt;args&gt;]: Funciones «Copper» §§§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-c8-command-args-api-de-gestion-de-contexto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;C8, &lt;command&gt;, [&lt;args&gt;]: API de gestión de contexto §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-ca-vaciar-los-comandos-de-dibujo-actuales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;CA: Vaciar los comandos de dibujo actuales §§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-f2-n-establecer-la-longitud-del-patron-de-puntos-y-rayas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;F2, n: Establecer la longitud del patrón de puntos y rayas §§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdp-var-set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;F8, variableId; value;: Establecer una variable VDP §§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-f9-variableid-borrar-una-variable-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;F9, variableId;: Borrar una variable VDP §§§§§§
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-fe-n-modo-consola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;FE, n: Modo consola **
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vdu-23-0-ff-cambiar-a-o-reanudar-el-modo-terminal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VDU 23, 0, &amp;FF: Cambiar a o reanudar el «modo terminal»
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#protocolo-serie-del-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protocolo serie del VDP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Protocolo serie del VDP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#eventos-del-protocolo-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Eventos del protocolo VDP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#datos-de-los-paquetes-del-teclado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Datos de los paquetes del teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/AgonPlatform/agon-docs/edit/main/docs/vdp/System-Commands.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="comandos-del-sistema-vdp">Comandos del sistema VDP</h1>
+<p><code>VDU 23, 0</code> está reservado para los comandos enviados al VDP. Estos son, en su mayoría, exclusivos del Agon y se utilizan para acceder a algunas de las funciones más sofisticadas del VDP.</p>
+<p>Algunos de los comandos se utilizan para funciones del sistema operativo y, por lo general, las aplicaciones de usuario no necesitarán utilizarlos, mientras que otros permiten acceder a funciones que las aplicaciones sí querrán utilizar.</p>
+<p>Ten en cuenta que no todas las versiones del VDP admiten el conjunto completo de comandos.  En la siguiente lista se utilizan los siguientes símbolos para indicar qué versiones del VDP admiten cada comando:</p>
+<p>* Requiere VDP 1.03 o superior<BR>
+ ** Requiere VDP 1.04 o superior<BR>
+ § Requiere Console8 VDP 2.3.0 o superior<BR>
+ §§ Requiere Console8 VDP 2.4.0 o superior<BR>
+ §§§ Requiere Console8 VDP 2.6.0 o superior<BR>
+ §§§§ Requiere Console8 VDP 2.7.0 o superior<BR>
+ §§§§§ Requiere Console8 VDP 2.8.0 o superior<BR>
+ §§§§§§ Requiere Console8 VDP 2.9.0 o superior<BR>
+ §§§§§§§ Requiere Console8 VDP 2.12.0 o superior<BR>
+ §§§§§§§§ Requiere Console8 VDP 2.14.0 o superior<BR></p>
+<p>Los comandos comprendidos entre &amp;80 y &amp;89 devolverán sus datos al eZ80 a través del <a href="#vdp-serial-protocol">protocolo serie VDP</a>.</p>
+<p>Nota:</p>
+<ul>
+<li>Antes de la versión MOS 1.03, los comandos del subconjunto que admitía se indexaban a partir de &amp;00, no de &amp;80. Por ejemplo, <code>VDU 23, 0, &amp;02</code> para solicitar la posición del cursor.  Los comandos del rango &amp;00-&amp;7F se utilizaban en los sistemas Acorn para controlar el hardware del monitor; por lo tanto, para evitar conflictos y permitir la posibilidad de admitir algunos de esos comandos, los comandos de Agon se reindexaron a partir de &amp;80.</li>
+</ul>
+<h2 id="vdu-23-0-0a-n-establecer-la-linea-de-inicio-y-el-aspecto-del-cursor-de-texto"><code>VDU 23, 0, &amp;0A, n</code>: Establecer la línea de inicio y el aspecto del cursor de texto §§§§</h2>
+<p>Este comando define la línea de inicio (o fila) del cursor de texto y su apariencia.  Los bits 0-4 definen la línea de inicio del cursor, y los bits 5-6 definen la apariencia del cursor.  El significado de los bits de apariencia es el siguiente:</p>
+<table>
+<thead>
+<tr>
+<th>Bit 6</th>
+<th>Bit 5</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>Fijo</td>
+</tr>
+<tr>
+<td>0</td>
+<td>1</td>
+<td>Apagado</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0</td>
+<td>Parpadeo rápido</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>Parpadeo lento</td>
+</tr>
+</tbody>
+</table>
+<p>Por defecto, la línea de inicio es cero y el aspecto del cursor es un parpadeo lento.</p>
+<p>Este comando funciona junto con <code>VDU 23, 0, &amp;0B, n</code>, <code>VDU 23, 0, &amp;8A, n</code>, y <code>VDU 23, 0, &amp;8B, n</code> para definir cómo se dibujará el cursor en pantalla.</p>
+<p>La línea de inicio del cursor debe ser inferior a la altura actual de la fuente (que actualmente es de 8 píxeles y no se puede ajustar).</p>
+<p>La compatibilidad con este comando se introdujo en Console8 VDP 2.7.0.  Su comportamiento es compatible con los comandos equivalentes del Acorn BBC Micro y RISC OS.</p>
+<h2 id="vdu-23-0-0b-n-establecer-la-linea-final-del-cursor-de-texto"><code>VDU 23, 0, &amp;0B, n</code>: Establecer la línea final del cursor de texto §§§§</h2>
+<p>Esto define la línea final del cursor de texto. El cursor que se muestre se dibujará desde la línea inicial hasta la línea final. La línea final debe ser mayor que la línea inicial y menor que la altura actual de la fuente.</p>
+<p>Junto con la línea inicial, este comando define el tamaño vertical del cursor.</p>
+<p>Si las líneas de inicio y fin son iguales, el cursor se dibujará como una línea horizontal. Si el valor de la línea de fin es menor que el de la línea de inicio, el cursor no se dibujará. Si se especifica un valor mayor que la altura actual de la fuente, el cursor se dibujará hasta el final de dicha altura.</p>
+<h2 id="vdu-23-0-80"><code>VDU 23, 0, &amp;80, n</code>: Sondeo general</h2>
+<p>Este comando devolverá <code>n</code> a MOS (véase <a href="#vdp-serial-protocol">Protocolo serie VDP</a>)</p>
+<p>Este comando lo utilizan MOS y el VDP para sincronizarse entre sí durante el proceso de arranque del sistema.  No está pensado para ser utilizado por aplicaciones.</p>
+<h2 id="vdu-23-0-81-n-establecer-la-configuracion-regional-del-teclado"><code>VDU 23, 0, &amp;81, n</code>: Establecer la configuración regional del teclado</h2>
+<p>Establece el teclado en una configuración regional o formato determinado. Se admiten las siguientes configuraciones regionales:</p>
+<table>
+<thead>
+<tr>
+<th>Configuración regional</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Reino Unido</td>
+</tr>
+<tr>
+<td>1</td>
+<td>EE. UU.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Alemán</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Italiano</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Español</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Francés</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Belga</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Noruego</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Japonés **</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Internacional de EE. UU. **</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Internacional de EE. UU. (alternativo) **</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Suizo-alemán **</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Suizo-francés **</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Danés **</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Sueco **</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Portugués **</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Portugués brasileño §</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Dvorak §</td>
+</tr>
+</tbody>
+</table>
+<p>Cualquier otro valor se interpretará como Reino Unido.</p>
+<h2 id="vdu-23-0-82-solicitar-la-posicion-del-cursor-de-texto"><code>VDU 23, 0, &amp;82</code>: Solicitar la posición del cursor de texto</h2>
+<p>Este comando devolverá la posición actual del cursor de texto a MOS. Una vez devuelta la posición del cursor, los datos de la posición del cursor de texto dentro de las <a href="../mos/API.html#sysvars">variables de estado del sistema de MOS</a> se actualizarán para reflejar la posición actual del cursor.</p>
+<h2 id="vdu-23-0-83"><code>VDU 23, 0, &amp;83, x; y;</code>: Obtener el código ASCII del carácter en la posición x, y</h2>
+<p>Este comando devuelve a MOS el código ASCII del carácter situado en la posición de carácter indicada.  Existe un comando correspondiente, <code>VDU 23, 0, &amp;93, x; y;</code>, que funciona en el sistema de coordenadas gráficas.</p>
+<p>Este comando funciona comparando los píxeles de la pantalla en la posición indicada con la fuente seleccionada actualmente, utilizando el color de texto seleccionado en ese momento.  Esto significa que puede que no siempre sea preciso o que no siempre funcione correctamente.  Redefinir los caracteres de la fuente del sistema después de que se hayan dibujado, cambiar la fuente, modificar las definiciones de los caracteres dentro de la fuente seleccionada o cambiar el color del texto puede provocar que este comando falle.</p>
+<p>Este comando no reconocerá los caracteres que se hayan asignado a mapas de bits mediante <code>VDU 23, 0, &amp;92, char, bitmapId;</code>.</p>
+<p>A partir de VDP 2.15, al llamar a este comando se establecerá la variable de sistema <a href="VDP-Variables.html#last-char">"último carácter leído"</a>] en el carácter que se haya leído, o se establecerá en cero si no se ha podido leer el carácter.</p>
+<h2 id="vdu-23-0-84"><code>VDU 23, 0, &amp;84, x; y;</code>: Obtener el color del píxel en la coordenada gráfica x, y</h2>
+<p>Este comando devolverá a MOS el color del píxel situado en la posición de coordenadas gráficas indicada. La variable de sistema correspondiente <a href="../mos/API.html#sysvars">variables del sistema MOS</a> se actualizarán para reflejar el color del píxel leído.</p>
+<p>A partir de la versión 2.15 del VDP, al llamar a este comando se establecerán las diversas variables del VDP denominadas <a href="VDP-Variables.html#last-colour">"último color"</a> en las coordenadas utilizadas para este comando y en el color que se ha leído.  Establecerá los valores de color en cero si no se ha podido leer el píxel.  También se activará un evento de «píxel leído», lo que permitirá que las <a href="Buffered-Commands-API.html#command-80">callbacks</a> puedan modificar los datos que se envían a MOS.</p>
+<h2 id="vdu-23-0-85-channel-command-args-comandos-de-audio"><code>VDU 23, 0, &amp;85, channel, command, &lt;args&gt;</code>: Comandos de audio</h2>
+<p>Envía un comando a la <a href="Enhanced-Audio-API.html">API de audio mejorada del VDP</a> **</p>
+<p>Antes de la versión 1.04 del VDP, este comando solo podía realizar lo que ahora es el comando de audio cero, que reproduce una nota en un canal.</p>
+<h2 id="vdu-23-0-86-obtener-las-dimensiones-de-la-pantalla-y-la-informacion-del-modo"><code>VDU 23, 0, &amp;86</code>: Obtener las dimensiones de la pantalla y la información del modo</h2>
+<p>Devuelve las dimensiones de la pantalla a MOS indicando al VDP que envíe un paquete de información del modo. Por lo general, las aplicaciones no deberían necesitar llamar a esta función, ya que esta información se envía automáticamente a MOS cuando se cambia el modo de pantalla. El paquete de información del modo incluye los siguientes datos:
+* Altura y anchura de la pantalla en píxeles
+* Altura y anchura del área de visualización en caracteres
+* Modo de vídeo
+* Profundidad de color</p>
+<h2 id="vdu-23-0-87-control-del-rtc"><code>VDU 23, 0, &amp;87</code>: Control del RTC *</h2>
+<p>Este comando controla el reloj en tiempo real (RTC) del VDP de Agon.</p>
+<ul>
+<li>
+<p><code>VDU 23, 0, &amp;87, 0</code>: Leer el RTC</p>
+<ul>
+<li>se enviará un paquete de datos a MOS con los datos actuales del RTC, y las <a href="../mos/API.html#sysvars">variables del sistema de MOS</a> se actualizarán en consecuencia</li>
+</ul>
+</li>
+<li>
+<p><code>VDU 23, 0, &amp;87, 1, y, m, d, h, m, s</code>: Configurar el RTC</p>
+<ul>
+<li>configura el RTC con el año, mes, día, hora, minuto y segundo especificados</li>
+<li>el valor del año se utiliza como un valor de 8 bits con signo y se interpreta como un desplazamiento respecto a 1980</li>
+<li>si el año resultante es anterior a 1970, el comando se ignorará</li>
+</ul>
+</li>
+</ul>
+<h2 id="vdu-23-0-88-delay-rate-led-control-del-teclado"><code>VDU 23, 0, &amp;88, delay; rate; led</code>: Control del teclado *</h2>
+<p>Este comando controla el retardo de repetición del teclado, la frecuencia de repetición y el estado del LED.</p>
+<p>Solo se admiten valores de retardo entre 250 y 1000, que representan el tiempo en milisegundos antes de que la tecla comience a repetirse.</p>
+<p>El valor de la frecuencia representa el tiempo entre repeticiones de teclas y se expresa en milisegundos. Se admiten valores entre 33 y 500.</p>
+<p>El valor del LED es una máscara de bits que controla el estado de los LED del teclado.  Se definen los siguientes bits:</p>
+<table>
+<thead>
+<tr>
+<th>Bit</th>
+<th>Nombre</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Bloq Despl.</td>
+<td>Si está activado, el LED de Bloq Despl. se encenderá. Si está desactivado, se apagará.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Bloq Mayús</td>
+<td>Si está activado, el LED de Bloq Mayús se encenderá. Si está desactivado, se apagará.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Bloq Num</td>
+<td>Si está activado, el LED de Bloq Num se encenderá. Si está desactivado, permanecerá apagado.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="vdu-23-0-89-command-args-control-del-raton"><code>VDU 23, 0, &amp;89, command, [&lt;args&gt;]</code>: Control del ratón **</h2>
+<p>Los comandos que comienzan por <code>VDU 23, 0, &amp;89</code> están reservados para el control del ratón y se implementan a partir de la versión VDP 1.04.</p>
+<h3 id="enable-mouse"><code>VDU 23, 0, &amp;89, 0</code>: Activar el ratón</h3>
+<p>Activa el ratón.</p>
+<p>Si este comando se ejecuta correctamente, se mostrará en pantalla el cursor del ratón seleccionado actualmente, y los movimientos del ratón darán lugar al envío de información de actualización del ratón a MOS. Al habilitar el ratón por primera vez, se mostrará el cursor predeterminado.</p>
+<p>Si no hay ningún ratón conectado, este comando no tendrá ningún efecto.</p>
+<h3 id="vdu-23-0-89-1-desactivar-el-raton"><code>VDU 23, 0, &amp;89, 1</code>: Desactivar el ratón</h3>
+<p>Desactiva el cursor del ratón y deja de enviar paquetes de datos del ratón a MOS.</p>
+<h3 id="reset-mouse"><code>VDU 23, 0, &amp;89, 2</code>: Restablecer el ratón</h3>
+<p>Restablece el sistema del ratón, recuperando la configuración predeterminada.</p>
+<p>Nota: este comando no restablece el cursor del ratón seleccionado.  Si el reinicio se realiza correctamente, el ratón se activará y se mostrará el cursor del ratón.</p>
+<h3 id="select-mouse-cursor"><code>VDU 23, 0, &amp;89, 3, cursorId;</code>: Seleccionar un cursor de ratón</h3>
+<p>Cambia el cursor del ratón por el ID de cursor indicado.</p>
+<p>Nota: Este comando solo funcionará si el ratón se ha <a href="#enable-mouse">activado</a> correctamente.</p>
+<p>Si intentas seleccionar un ID de cursor no válido (es decir, un cursor que no existe), el cursor del ratón se ocultará, pero el sistema recordará el cursor seleccionado anteriormente.  El cursor anterior volverá a mostrarse si ejecutas el comando <a href="#enable-mouse">enable</a> o <a href="#reset-mouse">reset</a>.  Dado que el sistema admite <a href="Bitmaps-API.html#mouse-cursor">cursores definidos por el usuario</a>, para ocultar explícitamente el cursor del ratón debes utilizar un ID de cursor de <code>65535</code>.</p>
+<p>Hay varios cursores de ratón del sistema disponibles para su uso.  Estos se han heredado de FabGL y están numerados del 0 al 18.  La columna «Cursor» de la tabla siguiente muestra el nombre de FabGL para cada cursor.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Cursor</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>PointerAmigaLike</td>
+<td>Puntero de ratón de 11x11, similar al de Amiga, en color (por defecto)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>PointerSimpleReduced</td>
+<td>Puntero de ratón de 10x15</td>
+</tr>
+<tr>
+<td>2</td>
+<td>PointerSimple</td>
+<td>Puntero de ratón de 11x19</td>
+</tr>
+<tr>
+<td>3</td>
+<td>PointerShadowed</td>
+<td>Puntero de ratón con sombra de 11x19</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Pointer</td>
+<td>Puntero de ratón de 12x17</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Pen</td>
+<td>Lápiz de 16x16</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Cross1</td>
+<td>Cruz de 9x9</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Cross2</td>
+<td>Cruz de 11x11</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Point</td>
+<td>Punto de 5x5</td>
+</tr>
+<tr>
+<td>9</td>
+<td>LeftArrow</td>
+<td>Flecha izquierda de 11x11</td>
+</tr>
+<tr>
+<td>10</td>
+<td>RightArrow</td>
+<td>Flecha derecha de 11x11</td>
+</tr>
+<tr>
+<td>11</td>
+<td>FlechaAbajo</td>
+<td>11x11 flecha abajo</td>
+</tr>
+<tr>
+<td>12</td>
+<td>FlechaArriba</td>
+<td>11x11 flecha arriba</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Mover</td>
+<td>19x19 mover</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Cambiar tamaño 1</td>
+<td>12x12 cambiar tamaño orientación 1</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Cambiar tamaño 2</td>
+<td>12x12 cambiar tamaño orientación 2</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Cambiar tamaño 3</td>
+<td>11x17 cambiar tamaño orientación 3</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Cambiar tamaño 4</td>
+<td>Cambiar tamaño 17x11, orientación 4</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Introducción de texto</td>
+<td>Introducción de texto 7x15</td>
+</tr>
+</tbody>
+</table>
+<p>Se pueden añadir cursores adicionales utilizando <a href="Bitmaps-API.html#mouse-cursor"><code>VDU 23, 27, &amp;40, hotX, hotY</code></a>, lo que te permitirá crear un cursor de ratón personalizado utilizando un mapa de bits. Una vez definido tu nuevo cursor, podrás seleccionarlo mediante este comando. Ten en cuenta que los cursores de ratón integrados en el sistema no se pueden anular.</p>
+<p>Aunque este comando solo funcionará si el ratón se ha <a href="#enable-mouse">activado</a> correctamente, es posible mostrar un cursor de ratón sin que haya un ratón conectado o activado configurando la <a href="VDP-Variables.html#mouse-vars">variable VDP</a> equivalente con el ID del cursor deseado.</p>
+<p>A partir de la versión 2.15.0 de VDP, los cursores del ratón se dibujan mediante el sistema de sprites de hardware. Esto mejora considerablemente su rendimiento y apariencia, por lo que siempre se dibujarán a todo color, independientemente del modo de pantalla que se utilice.  Sin embargo, esto significa que los cursores del ratón solo pueden utilizar mapas de bits en formato RGBA8888 o RGBA2222, por lo que los mapas de bits monocromáticos o de máscara ya no son compatibles con los cursores del ratón.</p>
+<h3 id="vdu-23-0-89-4-x-y-establecer-la-posicion-del-cursor-del-raton"><code>VDU 23, 0, &amp;89, 4, x; y;</code>: Establecer la posición del cursor del ratón</h3>
+<p>Mueve explícitamente el cursor del ratón a una posición determinada en la pantalla.</p>
+<p>Este comando funciona tanto si el ratón está activado como si no, e incluso funcionará si el ratón no es visible.</p>
+<h3 id="vdu-23-0-89-5-x1-y1-x2-y2-reservado"><code>VDU 23, 0, &amp;89, 5, x1; y1; x2; y2;</code>: Reservado</h3>
+<p>Este comando está reservado para uso futuro.  Aún no está implementado.</p>
+<p>(Cuando se implemente, establecerá el área del ratón, lo que restringirá el cursor del ratón a una zona determinada de la pantalla.  El cursor del ratón no podrá salir de esta zona.)</p>
+<h3 id="vdu-23-0-89-6-samplerate-establecer-la-frecuencia-de-muestreo-del-raton"><code>VDU 23, 0, &amp;89, 6, sampleRate</code>: Establecer la frecuencia de muestreo del ratón</h3>
+<p>Establece la frecuencia a la que se muestrearán los datos del ratón.  La frecuencia indicada es el número de muestras por segundo.  La frecuencia predeterminada es 60.</p>
+<p>Las frecuencias de muestreo válidas son 10, 20, 40, 60, 80, 100 y 200 (muestras/seg.).  Se ignorarán cualquier otro valor.</p>
+<h3 id="vdu-23-0-89-7-resolution-establecer-la-resolucion-del-raton"><code>VDU 23, 0, &amp;89, 7, resolution</code>: Establecer la resolución del ratón</h3>
+<p>Establece la resolución del ratón. Se admiten valores en el rango de 0 a 3, o 255 (-1) para seleccionar la resolución predeterminada. La resolución predeterminada es 2.</p>
+<p>Se admiten las siguientes resoluciones:</p>
+<table>
+<thead>
+<tr>
+<th>Valor</th>
+<th>Resolución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1 recuento por mm (25 ppp)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2 recuentos por mm (50 ppp)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4 recuentos por mm (100 ppp) (predeterminada)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>8 recuentos por mm (200 ppp)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="vdu-23-0-89-8-scaling-establecer-el-factor-de-escala-del-raton"><code>VDU 23, 0, &amp;89, 8, scaling</code>: Establecer el factor de escala del ratón</h3>
+<p>Establece el factor de escala del ratón.  Solo se admiten los valores <code>1</code> y <code>2</code> para indicar una escala de 1:1 o 1:2.  Además, se puede enviar el valor <code>0</code> para indicar la escala «predeterminada», que es 1:1.</p>
+<h3 id="vdu-23-0-89-9-acceleration-configurar-la-aceleracion-del-raton"><code>VDU 23, 0, &amp;89, 9, acceleration;</code>: Configurar la aceleración del ratón</h3>
+<p>Esto establece el factor de aceleración del ratón en un valor de 16 bits. Si se establece el valor en <code>0</code>, se utilizará la aceleración por defecto, que es 180. El rango recomendado para este valor es de 0 a 2000.</p>
+<h3 id="vdu-23-0-89-10-wheelacceleration-wheelacchighbyte-configurar-la-aceleracion-de-la-rueda-del-raton-admite-un-valor-de-24-bits"><code>VDU 23, 0, &amp;89, 10, wheelAcceleration; wheelAccHighByte</code>: Configurar la aceleración de la rueda del ratón (admite un valor de 24 bits)</h3>
+<p>Establece el factor de aceleración de la rueda en un valor de 24 bits. Si se establece el valor en <code>0</code>, se utilizará la aceleración predeterminada, que es 60000. El rango recomendado para este parámetro es de 0 a 100000.</p>
+<h3 id="paquetes-de-datos-del-raton">Paquetes de datos del ratón</h3>
+<p>Los paquetes de datos del ratón se envían en respuesta a todos los comandos anteriores y, si el ratón está habilitado, cada vez que se mueve.  Esto garantiza que los datos del ratón se actualicen constantemente en <a href="../mos/API.html#sysvars">MOS sysvars</a>.</p>
+<h2 id="vdu-23-0-8a-n-establecer-la-columna-inicial-del-cursor"><code>VDU 23, 0, &amp;8A, n</code>: Establecer la columna inicial del cursor §§§§</h2>
+<p>Este comando define la columna de píxeles inicial del cursor de texto. El cursor mostrado se dibujará desde la columna inicial hasta la columna final. La columna inicial puede establecerse en cualquier valor, pero para que el cursor sea visible debe ser menor que el ancho actual de la fuente. El valor por defecto es 0.</p>
+<p>Los sistemas Acorn no permitían ajustar directamente el número de columnas utilizadas por el cursor, por lo que este comando no es compatible con dichos sistemas y constituye una extensión específica de Agon.</p>
+<p>Este comando define la columna final (en píxeles) del cursor. El cursor que se muestre se dibujará desde la columna inicial hasta la columna final. La columna final puede establecerse en cualquier valor, pero para que el cursor sea visible debe ser mayor que la columna inicial y menor que el ancho de la fuente actual.  El valor por defecto es 255, lo que, junto con el valor por defecto de la columna inicial, garantiza que el cursor ocupe todo el ancho de la fuente seleccionada actualmente.</p>
+<p>Junto con la columna inicial, este comando define el ancho del cursor.</p>
+<p>Si los valores de las columnas inicial y final son iguales, el cursor se dibujará como una línea vertical.  Si se especifica un valor mayor que el ancho de la fuente actual, el cursor se dibujará hasta el final del ancho de la fuente.</p>
+<p>Los sistemas Acorn no admitían el ajuste directo del número de columnas utilizadas por el cursor, por lo que este comando no es compatible con dichos sistemas y constituye una extensión específica de Agon.</p>
+<p>Este comando desplazará el cursor de texto el número de píxeles indicado en las direcciones X e Y.  El objetivo principal de este comando es permitir pequeños ajustes en la posición del cursor de texto para facilitar funciones de dibujo de texto como los superíndices, los subíndices y el kerning manual.</p>
+<p>Se respetará el comportamiento normal de desplazamiento y ajuste del cursor, en función del comportamiento del cursor establecido actualmente.</p>
+<h2 id="vdu-23-0-90"><code>VDU 23, 0, &amp;90, n, b1, b2, b3, b4, b5, b6, b7, b8</code>: Redefinir el carácter n (0-255) con 8 bytes de datos §</h2>
+<p>Este comando funciona de forma idéntica a <code>VDU 23, n, b1, b2, b3, b4, b5, b6, b7, b8</code>, pero permite redefinir también los caracteres del 0 al 31.</p>
+<p>Nota: a partir de Console8 VDP 2.8.0, este comando solo funcionará si la fuente seleccionada actualmente es la fuente del sistema.</p>
+<h2 id="vdu-23-0-91"><code>VDU 23, 0, &amp;91</code>: Restablecer todos los caracteres de la fuente del sistema a su definición original §</h2>
+<p>Este comando restablecerá todos los caracteres de la fuente del sistema a sus definiciones originales.</p>
+<h2 id="vdu-23-0-92"><code>VDU 23, 0, &amp;92, char, bitmapId;</code>: Asignar el carácter «char» al ID de mapa de bits que se va a mostrar §§</h2>
+<p>Este comando asigna un carácter a un mapa de bits. El ID de mapa de bits proporcionado debe corresponder a un mapa de bits válido en un ID de buffer de 16 bits. El objetivo de este comando es permitir un dibujo rápido y eficiente de mapas de bits en la pantalla, al permitir que se dibujen como caracteres.</p>
+<p>Se puede utilizar cualquier número de carácter, incluidos los del rango 0-31 o el rango alfabético habitual. Esto podría utilizarse, por ejemplo, para crear una fuente de color personalizada.  Alternativamente, podría utilizarse con caracteres del rango 128-255 para definir un conjunto de mosaicos gráficos personalizado, similar a PETSCII pero en color.</p>
+<p>Cuando se ha asignado un carácter para que utilice un mapa de bits, este se utilizará en lugar de dicho carácter y se dibujará en la posición actual del cursor de texto, situando la esquina inferior izquierda del mapa de bits en la posición del cursor. A continuación, la posición del cursor se desplazará hacia la derecha un ancho de carácter, y <em>no</em> un ancho del mapa de bits.</p>
+<p>Este último punto es importante.  Significa que, si utilizas un mapa de bits más grande que un carácter, el siguiente carácter se superpondrá al mapa de bits.  Del mismo modo, los mapas de bits más altos que un carácter sobrescribirán la línea de texto situada encima del cursor actual.  Esto puede utilizarse para crear algunos efectos interesantes, pero también puede ser una fuente de errores visuales si no se tiene cuidado.  Si utilizas mapas de bits de gran tamaño, puede resultar útil emplear la función <code>VDU 9</code> para avanzar un carácter adicional.</p>
+<p>Los mapas de bits asignados a caracteres de esta forma se trazan utilizando el modo de pintura GCOL de primer plano actual.</p>
+<h2 id="vdu-23-0-93"><code>VDU 23, 0, &amp;93, x; y;</code>: Obtener el código ASCII del carácter en la posición gráfica x, y §§§§§</h2>
+<p>Este comando devuelve a MOS el código ASCII del carácter situado en la posición gráfica indicada. Este comando es similar a <code>VDU 23, 0, &amp;83, x; y;</code>, pero utiliza las coordenadas del sistema de coordenadas gráficas seleccionado actualmente. La posición corresponde a la esquina superior izquierda del carácter.</p>
+<p>Este comando funciona comparando los píxeles de la pantalla en la posición indicada con la fuente seleccionada actualmente, utilizando el color de texto seleccionado en ese momento.  Esto significa que puede que no siempre sea preciso o que no siempre funcione correctamente.  Redefinir los caracteres de la fuente del sistema después de que se hayan dibujado, cambiar la fuente, modificar las definiciones de los caracteres dentro de la fuente seleccionada o cambiar el color del texto puede provocar que este comando falle.</p>
+<p>Este comando no reconocerá los caracteres que se hayan asignado a mapas de bits mediante <code>VDU 23, 0, &amp;92, char, bitmapId;</code>.</p>
+<h2 id="vdu-23-0-94"><code>VDU 23, 0, &amp;94, n</code>: Lee la entrada n de la paleta de colores (devuelve un paquete de datos de color de píxel) §§</h2>
+<p>Este comando devolverá a MOS el color de la entrada de la paleta indicada. Estos datos se envían mediante un paquete de datos de «píxel de pantalla». La variable de sistema MOS correspondiente <a href="../mos/API.html#sysvars">MOS sysvars</a>] relacionada con el color del píxel de pantalla se actualizará para reflejar la entrada de la paleta leída.</p>
+<p>El sistema VDP de Agon admite una paleta de 64 colores, por lo que los valores comprendidos entre 0 y 63 devolverán datos sobre esa entrada de la paleta. También se admiten los siguientes valores especiales:</p>
+<table>
+<thead>
+<tr>
+<th>Valor</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>128</td>
+<td>El color de primer plano actual del texto</td>
+</tr>
+<tr>
+<td>129</td>
+<td>El color de fondo actual del texto</td>
+</tr>
+<tr>
+<td>130</td>
+<td>El color de primer plano actual de los gráficos</td>
+</tr>
+<tr>
+<td>131</td>
+<td>El color de fondo actual de los gráficos</td>
+</tr>
+</tbody>
+</table>
+<p>No se reconocerá ningún otro valor de color y no se enviará ninguna respuesta.</p>
+<p>Cabe señalar que, antes de la versión 2.7 de Console8 VDP.0, al leer las entradas de la paleta para los colores actuales del texto y los gráficos, el paquete de datos devuelto reflejaba el número de color <code>n</code> enviado a este comando, en lugar de responder con el número de color real de la paleta correspondiente a ese color.  A partir de Console8 VDP 2.7.0 se devuelve el número de color real de la paleta.</p>
+<p>A partir de la versión VDP 2.15, al llamar a este comando se establecerá la variables VDP del <a href="VDP-Variables.html#last-colour">último color</a> al color que se haya leído, o las establecerá en cero si no se ha podido leer el píxel.  Las variables de coordenadas X e Y del último color se establecerán en 32768.</p>
+<h2 id="vdu-23-0-95-command-args-comandos-de-gestion-de-fuentes"><code>VDU 23, 0, &amp;95, &lt;command&gt;, [&lt;args&gt;]</code>: Comandos de gestión de fuentes §§§§§</h2>
+<p>Este comando se utiliza para gestionar las fuentes en tu sistema. Para obtener más información, consulta la <a href="Font-API.html">documentación de la API de fuentes</a>.</p>
+<h2 id="vdu-23-0-96-flags-bufferid-establecer-una-matriz-de-transformacion-afin"><code>VDU 23, 0, &amp;96, &lt;flags&gt;, &lt;bufferId&gt;;</code>: Establecer una matriz de transformación afín §§§§§§</h2>
+<p>En el momento de redactar este documento, este comando es experimental y está sujeto a cambios.  Para habilitarlo, debes activar el indicador de la función de transformación afín mediante el comando <code>VDU 23, 0, &amp;F8, 1; 1;</code>.</p>
+<p>Este comando indica al sistema gráfico que utilice una matriz de transformación afín contenida en el buffer especificado para los comandos de dibujo posteriores.  Esto permite la transformación de los gráficos al dibujarlos de diversas formas, incluyendo el escalado, la rotación y la traslación.</p>
+<p>El campo <code>flags</code> se utiliza para indicar qué partes del sistema gráfico deben utilizar la matriz. Se admiten las siguientes banderas (flags):</p>
+<table>
+<thead>
+<tr>
+<th>Bit</th>
+<th>Nombre</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Mapa de bits</td>
+<td>Aplica la matriz a los comandos de dibujo de mapas de bits</td>
+</tr>
+<tr>
+<td>1-7</td>
+<td>Reservado</td>
+<td>Reservado para uso futuro</td>
+</tr>
+</tbody>
+</table>
+<p>El campo <code>bufferId</code> indica qué buffer contiene los datos de la matriz que se van a utilizar. Se supone que la matriz es una matriz de 3x3 con valores de punto flotante de 32 bits, almacenados en orden de bytes «little-endian».  Dado que la creación y manipulación de datos de coma flotante no está soportada en el eZ80, se proporcionan varias opciones como parte de la <a href="Buffered-Commands-API.html">API de comandos en buffer</a> para permitir la creación y manipulación de estas matrices.</p>
+<p>El conjunto <code>bufferId</code> se utiliza como referencia para la matriz.  Si existe una matriz en el buffer, se utilizará una copia de la misma para todas las operaciones de dibujo aplicables cuando se realicen; de lo contrario, las operaciones de dibujo se llevarán a cabo como si no se hubiera establecido ninguna matriz.  Si se modifica una matriz después de haberla establecido, se utilizará la nueva matriz para las operaciones de dibujo posteriores.</p>
+<p>Al establecer <code>bufferId</code> en 65535 (o -1), se borrará la matriz y las operaciones de dibujo posteriores no se transformarán.</p>
+<p>Ten en cuenta que, cuando se configura una transformación afín para aplicarse al dibujar mapas de bits, la transformación siempre se aplica como si la esquina superior izquierda del mapa de bits fuera el «punto de origen» de la transformación. Por lo tanto, si se configura una transformación afín para que solo realice una rotación, el mapa de bits girará alrededor de su esquina superior izquierda. Esto puede resultar ligeramente contrario a lo esperado cuando se utilizan coordenadas del sistema operativo, ya que al trazar un mapa de bits con el comando PLOT se especifica la ubicación de la esquina inferior izquierda del mapa de bits.  Por lo tanto, al utilizar coordenadas del sistema operativo, el punto de origen de la transformación pasa a ser el lugar donde habría estado el píxel superior izquierdo.</p>
+<h2 id="vdu-23-0-98-n-activar-y-desactivar-las-teclas-de-control"><code>VDU 23, 0, &amp;98, n</code>: Activar y desactivar las teclas de control §§§</h2>
+<p>Activa y desactiva las teclas de control, donde 1 = activado (por defecto) y 0 = desactivado.</p>
+<p>Cuando las teclas de control están activadas, al pulsar la tecla Control junto con diversas letras del teclado, este activará comandos VDU en el VDP, donde el comando VDU se corresponde con el número de esa letra en el alfabeto.  Por ejemplo, al pulsar <code>CTRL</code>+<code>N</code> se ejecutará el comando VDU <code>VDU 14</code> en el VDP y se activará el «modo por páginas», ya que la N es la decimocuarta letra.</p>
+<p>Hasta la versión Console8 VDP 2.4.0, inclusive, solo se admitían <code>CTRL</code>+<code>N</code> y <code>CTRL</code>+<code>O</code>, que enviaban <code>VDU 14</code> y <code>VDU 15</code> respectivamente, activando y desactivando el «modo por páginas».  Console8 VDP 2.5.0 añadió compatibilidad con varias letras más, concretamente <code>B</code>, <code>C</code>, <code>F</code>, <code>G</code>, <code>L</code>, <code>N</code> y <code>O</code>. También se admiten <code>CTRL</code>+<code>P</code>, pero en lugar de ejecutar un VDU 16, encenderá y apagará la impresora, de forma compatible con el comportamiento de BBC BASIC para Windows.  (Debido a la forma en que interactúan el VDP y el eZ80, es poco probable que se añadan más teclas de control en el futuro.)</p>
+<p>Cuando las teclas de control están desactivadas, el teclado no activará comandos VDU en el VDP.</p>
+<p>Independientemente de si el VDP ha realizado alguna acción con una tecla de control, o de si están habilitadas o no, la información de las teclas siempre se enviará a MOS.</p>
+<p>Hasta la versión 2.6.0 de Console8 VDP, este comportamiento de las teclas de control en el VDP siempre estaba activado y no se podía desactivar.</p>
+<p>A partir de la versión 2.6.0 de Console8 VDP, las teclas de control se pueden desactivar, lo que puede ayudar a garantizar que no se produzcan comportamientos inesperados en el VDP al utilizar aplicaciones que se ejecutan en MOS y que también puedan querer utilizar estas combinaciones de teclas de control.</p>
+<h2 id="vdu-23-0-99-virtualkey-solicitar-datos-actualizados-del-teclado-para-una-tecla"><code>VDU 23, 0, &amp;99, virtualKey</code>: Solicitar datos actualizados del teclado para una tecla §§§§§§§</h2>
+<p>Este comando enviará un paquete de datos de código de tecla actualizado a MOS con el estado actual de la tecla indicada, utilizando un código de tecla virtual VDP/FabGL.  Normalmente no debería ser necesario utilizar este comando, ya que los paquetes de datos del teclado se envían automáticamente cada vez que se pulsa o se suelta una tecla.</p>
+<p>(MOS 3.0 utiliza este comando durante el arranque para determinar si la tecla Mayús izquierda está pulsada, lo que indica que el archivo de arranque no debe ejecutarse desde la tarjeta SD.)</p>
+<h2 id="vdu-23-0-9a"><code>VDU 23,0, &amp;9A</code>: Activar temporalmente el modo paginado §§§§§§§§</h2>
+<p>Este comando activa temporalmente el «modo paginado» del VDP, como si se hubiera enviado un comando <code>VDU 14</code>.  El modo paginado temporal permanece activo hasta un fotograma después de que el VDP ya no tenga ningún comando VDU que procesar, momento en el que el modo paginado vuelve a su configuración anterior.</p>
+<p>Este comando resulta útil para aplicaciones que necesitan habilitar temporalmente el modo paginado, pero no desean cambiar de forma permanente la configuración del modo paginado del VDP.  Por ejemplo, MOS 3.0 utiliza este comando para garantizar que los comandos «star», que pueden generar una gran cantidad de texto en pantalla, se paginen automáticamente.</p>
+<h2 id="vdu-23-0-9b"><code>VDU 23, 0, &amp;9B, bufferId;</code>: Imprime el contenido de un buffer en pantalla §§§§§§</h2>
+<p>Si se encuentra un buffer con el valor especificado en <code>bufferId</code>, este comando mostrará el contenido del buffer en pantalla utilizando únicamente los valores de los caracteres sin procesar. De este modo se omite el procesamiento de los comandos VDU, por lo que no se admiten caracteres de control y se mostrarán tal cual.</p>
+<h2 id="vdu-23-0-9c-establecer-el-area-de-visualizacion-de-texto-utilizando-coordenadas-graficas"><code>VDU 23, 0, &amp;9C</code>: Establecer el área de visualización de texto utilizando coordenadas gráficas §§§§§</h2>
+<p>Establece el área de visualización de texto utilizando el rectángulo descrito por las dos últimas coordenadas proporcionadas mediante los comandos PLOT. Este comando tiene una finalidad similar a la de <code>VDU 28</code>, pero utiliza coordenadas gráficas en lugar de coordenadas de texto, y no requiere que las coordenadas se envíen como parte del comando.  Esto permite una mayor flexibilidad a la hora de definir el área de visualización.</p>
+<p>Aunque las posiciones del cursor gráfico pueden estar en cualquier lugar del espacio de coordenadas, el área de visualización del texto se limitará a aparecer dentro de la pantalla y se recortará a la misma.  Si el área de visualización resultante tiene anchura o altura nula (porque las coordenadas estaban fuera de la pantalla) , el comando no tendrá ningún efecto.  Este comportamiento difiere del de <code>VDU 28</code>, que rechazaría el comando si alguna de las coordenadas proporcionadas estuviera fuera de la pantalla.</p>
+<h2 id="vdu-23-0-9d-establece-el-area-de-visualizacion-grafica-utilizando-coordenadas-graficas"><code>VDU 23, 0, &amp;9D</code>: Establece el área de visualización gráfica utilizando coordenadas gráficas §§§§§</h2>
+<p>Establece la ventana gráfica utilizando el rectángulo descrito por las dos últimas coordenadas proporcionadas mediante los comandos PLOT. Este comando tiene una finalidad similar a la de <code>VDU 24</code>, pero utiliza coordenadas de la pila de coordenadas gráficas, lo que permite una mayor flexibilidad a la hora de definir la ventana gráfica. Esto puede, por ejemplo, utilizarse para definir una nueva ventana de visualización en coordenadas relativas al origen gráfico actual.</p>
+<p>Al igual que en <code>VDU 23, 0, &amp;9C</code>, la ventana de visualización se recortará a la pantalla si se encuentra fuera de ella.  Este comportamiento difiere del de <code>VDU 24</code>, que rechazaría el comando si alguna de las coordenadas proporcionadas estuviera fuera de la pantalla.</p>
+<h2 id="vdu-23-0-9e-establecer-el-origen-grafico-utilizando-coordenadas-graficas"><code>VDU 23, 0, &amp;9E</code>: Establecer el origen gráfico utilizando coordenadas gráficas §§§§§</h2>
+<p>Establece el origen gráfico en la última coordenada proporcionada mediante los comandos PLOT.  Este comando tiene una finalidad similar a la de <code>VDU 29</code>, pero utiliza coordenadas de la pila de coordenadas gráficas, lo que permite una mayor flexibilidad a la hora de definir el origen.  Esto puede, por ejemplo, utilizarse para definir un nuevo origen en coordenadas relativas al origen actual.</p>
+<h2 id="vdu-23-0-9f-desplazar-el-origen-grafico-y-las-ventanas-de-visualizacion"><code>VDU 23, 0, &amp;9F</code>: Desplazar el origen gráfico y las ventanas de visualización §§§§§</h2>
+<p>Desplaza el origen gráfico a la posición actual del cursor gráfico y, además, desplaza las ventanas de visualización de texto y gráficos definidas actualmente en la misma distancia relativa que se ha desplazado el origen.</p>
+<p>Al igual que con <code>VDU 23, 0, &amp;9C</code> y <code>VDU 23, 0, &amp;9D</code>, las ventanas de visualización de texto y gráficos resultantes se recortarán al área de la pantalla.  Esto significa que este comando no es reversible; es decir, si se desplaza el origen a la posición <code>100,100</code> y, a continuación, lo desplaza a <code>-100,-100</code>, las ventanas de visualización no volverán a sus tamaños originales, ya que se habrán reducido durante el proceso.</p>
+<h2 id="vdu-23-0-a0-bufferid-command-args-api-de-comandos-almacenados-en-buffer"><code>VDU 23, 0, &amp;A0, &lt;bufferId&gt;, &lt;command&gt;, [&lt;args&gt;]</code>: API de comandos almacenados en buffer **</h2>
+<p>Envía un comando a la <a href="Buffered-Commands-API.html">API de comandos almacenados en buffer del VDP</a></p>
+<h2 id="vdu-23-0-a1-actualizar-el-vdp-para-uso-exclusivo-de-la-herramienta-agon-flash"><code>VDU 23, 0, &amp;A1</code>: Actualizar el VDP (para uso exclusivo de la herramienta Agon-flash) **</h2>
+<p>La herramienta agon-flash utiliza este comando para actualizar el firmware del VDP.  No debe ser utilizado por ningún otro software.</p>
+<h2 id="vdu-23-0-c0-n-activar-y-desactivar-el-escalado-logico-de-pantalla"><code>VDU 23, 0, &amp;C0, n</code>: Activar y desactivar el escalado lógico de pantalla *</h2>
+<p>Activa y desactiva el escalado lógico de pantalla, donde 1 = activado y 0 = desactivado.</p>
+<p>Cuando el escalado lógico está desactivado, el sistema gráfico dejará de utilizar el sistema de coordenadas lógicas 1280x1024 y, en su lugar, utilizará coordenadas de píxeles. El punto de origen de la pantalla en 0,0 pasará a ser la esquina superior izquierda de la pantalla, y el eje Y discurrirá hacia abajo en la pantalla en lugar de hacia arriba.</p>
+<p>Para obtener más información, consulta la <a href="Screen-Modes.html">documentación sobre modos de pantalla</a>.</p>
+<h2 id="vdu-23-0-c1-n-activar-o-desactivar-los-modos-heredados"><code>VDU 23, 0, &amp;C1, n</code>: Activar o desactivar los modos heredados **</h2>
+<p>Activa o desactiva los modos de pantalla heredados, donde 1 = activado y 0 = desactivado.</p>
+<p>De forma predeterminada, los modos de pantalla originales 0-4 no están disponibles y se sustituyen por nuevos modos más compatibles con los monitores modernos.  Para garantizar la compatibilidad con software más antiguo, escrito para sistemas Agon que ejecutan versiones anteriores del firmware del VDP, este comando se puede utilizar para volver a esos modos de pantalla originales (heredados).</p>
+<p>Para obtener más información, consulta la <a href="Screen-Modes.html">documentación sobre modos de pantalla</a>.</p>
+<h2 id="vdu-23-0-c2-command-args-motor-de-mosaicos"><code>VDU 23, 0, &amp;C2, &lt;command&gt;, [&lt;args&gt;]</code>: Motor de mosaicos §§§§§§§</h2>
+<p>Envía un comando al motor de mosaicos.</p>
+<p>Para obtener más información, consulta la <a href="Tile-Engine.html">documentación del motor de mosaicos</a>.</p>
+<h2 id="vdu-23-0-c3-intercambiar-el-buffer-de-pantalla-yo-esperar-a-vsync"><code>VDU 23, 0, &amp;C3</code>: Intercambiar el buffer de pantalla y/o esperar a VSYNC **</h2>
+<p>Intercambia el buffer de pantalla (solo en modos con doble buffer) o espera a VSYNC (en todos los modos).</p>
+<p>Este comando intercambiará el buffer de pantalla, si el modo de pantalla actual es de doble búfer, y lo hará en el próximo VSYNC.  Si el modo de pantalla actual no es de doble buffer, este comando esperará a la siguiente señal VSYNC antes de volver.  Esto puede utilizarse para sincronizar la pantalla con la frecuencia de refresco vertical del monitor.</p>
+<p>Esperar a VSYNC puede resultar útil para garantizar una animación gráfica fluida, ya que evitará el «tearing» de la pantalla.</p>
+<p>(En BASIC, al ejecutar un comando <code>*FX 19</code> se realizará una espera similar a la de VSYNC, pero en el lado del sistema correspondiente al eZ80, sin que se cambie el buffer de pantalla.)</p>
+<h2 id="vdu-23-0-c4-command-args-funciones-copper"><code>VDU 23, 0, &amp;C4, command, [&lt;args&gt;]</code>: Funciones «Copper» §§§§§§§</h2>
+<p>Envía un comando a la <a href="Copper-API.html">API Copper del VDP</a>.  Esto permite crear diferentes paletas y cambiarlas sobre la marcha durante el escaneo de la pantalla.</p>
+<p>Estas funciones se introdujeron en la versión 2.12.0 del VDP.  Por el momento, para acceder a estas API es necesario activar un indicador de características mediante <code>VDU 23, 0, &amp;F8, &amp;310; 0;</code>.  El conjunto exacto de características proporcionado puede estar sujeto a cambios en futuras versiones del firmware del VDP.</p>
+<h2 id="vdu-23-0-c8-command-args-api-de-gestion-de-contexto"><code>VDU 23, 0, &amp;C8, &lt;command&gt;, [&lt;args&gt;]</code>: API de gestión de contexto §§§§§</h2>
+<p>Envía un comando a la <a href="Context-Management-API.html">API de gestión de contexto</a>. Esto permite gestionar el contexto gráfico actual, que incluye la fuente actual, los colores del texto y de los gráficos, y el modo de pintura GCOL actual.</p>
+<p>La API de gestión de contexto permite guardar y restaurar todo el estado gráfico actual, lo que puede resultar útil para aplicaciones que necesitan cambiar temporalmente el estado gráfico, pero que luego deben restaurarlo a su estado original.  Como parte de este proceso, el estado actual se puede guardar en una pila (stack) y restaurarse más tarde.  Además, se pueden seleccionar pilas de contexto completamente independientes.</p>
+<h2 id="vdu-23-0-ca-vaciar-los-comandos-de-dibujo-actuales"><code>VDU 23, 0, &amp;CA</code>: Vaciar los comandos de dibujo actuales §§§§§</h2>
+<p>Por motivos de rendimiento, todos los comandos de dibujo (tanto para gráficos como para texto) recibidos por el VDP se colocan en realidad en una cola y no se dibujan inmediatamente en la pantalla.  Este comando forzará el procesamiento y la visualización en pantalla de todos los comandos de dibujo pendientes.</p>
+<p>Este comando resulta útil para algunas operaciones avanzadas, como la redefinición sobre la marcha de los datos de caracteres en una fuente personalizada, lo que garantiza que todos los caracteres se dibujen antes de que se redefina la fuente.</p>
+<p>La mayoría de las aplicaciones no necesitarán utilizar este comando, ya que el VDP vaciará automáticamente la cola de dibujo cuando reciba un comando que requiera la actualización de la pantalla, como la lectura de un píxel de la pantalla.</p>
+<h2 id="vdu-23-0-f2-n-establecer-la-longitud-del-patron-de-puntos-y-rayas"><code>VDU 23, 0, &amp;F2, n</code>: Establecer la longitud del patrón de puntos y rayas §§§§</h2>
+<p>Este comando establece la longitud del patrón de puntos y rayas utilizado para dibujar líneas con códigos de trazado de línea punteada.  La longitud predeterminada es 8, y se puede establecer en cualquier valor entre 1 y 64.  Si se establece una longitud de 0, se restablecerá la longitud predeterminada, y restablecerá el patrón al predeterminado.</p>
+<p>El patrón de línea se puede establecer utilizando <code>VDU 23, 6, n1, n2, n3, n4, n5, n6, n7, n8</code>, donde <code>n1</code> es el primer byte del patrón, <code>n2</code> es el segundo byte, y así sucesivamente.  Los bits se utilizan empezando por el más significativo.</p>
+<p>La compatibilidad con este comando se añadió en Console8 VDP 2.7.0.</p>
+<h2 id="vdp-var-set"><code>VDU 23, 0, &amp;F8, variableId; value;</code>: Establecer una variable VDP §§§§§§</h2>
+<p>Este comando se utiliza para establecer una <a href="VDP-Variables.html">variable VDP</a>.  Las variables VDP se utilizan para controlar diversas características del VDP, incluida la activación de nuevas funcionalidades que quizá aún no estén del todo listas para su uso general y/o cuenten con una API que pueda cambiar en el futuro.  También pueden permitir modificar diversos aspectos del comportamiento del VDP.</p>
+<p>El <code>variableId</code> es el ID de la variable que se va a establecer, y el <code>value</code> es el valor que se le debe asignar.  El significado del valor <code>value</code> asignado a una variable concreta dependerá del indicador que se esté configurando.  Siempre se debe proporcionar un valor, incluso si la variable no requiere que se le asigne un valor.</p>
+<p>Para obtener más detalles sobre las variables que se pueden configurar, consulta la <a href="VDP-Variables.html">documentación sobre variables del VDP</a>.</p>
+<h2 id="vdu-23-0-f9-variableid-borrar-una-variable-vdp"><code>VDU 23, 0, &amp;F9, variableId;</code>: Borrar una variable VDP §§§§§§</h2>
+<p>Este comando se utiliza para borrar una variable VDP, eliminándola del almacén de variables, siempre que sea posible.</p>
+<p>La mayoría de las variables VDP que reflejan la información del estado del sistema no se pueden borrar, y este comando ignorará los intentos de borrarlas.</p>
+<h2 id="vdu-23-0-fe-n-modo-consola"><code>VDU 23, 0, &amp;FE, n</code>: Modo consola **</h2>
+<p>Activa y desactiva el «modo consola», donde 1 = activado y 0 = desactivado (por defecto).</p>
+<p>Este modo está pensado principalmente para su uso con herramientas de depuración.  Reflejará los bytes de los comandos de la VDU a través de un terminal serie conectado al puerto USB del VDP e intentará pasar las entradas del teclado del terminal serie de vuelta a través del VDP al MOS.</p>
+<p>Este modo no está pensado para uso general.  Si buscas una forma de enviar datos al terminal serie conectado, entonces <code>VDU 2</code> es una mejor opción.</p>
+<h2 id="vdu-23-0-ff-cambiar-a-o-reanudar-el-modo-terminal"><code>VDU 23, 0, &amp;FF</code>: Cambiar a o reanudar el «modo terminal»</h2>
+<p>Este comando activa el «modo terminal», lo que modifica el comportamiento del VDP para que se asemeje más al de un terminal tradicional. Esto resulta útil para ejecutar CP/M en lugar de MOS en el eZ80, u otro software que esté diseñado para ejecutarse en un terminal.</p>
+<p>Cuando el modo terminal está activado, los comandos VDU ya no se reconocen ni se procesan, la entrada desde el teclado en BBC BASIC/MOS ya no es compatible y el protocolo VDP queda prácticamente suspendido.  En su lugar, el VDP actúa como un terminal «tonto» y envía todas las entradas del teclado al UART0 del eZ80. El eZ80 puede entonces procesar estas entradas como considere oportuno.</p>
+<p>Por defecto se emula un terminal VT100, pero esto se puede cambiar enviando las secuencias de escape adecuadas al VDP.  La compatibilidad con terminales se ha heredado de FabGL, por lo que sus <a href="http://www.fabglib.org/special_term_escapes.html">secuencias de escape personalizadas</a> pueden utilizarse para modificar el comportamiento del terminal.</p>
+<p>A partir de la versión 2.2.0 del VDP de Console8, se admiten las siguientes secuencias de escape adicionales:</p>
+<table>
+<thead>
+<tr>
+<th>Secuencia</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ESC + "_#Q!$"</code></td>
+<td>Salir/finalizar el modo de terminal</td>
+</tr>
+<tr>
+<td><code>ESC + "_#S!$"</code></td>
+<td>Suspender el modo de terminal</td>
+</tr>
+</tbody>
+</table>
+<p>Al salir del modo de terminal, el VDP vuelve a su funcionamiento normal y se reanuda el protocolo VDP. El modo de pantalla se restablecerá al modo que estaba activo antes de que se activara el modo de terminal.</p>
+<p>La suspensión del modo de terminal restablece temporalmente el procesamiento de comandos de la VDU.  (El funcionamiento del teclado no cambia.)  Esto podría resultar útil para utilizar comandos de la VDU con el fin de realizar operaciones de dibujo.  Para reanudar el modo de terminal, se debe enviar de nuevo <code>VDU 23, 0, &amp;FF</code>.</p>
+<h2 id="protocolo-serie-del-vdp">Protocolo serie del VDP</h2>
+<p>Los datos enviados desde el VDP al UART0 del eZ80 se transmiten como un paquete con el siguiente formato:</p>
+<ul>
+<li><code>cmd</code>: El tipo de paquete, con el bit 7 activado</li>
+<li><code>len</code>: Número de bytes de datos</li>
+<li><code>data</code>: Los bytes de datos</li>
+</ul>
+<p>Las palabras tienen 16 bits y se envían en formato little-endian</p>
+<p>En general, como programador que utiliza un Agon, no deberías tener que preocuparte por el formato ni el contenido de ninguno de estos paquetes, ya que MOS se encarga de gestionarlos. Al recibir uno de estos paquetes, MOS establecerá <a href="../mos/API.html#sysvars">las variables de estado del sistema (sysvars)</a> en consecuencia.  También puede establecer un bit en la variable de estado del byte de protocolo VDP (sysvar) correspondiente al tipo de paquete de datos recibido.</p>
+<p>Si estás ejecutando un comando en el que necesitas esperar una respuesta del VDP, tendrás que esperar a que se establezca el bit correspondiente en el byte de protocolo VDP.  Antes de enviar un comando al VDP, debes borrar el bit relacionado con el comando que vas a enviar.  Una vez procesado el comando, el VDP volverá a activar el bit.  Si el bit no está activado, es posible que se haya producido un error al procesar el comando.</p>
+<p>Paquetes:</p>
+<ul>
+<li><code>0x00, value</code>: Sondeo general</li>
+<li><code>0x01, keycode, modifiers, vkey, keydown</code>: Estado del teclado</li>
+<li><code>0x02, x, y</code>: Posición del cursor</li>
+<li><code>0x03, char</code>: Carácter leído de la pantalla</li>
+<li><code>0x04, r, g, b, index</code>: Color de píxel leído de la pantalla</li>
+<li><code>0x05, channel, status</code>: Estado del comando de audio (véase <a href="Enhanced-Audio-API.html">API de audio mejorada de VDP</a>)</li>
+<li><code>0x06, width; height; cols, rows, colours</code>: Dimensiones de la pantalla: «width» y «height» son palabras</li>
+<li><code>0x07, year, month, day, dayOfYear, dayOfWeek, hour, minute, second</code>: Datos del RTC *</li>
+<li><code>0x08, delay, rate, led</code>: Estado del teclado: «delay» y «rate» son palabras</li>
+<li><code>0x09, x; y; buttons, wheelDelta, deltaX; deltaY;</code>: Estado del ratón: «x», «y», «deltaX» y «deltaY» son palabras</li>
+</ul>
+<p>* A partir de la versión 1.04 del VDP, los datos del RTC se envían en un formato comprimido y se almacenan en las <a href="../mos/API.html#sysvars">MOS sysvars</a> en este formato comprimido.  Antes de la versión 1.04 del VDP, el valor de <code>dayOfYear</code> podía ser incorrecto, ya que no se puede garantizar que quepa en un byte.</p>
+<p>Bits de indicador del protocolo MOS VDP:</p>
+<table>
+<thead>
+<tr>
+<th>Bit</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Posición del cursor</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Carácter leído de la pantalla</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Datos del punto (color de píxel) leídos de la pantalla</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Estado del audio</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Información del modo / Dimensiones de la pantalla</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Datos del RTC</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Estado del ratón</td>
+</tr>
+</tbody>
+</table>
+<h3 id="eventos-del-protocolo-vdp">Eventos del protocolo VDP</h3>
+<p>A partir de la versión VDP 2.15.0, <a href="Buffered-Commands-API.html#command-80">events</a> se activarán en el VDP antes y después de que se envíe cada paquete, y los valores enviados en los paquetes del protocolo VDP reflejarán las <a href="VDP-Variables.html">VDP variables</a> que contienen la misma información.  Esto permite a los programas, potencialmente, interceptar y modificar estos datos antes de que se envíen a MOS mediante secuencias de comandos almacenadas en buffer, o incluso impedir que se envíen los paquetes del protocolo VDP.</p>
+<h3 id="datos-de-los-paquetes-del-teclado">Datos de los paquetes del teclado</h3>
+<p>Cuando se pulsa una tecla, se envía un paquete con los siguientes datos:</p>
+<ul>
+<li>cmd: 0x01</li>
+<li>keycode: El valor ASCII de la tecla pulsada</li>
+<li>modifiers: Un byte con los siguientes bits activados (1 = pulsado):</li>
+</ul>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>0. CTRL
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>1. SHIFT
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>2. ALT LEFT
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>3. ALT RIGHT
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>4. CAPS LOCK
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>5. NUM LOCK
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>6. SCROLL LOCK
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>7. GUI
+</code></pre></div>
+<p>A partir de VDP 1.03, también se devuelven los siguientes datos de tecla:</p>
+<ul>
+<li>vkey: el código de tecla virtual FabGL/vdp-gl</li>
+<li>keydown: 1 si la tecla está pulsada, 0 si está suelta</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.instant", "navigation.top", "search.suggest", "search.highlight", "content.tabs.link", "content.code.annotate", "content.code.copy", "content.footnote.tooltips", "content.action.edit"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

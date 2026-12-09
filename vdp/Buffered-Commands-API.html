@@ -1,0 +1,4025 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="Bitmaps-API.html">
+      
+      
+        <link rel="next" href="Context-Management-API.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>API de comandos almacenados en buffer - Community Agon Platform documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#command-0" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Community Agon Platform documentation" class="md-header__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Community Agon Platform documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              API de comandos almacenados en buffer
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="lime"  aria-label="Switch to your system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to your system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Community Agon Platform documentation" class="md-nav__button md-logo" aria-label="Community Agon Platform documentation" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    Community Agon Platform documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AgonPlatform/agon-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    contribute
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome & getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Welcome & getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Empieza por aquí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FAQ.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preguntas frecuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Theory-of-operation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teoría de funcionamiento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MOS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Star-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Línea de comandos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/C-Functions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funciones de C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Executables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formato ejecutable
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Modules.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/System-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Argument-Substitution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sustitución de argumentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mos/Keyboard.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entrada desde el teclado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VDP
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VDP
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../VDP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resumen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDU-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos principales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Screen-Modes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modos de pantalla
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="PLOT-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos PLOT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="System-Commands.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Enhanced-Audio-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Bitmaps-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de mapas de bits y sprites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de comandos almacenados en buffer
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="Buffered-Commands-API.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de comandos almacenados en buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#command-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 0: Escribir un bloque en un buffer
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comando 0: Escribir un bloque en un buffer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bitmap-buffers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de búferes para mapas de bits
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-buffers-para-muestras-de-sonido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de buffers para muestras de sonido
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-buffers-para-secuencias-de-comandos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de buffers para secuencias de comandos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 1: Llamar a un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 2: Borrar un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 3: Crear un buffer en el que se pueda escribir
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 4: Establecer el flujo de salida en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 5: Ajustar el contenido del buffer
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comando 5: Ajustar el contenido del buffer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#operaciones-avanzadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operaciones avanzadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 6: Llamar a un buffer de forma condicional
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 7: Saltar a un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 8: Salto condicional a un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-9-salto-a-un-desplazamiento-en-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 9: Salto a un desplazamiento en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 10: Salto condicional a un desplazamiento en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-11-llamada-a-un-buffer-con-un-desplazamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 11: Llamada a un buffer con un desplazamiento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-12-llamada-condicional-a-un-buffer-con-un-desplazamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 12: Llamada condicional a un buffer con un desplazamiento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 14: Consolidar bloques en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 15: Dividir un buffer en varios bloques
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-16-dividir-un-buffer-en-varios-bloques-y-distribuirlos-entre-varios-buferes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 16: Dividir un buffer en varios bloques y distribuirlos entre varios búferes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-17-dividir-un-buffer-y-distribuirlo-entre-bloques-comenzando-por-el-id-del-buffer-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 17: Dividir un buffer y distribuirlo entre bloques, comenzando por el ID del buffer de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-18-dividir-un-buffer-en-bloques-por-ancho" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 18: Dividir un buffer en bloques por ancho
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-19-dividir-por-ancho-en-bloques-y-distribuir-entre-los-buffers-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 19: Dividir por ancho en bloques y distribuir entre los buffers de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-20-dividir-por-anchura-en-bloques-y-distribuirlos-entre-los-bloques-a-partir-del-identificador-del-buffer-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 20: Dividir por anchura en bloques y distribuirlos entre los bloques a partir del identificador del buffer de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-21-distribuir-los-bloques-de-un-bufer-entre-varios-buferes-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 21: Distribuir los bloques de un búfer entre varios búferes de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-22-distribuir-bloques-de-un-buffer-entre-los-bloques-que-comienzan-en-el-id-del-buffer-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 22: Distribuir bloques de un buffer entre los bloques que comienzan en el ID del buffer de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-23-invertir-el-orden-de-los-bloques-de-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 23: Invertir el orden de los bloques de un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-24-invertir-el-orden-de-los-datos-de-los-bloques-dentro-de-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 24: Invertir el orden de los datos de los bloques dentro de un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-25-copiar-bloques-desde-varios-buffers-por-referencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 25: Copiar bloques desde varios buffers por referencia
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-26-copiar-bloques-de-varios-buffers-y-consolidarlos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 26: Copiar bloques de varios buffers y consolidarlos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comandos-32-y-33-crear-o-manipular-una-matriz-de-transformacion-afin-en-2d-o-3d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comandos 32 y 33: Crear o manipular una matriz de transformación afín en 2D o 3D
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comandos 32 y 33: Crear o manipular una matriz de transformación afín en 2D o 3D">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#operaciones-avanzadas_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operaciones avanzadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-34-crear-o-combinar-una-matriz-de-dimensiones-arbitrarias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 34: Crear o combinar una matriz de dimensiones arbitrarias
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comando 34: Crear o combinar una matriz de dimensiones arbitrarias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#operaciones-avanzadas_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operaciones avanzadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-40-crear-un-mapa-de-bits-transformado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 40: Crear un mapa de bits transformado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-41-aplicar-una-matriz-de-transformacion-a-los-datos-de-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 41: Aplicar una matriz de transformación a los datos de un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-48" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 48: Leer una variable VDP en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-64-comprimir-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 64: Comprimir un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-65-descomprimir-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 65: Descomprimir un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-72-expandir-un-mapa-de-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 72: Expandir un mapa de bits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-80" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 80: Establecer un buffer para su uso como llamada de retorno
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comando 80: Establecer un buffer para su uso como llamada de retorno">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#funciones-de-llamada-de-eventos-de-cambio-de-paleta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Funciones de llamada de eventos de cambio de paleta
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#callbacks-de-eventos-del-protocolo-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Callbacks de eventos del protocolo VDP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-81-eliminar-un-buffer-de-una-llamada-de-retorno" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 81: Eliminar un buffer de una llamada de retorno
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-128-comando-de-informacion-de-depuracion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 128: Comando de información de depuración
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ejemplos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejemplos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ejemplos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#carga-de-una-muestra" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Carga de una muestra
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#repeticion-de-un-comando" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Repetición de un comando
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#un-ejemplo-sencillo-de-restablecer-todos-los-canales-de-audio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Un ejemplo sencillo de «restablecer todos los canales de audio»
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#otras-ideas-tecnicas-y-principios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Otras ideas, técnicas y principios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Otras ideas, técnicas y principios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#profundidad-de-la-pila" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Profundidad de la pila
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-muchos-bufferes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de muchos bufferes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#codigo-automodificable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Código automodificable
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tablas-de-salto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tablas de salto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-del-flujo-de-salida" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso del flujo de salida
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#usa-tu-imaginacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¡Usa tu imaginación!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Context-Management-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Copper-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de Copper Effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Font-API.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API de gestión de fuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Tile-Engine.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tile Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="VDP-Variables.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables VDP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BBC-BASIC-for-Agon.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BBC Basic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GPIO.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPIO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Updating-Firmware.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actualización del Firmware
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional resources
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Additional resources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../External-Documentation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentación externa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Third-Party-Projects.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyectos de terceros
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#command-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 0: Escribir un bloque en un buffer
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comando 0: Escribir un bloque en un buffer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bitmap-buffers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de búferes para mapas de bits
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-buffers-para-muestras-de-sonido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de buffers para muestras de sonido
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-buffers-para-secuencias-de-comandos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de buffers para secuencias de comandos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 1: Llamar a un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 2: Borrar un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 3: Crear un buffer en el que se pueda escribir
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 4: Establecer el flujo de salida en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 5: Ajustar el contenido del buffer
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comando 5: Ajustar el contenido del buffer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#operaciones-avanzadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operaciones avanzadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 6: Llamar a un buffer de forma condicional
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 7: Saltar a un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 8: Salto condicional a un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-9-salto-a-un-desplazamiento-en-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 9: Salto a un desplazamiento en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 10: Salto condicional a un desplazamiento en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-11-llamada-a-un-buffer-con-un-desplazamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 11: Llamada a un buffer con un desplazamiento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-12-llamada-condicional-a-un-buffer-con-un-desplazamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 12: Llamada condicional a un buffer con un desplazamiento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 14: Consolidar bloques en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 15: Dividir un buffer en varios bloques
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-16-dividir-un-buffer-en-varios-bloques-y-distribuirlos-entre-varios-buferes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 16: Dividir un buffer en varios bloques y distribuirlos entre varios búferes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-17-dividir-un-buffer-y-distribuirlo-entre-bloques-comenzando-por-el-id-del-buffer-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 17: Dividir un buffer y distribuirlo entre bloques, comenzando por el ID del buffer de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-18-dividir-un-buffer-en-bloques-por-ancho" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 18: Dividir un buffer en bloques por ancho
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-19-dividir-por-ancho-en-bloques-y-distribuir-entre-los-buffers-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 19: Dividir por ancho en bloques y distribuir entre los buffers de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-20-dividir-por-anchura-en-bloques-y-distribuirlos-entre-los-bloques-a-partir-del-identificador-del-buffer-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 20: Dividir por anchura en bloques y distribuirlos entre los bloques a partir del identificador del buffer de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-21-distribuir-los-bloques-de-un-bufer-entre-varios-buferes-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 21: Distribuir los bloques de un búfer entre varios búferes de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-22-distribuir-bloques-de-un-buffer-entre-los-bloques-que-comienzan-en-el-id-del-buffer-de-destino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 22: Distribuir bloques de un buffer entre los bloques que comienzan en el ID del buffer de destino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-23-invertir-el-orden-de-los-bloques-de-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 23: Invertir el orden de los bloques de un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-24-invertir-el-orden-de-los-datos-de-los-bloques-dentro-de-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 24: Invertir el orden de los datos de los bloques dentro de un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-25-copiar-bloques-desde-varios-buffers-por-referencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 25: Copiar bloques desde varios buffers por referencia
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-26-copiar-bloques-de-varios-buffers-y-consolidarlos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 26: Copiar bloques de varios buffers y consolidarlos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comandos-32-y-33-crear-o-manipular-una-matriz-de-transformacion-afin-en-2d-o-3d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comandos 32 y 33: Crear o manipular una matriz de transformación afín en 2D o 3D
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comandos 32 y 33: Crear o manipular una matriz de transformación afín en 2D o 3D">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#operaciones-avanzadas_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operaciones avanzadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-34-crear-o-combinar-una-matriz-de-dimensiones-arbitrarias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 34: Crear o combinar una matriz de dimensiones arbitrarias
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comando 34: Crear o combinar una matriz de dimensiones arbitrarias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#operaciones-avanzadas_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operaciones avanzadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-40-crear-un-mapa-de-bits-transformado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 40: Crear un mapa de bits transformado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-41-aplicar-una-matriz-de-transformacion-a-los-datos-de-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 41: Aplicar una matriz de transformación a los datos de un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-48" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 48: Leer una variable VDP en un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-64-comprimir-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 64: Comprimir un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-65-descomprimir-un-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 65: Descomprimir un buffer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-72-expandir-un-mapa-de-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 72: Expandir un mapa de bits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-80" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 80: Establecer un buffer para su uso como llamada de retorno
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comando 80: Establecer un buffer para su uso como llamada de retorno">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#funciones-de-llamada-de-eventos-de-cambio-de-paleta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Funciones de llamada de eventos de cambio de paleta
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#callbacks-de-eventos-del-protocolo-vdp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Callbacks de eventos del protocolo VDP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-81-eliminar-un-buffer-de-una-llamada-de-retorno" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 81: Eliminar un buffer de una llamada de retorno
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comando-128-comando-de-informacion-de-depuracion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando 128: Comando de información de depuración
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ejemplos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejemplos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ejemplos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#carga-de-una-muestra" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Carga de una muestra
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#repeticion-de-un-comando" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Repetición de un comando
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#un-ejemplo-sencillo-de-restablecer-todos-los-canales-de-audio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Un ejemplo sencillo de «restablecer todos los canales de audio»
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#otras-ideas-tecnicas-y-principios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Otras ideas, técnicas y principios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Otras ideas, técnicas y principios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#profundidad-de-la-pila" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Profundidad de la pila
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-de-muchos-bufferes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso de muchos bufferes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#codigo-automodificable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Código automodificable
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tablas-de-salto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tablas de salto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uso-del-flujo-de-salida" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Uso del flujo de salida
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#usa-tu-imaginacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¡Usa tu imaginación!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/AgonPlatform/agon-docs/edit/main/docs/vdp/Buffered-Commands-API.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="api-de-comandos-almacenados-en-bufer-del-vdp">API de comandos almacenados en búfer del VDP</h1>
+<p>La API de comandos almacenados en búfer del VDP es una API de bajo nivel que permite crear búferes en el VDP. Estos búferes pueden utilizarse para secuencias de comandos que se ejecutarán posteriormente, para almacenar datos, así como para guardar mapas de bits, muestras de sonido y fuentes.</p>
+<p>Mediante el uso de estas API, es posible tanto enviar comandos al VDP en forma de «paquetes» , como disponer de «funciones» o «procedimientos almacenados» que se pueden guardar en el VDP y ejecutar posteriormente.</p>
+<p>Estos comandos se recogen en <code>VDU 23, 0, &amp;A0, bufferId; command, [&lt;arguments&gt;]</code>.</p>
+<p>Los ejemplos que se muestran a continuación están escritos en BBC BASIC.</p>
+<p>Una fuente habitual de errores al enviar comandos al VDP desde BASIC mediante instrucciones VDU es olvidarse de utilizar un <code>;</code> después de un número para indicar que se debe enviar un valor de 16 bits. Si observas un comportamiento inesperado en tu código BASIC, esa es la causa más probable del problema.</p>
+<p>Todos los comandos deben especificar un identificador de buffer como un entero de 16 bits.  Hay 65 534 buffers disponibles para uso general, con un identificador de buffer (el número 65 535) reservado para funciones especiales, que suele interpretarse como «buffer actual». Al igual que con el resto de comandos del VDP, estos valores de 16 bits se envían como dos bytes en orden little-endian, y se documentan según la sintaxis de BBC BASIC, como por ejemplo <code>bufferId;</code>.</p>
+<p>Al reiniciar, todos los buffers estarán vacíos. Sin embargo, no se debe dar por sentado que los buffers estén vacíos al ejecutar el programa, ya que otros programas podrían haberlos utilizado previamente.  De hecho, es un caso de uso válido disponer de un programa «cargador» diseñado para ejecutarse antes que otro programa, con el fin de preparar un conjunto de buffers para que los utilice ese segundo programa.  Por lo tanto, es recomendable borrar los buffers antes de utilizarlos.</p>
+<p>Un único buffer puede contener varios bloques.  Este enfoque permite que un buffer se vaya llenando gradualmente con el tiempo y que se envíen varios comandos al el VDP en un único paquete.  Esto puede resultar útil para enviar grandes cantidades de datos al VDP, como un mapa de bits de gran tamaño o una muestra de sonido, o para utilizar bloques más pequeños que contengan secuencias de comandos con el fin de hacer referencia más fácilmente a un comando individual (o incluso a fragmentos de secuencias de comandos).  Al dividir los datos de gran tamaño en paquetes más pequeños, es posible evitar que la pantalla permanezca bloqueada durante largos periodos de tiempo, lo que permite mostrar al usuario un indicador visual del progreso.</p>
+<p>Muchos de los comandos admiten un desplazamiento dentro de un buffer.  Un desplazamiento suele ser un valor de 16 bits; sin embargo, dado que los buffers pueden superar los 64 kb, se ofrece un modo de desplazamiento «avanzado». Este modo avanzado permite especificar desplazamientos como valores de 24 bits y también proporciona un mecanismo para hacer referencia a bloques individuales dentro de un buffer. Cuando se utiliza este modo, el desplazamiento se envía como 3 bytes en orden little-endian. Si el bit más significativo de un desplazamiento avanzado está activado, esto indica que, <em>después</em> del valor del desplazamiento, habrá un número de bloque de 16 bits, y que los 23bits restantes del valor de desplazamiento se aplicarán como desplazamiento dentro del bloque indicado.  El uso de desplazamientos de bloque puede resultar útil para modificar comandos dentro de los buffers, ya que facilita considerablemente la identificación de la ubicación de los parámetros dentro de los comandos.</p>
+<p>En este momento, la API de comandos en búfer del VDP no envía ningún mensaje a MOS para indicar el estado de un comando, ni admite ningún mecanismo para enviar el contenido de los buffers a MOS. Es probable que esto cambie en el futuro, pero para ello será necesario modificar Agon-mos.</p>
+<h2 id="command-0">Comando 0: Escribir un bloque en un buffer</h2>
+<p><code>VDU 23, 0 &amp;A0, bufferId; 0, length; &lt;buffer-data&gt;</code></p>
+<p>Este comando se utiliza para almacenar un bloque de datos (una secuencia de bytes) en un buffer del VDP.  La naturaleza exacta de estos datos puede variar.  Podría tratarse de una secuencia de comandos VDU que se puedan ejecutar más tarde, un mapa de bits, una muestra de sonido o simplemente una secuencia de bytes.  Cuando se utiliza para una secuencia de comandos VDU, esto permite, en la práctica, crear funciones o procedimientos almacenados.</p>
+<p>Este es el comando más habitual para enviar datos al VDP.  Normalmente, se llamará primero al <a href="#command-2">comando 2</a> para asegurarse de que el buffer está vacío y, a continuación, se realizarán una serie de llamadas a este comando para enviar datos al el buffer.  También se puede utilizar este comando para guardar una secuencia de comandos en un buffer para su posterior ejecución mediante <a href="#command-1">comando 1</a>.</p>
+<p>Nota: no es necesario «crear un buffer» antes de escribir bloques en él; los buffers se crean automáticamente cuando se escribe el primer bloque en ellos.</p>
+<p>El <code>bufferId</code> es un entero de 16 bits que identifica el buffer en el que se va a escribir.  Escribir varias veces en el mismo ID de buffer añadirá nuevos bloques a ese buffer.  Esto permite que un buffer se vaya a lo largo del tiempo, lo que, en esencia, permite enviar un comando al VDP en varios paquetes independientes.</p>
+<p>Aunque la longitud de un bloque individual añadido mediante este comando está limitada a 65 535 bytes (ya que es el valor máximo que se puede enviar en un número de 16 bits), el tamaño total de un buffer, o de un bloque dentro de un buffer, <em>no</em> está limitado a este tamaño, ya que se pueden añadir varios bloques a un buffer y los bloques se pueden <a href="#command-14">consolidar</a>.  Dado el tiempo que se tarda en enviar datos al VDP, es recomendable enviarlos en fragmentos más pequeños, como 1 kb de datos o menos cada vez.</p>
+<p>Dado que la escritura en un único identificador de buffer es acumulativa con este comando, hay que asegurarse de que el buffer esté vacío antes de escribir en él.</p>
+<p>Al construir una secuencia compleja de comandos, suele ser recomendable utilizar varios bloques dentro de un buffer.  Normalmente, esto resulta más fácil de programar, ya que, de lo contrario, calcular exactamente cuántos bytes tiene una secuencia de comandos puede resultar muy complicado.  También resulta más sencillo modificar secuencias de comandos divididas en varios bloques.</p>
+<p>Como se ha mencionado anteriormente, es recomendable enviar grandes cantidades de datos, como mapas de bits o muestras de sonido, en fragmentos más pequeños.  Entre cada paquete de datos enviado a un buffer, el usuario puede realizar otras operaciones, como actualizar la pantalla para indicar el progreso.  Esto permite llevar a cabo operaciones de larga duración sin bloquear la pantalla, así como transferir al VDP cantidades de datos mayores de las que, de otro modo, serían viables dadas las limitaciones del eZ80.</p>
+<p>Si se utiliza un ID de buffer de 65535 , este comando se ignorará y los datos se descartarán.  Esto se debe a que este ID de buffer está reservado para funciones especiales.</p>
+<h3 id="bitmap-buffers">Uso de búferes para mapas de bits</h3>
+<p>Aunque es recomendable enviar mapas de bits en varios bloques, estos no pueden <em>utilizarse</em> si están repartidos en varios bloques. Para utilizar un mapa de bits, sus datos deben estar en un único bloque contiguo, lo cual se consigue mediante el comando <a href="#command-14">consolidar bloques</a>.</p>
+<p>Una vez que se dispone de un bloque listo para ser utilizado como mapa de bits, hay que seleccionar el buffer y, a continuación, crear un mapa de bits para ese buffer utilizando la API de mapas de bits y sprites.  Esto se hace con los siguientes comandos:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>VDU 23, 27, &amp;20, bufferId;              : REM Select bitmap (using a buffer ID)
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>VDU 23, 27, &amp;21, width; height; format  : REM Create bitmap from buffer
+</code></pre></div>
+<p>Se puede encontrar información más detallada sobre las llamadas a la API de mapas de bits y sprites en la <a href="Bitmaps-API.html">documentación sobre mapas de bits y sprites</a>.</p>
+<p>Hasta que no se haya realizado la se haya realizado la llamada «create bitmap», el buffer no se puede utilizar como mapa de bits. Esto se debe a que el sistema necesita conocer las dimensiones del mapa de bits, así como el formato de los datos. Por lo general, esto solo es necesario hacerlo una vez. El formato se indica como un valor de 8 bits, y se admiten los siguientes valores:</p>
+<table>
+<thead>
+<tr>
+<th>Valor</th>
+<th>Tipo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>RGBA8888</td>
+<td>RGBA, 8 bits por canal, con los bytes ordenados secuencialmente para rojo, verde, azul y alfa</td>
+</tr>
+<tr>
+<td>1</td>
+<td>RGBA2222</td>
+<td>RGBA, 2 bits por canal, con los bits ordenados de mayor a menor como alfa, azul, verde y rojo</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mono/Máscara</td>
+<td>Monocromo, 1 bit por píxel</td>
+</tr>
+</tbody>
+</table>
+<p>Debes tener en cuenta que algunos <a href="Bitmaps-API.html">comandos de la API de mapas de bits</a> utilizan un número de 8 bits para hacer referencia a los mapas de bits.  Estos se asignan automáticamente a buffers numerados en el rango 64000-64255 (<code>&amp;FA00</code>-<code>&amp;FAFF</code>).  Para calcular el número de buffers de un mapa de bits basta con sumar 64 000.</p>
+<p>Se ha añadido otra llamada adicional a la API de mapas de bits y sprites, que permite añadir a los sprites mapas de bits a los que se hace referencia mediante un identificador de buffer.  Esto se realiza con el siguiente comando:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>VDU 23, 27, &amp;26, bufferId;              : REM Add bitmap to the current sprite
+</code></pre></div>
+<p>Por lo demás, este comando funciona de forma idéntica a <code>VDU 23, 27, 6</code>.</p>
+<p>Cabe señalar que es posible modificar el buffer en el que se almacena un mapa de bits utilizando los comandos «ajustar contenido del buffer» y «invertir contenido» (<code>5</code> y <code>24</code>, respectivamente).  Esto te permite, por ejemplo, cambiar los colores de un mapa de bits o voltear una imagen horizontal o verticalmente.  Esto funcionará incluso con mapas de bits que se estén utilizando dentro de sprites.</p>
+<p>El uso de comandos dirigidos a un buffer que crea nuevos bloques después de que un buffer haya sido designado como mapa de bits, como este comando, <a href="#command-14">"consolidar"</a> o <a href="#command-15">"split"</a>, invalidará el mapa de bits y lo dejará fuera de uso.</p>
+<h3 id="uso-de-buffers-para-muestras-de-sonido">Uso de buffers para muestras de sonido</h3>
+<p>Al igual que con los mapas de bits, es recomendable enviar las muestras al VDP en varios bloques por las mismas razones.</p>
+<p>A diferencia de los mapas de bits, el sistema de sonido puede reproducir muestras que se extienden a lo largo de varios bloques, por lo que no es necesario consolidar los buffers.  Como consecuencia de ello, el sistema de reproducción de muestras también es más tolerante con las modificaciones que se realicen en el buffer después de que se haya creado una muestra a partir de él, incluso si la muestra se está reproduciendo en ese momento.  Cabe señalar que dividir un buffer puede provocar un comportamiento inesperado si la muestra se está reproduciendo, como saltar a otras partes de la muestra.</p>
+<p>Se puede encontrar información completa sobre el sistema de sonido en la <a href="Enhanced-Audio-API.html">documentación de la API de audio</a>.</p>
+<p>Una vez que se dispone de un buffer que contiene uno o varios bloques listos para ser utilizados en una muestra de sonido, debe utilizarse el siguiente comando para indicar que se debe crear una muestra a partir de ese buffer:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>VDU 23, 0, &amp;85, 0, 5, 2, bufferId; format
+</code></pre></div>
+<p>El parámetro <code>format</code> es un valor de 8 bits que indica el formato de los datos de la muestra. Se admiten los siguientes valores:</p>
+<table>
+<thead>
+<tr>
+<th>Valor</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>8 bits con signo, 16 kHz</td>
+</tr>
+<tr>
+<td>1</td>
+<td>8 bits sin signo, 16 kHz</td>
+</tr>
+</tbody>
+</table>
+<p>Una vez creada una muestra de esta forma, se puede seleccionar para su uso en un canal mediante el siguiente comando:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>VDU 23, 0, &amp;85, channel, 4, 8, bufferId;
+</code></pre></div>
+<p>Las muestras cargadas mediante el comando existente «cargar muestra» (<code>VDU 23, 0, &amp;85, sampleNumber, 5, 0, length; lengthHighByte, &lt;sample data&gt;</code>) también se almacenan automáticamente en buffers.  Un número de muestra en este sistema está comprendido entre -1 y -128, pero se almacenan en el rango 64256-64383 (<code>&amp;FB00</code>-<code>&amp;FB7F</code>).  Para asignar un número a un rango de buffer, hay que invertirlo, restarle 1 y, a continuación, sumarle 64256.  Esto significa que el número de muestra -1 se almacena en el buffer 64256, el -2 en el buffer 64257, y así sucesivamente.</p>
+<h3 id="uso-de-buffers-para-secuencias-de-comandos">Uso de buffers para secuencias de comandos</h3>
+<p>Los buffers resultan especialmente útiles para almacenar secuencias de comandos VDU que pueden ejecutarse más tarde.  Se puede considerar que un buffer lleno de comandos es una «función» o un «procedimiento almacenado» al que se puede recurrir más adelante.  Esto puede suponer importantes ventajas en cuanto al rendimiento, ya que invocar un buffer de comandos es mucho más rápido que enviar los mismos comandos desde el MOS al VDP cada vez que se necesitan.</p>
+<p>Almacenar comandos es tan sencillo como enviar <code>VDU 23, 0, &amp;A0, bufferId; 0, length;</code> y, a continuación, ejecutar los comandos de la VDU que se deseen almacenar como de costumbre.  En lugar de que esos comandos se ejecuten inmediatamente, se guardarán en el buffer.</p>
+<p>La principal dificultad a la hora de almacenar secuencias de comandos en buffers radica en calcular el parámetro <code>length</code>, ya que los comandos de la VDU pueden variar en longitud.  Si se utiliza un valor de <code>length</code> demasiado corto, algunos bytes no se almacenarán en el buffer, por lo que el último comando podría quedar incompleto, y esos bytes serán interpretados como comandos por el procesador principal de comandos de la VDU, lo que probablemente provocará un comportamiento inesperado.  Por el contrario, un valor de <code>length</code> demasiado largo implica que los bytes de los comandos posteriores —que se pretendía enviar al procesador de comandos del VDP— se almacenarán en el buffer hasta que este se llene, lo que, de nuevo, provocará un comportamiento inesperado.</p>
+<p>Hay dos estrategias que pueden ayudar en este caso.</p>
+<p>En primer lugar, dividir secuencias de comandos complicadas en varios bloques puede facilitar el cálculo de la longitud de cada bloque.  Es mucho más sencillo contar los bytes utilizados por un pequeño número de comandos que calcular la longitud total de una secuencia larga de comandos.  Al ejecutar un buffer, no hay pérdida de rendimiento entre tener un único bloque largo de comandos o varios bloques más pequeños.  Este enfoque también puede facilitar la modificación posterior de las secuencias de comandos, ya que basta con cambiar un único bloque en lugar de tener que volver a calcular la longitud de toda la secuencia.  Sin embargo, sigue siendo bastante fácil equivocarse al contar el número de bytes de un bloque, por lo que hay que tener cuidado.</p>
+<p>En segundo lugar, en lugar de calcular con exactitud cuántos bytes se necesitan para la secuencia que se desea guardar en un bloque, se puede optar por una longitud estimada que sea mayor de lo que realmente se necesita.  Tras enviar la secuencia de comandos que deseas guardar, para asegurarte de que el bloque quede definitivamente lleno, puedes enviar <a href="VDU-Commands.html#vdu-0">comandos nulos</a> (<code>VDU 0</code>, que ocupan <code>0</code> bytes) adicionales para rellenar el bloque hasta la longitud requerida.  Por precaución, el simple hecho de enviar tantos bytes cero como la longitud del bloque que hayas especificado garantiza de forma segura que el bloque se llene.  El procesador de comandos del VDP ignora esencialmente los bytes cero adicionales más allá de los que se almacenan en el bloque, y al ejecutar el bloque, los bytes cero adicionales almacenados también se ignorarán.</p>
+<h2 id="command-1">Comando 1: Llamar a un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 1</code></p>
+<p>Este comando intentará ejecutar todos los comandos almacenados en el buffer con el ID indicado. Si el buffer no existe o está vacío, este comando no hará nada.</p>
+<p>Básicamente, este comando pasa el contenido del buffer al procesador de comandos VDU del VDP y los ejecuta como si se hubieran enviado directamente al VDP.</p>
+<p>Tal y como se ha señalado en el comando 0, es posible ir llenando un buffer con el tiempo enviando varios comandos para escribir en el mismo ID de buffer.  Al llamar a un buffer con varios bloques, estos se ejecutan en orden.</p>
+<p>Hay que tener cuidado al utilizar este comando dentro de un buffer, ya que es posible crear un bucle infinito.  Por ejemplo, si un buffer contiene un comando para llamarse a sí mismo, esto dará lugar a un bucle infinito.  Esto provocará que el VDP se cuelgue, y la única forma de recuperarse de ello es reiniciar el VDP.</p>
+<p>El uso de un <code>bufferId</code> de -1 (65535) hará que se ejecute el buffer actual. Esto puede resultar útil para crear bucles dentro de un buffer. Se ignorará si se utiliza fuera de una secuencia de comandos almacenada en buffer.</p>
+<h2 id="command-2">Comando 2: Borrar un buffer</h2>
+<p><code>VDU 23, 0 &amp;A0, bufferId; 2</code></p>
+<p>Este comando borrará el buffer con el ID indicado. Si el buffer no existe, este comando no hará nada.</p>
+<p>Ten en cuenta que esto borra todos los bloques enviados a un buffer mediante el comando 0, no solo el último. Es decir, si has ido acumulando datos en un buffer a lo largo del tiempo enviando varios comandos para escribir en el mismo ID de buffer, este comando borrará todos esos comandos.</p>
+<p>Si se ejecuta este comando con un valor de <code>bufferId</code> igual a -1 (65535), se borrarán todos los buffers.</p>
+<h2 id="create-buffer">Comando 3: Crear un buffer en el que se pueda escribir</h2>
+<p><code>VDU 23, 0 &amp;A0, bufferId; 3, length;</code></p>
+<p>Nota: es muy poco habitual que quieras utilizar este comando.  En general, lo mejor es crear nuevos buffers mediante el comando <a href="#command-0">write buffer</a>.  No es necesario utilizar este comando para crear un buffer antes de usar el comando <a href="#command-0">write buffer</a>; hacerlo suele provocar errores, ya que acabarás teniendo <em>dos</em> bloques en el buffer, el primero de los cuales estará vacío.  El uso de este comando para crear un buffer en el que almacenar datos de referencia puede sustituirse en gran medida mediante el uso de <a href="VDP-Variables.html">Variables VDP</a>.</p>
+<p>Este comando creará un nuevo buffer en el que se puede escribir con el ID indicado. Si ya existe un buffer con ese ID, este comando no hará nada; por lo tanto, es posible que quieras <a href="#command-2">borrar el buffer</a> primero antes de utilizar este comando.  Este comando se diseñó principalmente para crear un buffer que se pueda utilizar para capturar la salida mediante el comando <a href="#command-4">"set output stream"</a>, o para almacenar datos que puedan utilizarse en otros comandos.</p>
+<p>Si deseas utilizar este comando para crear un buffer en el que almacenar datos del programa, tras ejecutarlo lo habitual es utilizar la operación «set» del comando <a href="#command-5">"buffer adjust"</a> para modificar el contenido del buffer.  Dado que el comando <a href="#command-5">buffer adjust</a> no requiere un «buffer grabable», esto no es recomendable; por lo general, resulta más sencillo utilizar el comando 0 para escribir un bloque de datos en un buffer.</p>
+<p>Este nuevo buffer será un único bloque vacío en el momento de su creación, que contendrá ceros.</p>
+<p>El parámetro <code>length</code> es un entero de 16 bits que especifica el tamaño máximo del buffer.  Este es el número máximo de bytes que se pueden almacenar en el buffer.</p>
+<p>Tras crear un buffer con este comando, es posible utilizar el comando <a href="#command-0">escribir buffer</a> para escribir más bloques en el buffer, aunque <em>probablemente</em> no sea recomendable.</p>
+<p>Si se utiliza este comando con un valor de <code>bufferId</code> igual a <code>65535</code> (-1) y <code>0</code> se ignorará, ya que estos valores tienen un significado especial para los buffers grabables.  Véase <a href="#command-4">comando 4</a>.</p>
+<h2 id="command-4">Comando 4: Establecer el flujo de salida en un buffer</h2>
+<p><code>VDU 23, 0 &amp;A0, bufferId; 4</code></p>
+<p>No utilices este comando. Es casi seguro que no haga lo que quieres o esperas.</p>
+<p>Nota: La intención original de este comando era proporcionar una forma de que las secuencias de comandos almacenadas en el buffer pudieran acceder a la información de estado del VDP.  En general, esto ya no es necesario, ya que casi toda esta funcionalidad está ahora disponible a través de <a href="VDP-Variables.html">Variables VDP</a> de una forma mucho más fácil de usar.  Otro uso alternativo de este comando era impedir que los paquetes del protocolo VDP se enviaran a MOS; en VDP 2.15 se puede suprimir el siguiente paquete del protocolo VDP configurando la variable VDP <code>&amp;103</code>, lo cual es un enfoque mucho más seguro.</p>
+<p>Este comando modifica el «flujo de salida» actual del VDP, lo que permite que los paquetes de datos del <a href="System-Commands.html#vdp-serial-protocol">protocolo VDP</a> se envíen a un buffer o se impida su envío, en lugar de enviarlos al MOS.</p>
+<p>El flujo de salida predeterminado para el procesador de comandos principal de la VDU es el canal de comunicaciones desde el VDP al MOS que se ejecuta en el eZ80.</p>
+<p>Los cambios realizados con este comando se aplican al flujo de comandos actual y a cualquier otra secuencia de comandos almacenada en el buffer que se invoque desde dentro de dicha secuencia.  Una vez que la secuencia de comandos almacenada en el buffer haya finalizado, el flujo de salida se restablecerá a su valor original.  (Ten en cuenta que, desde la versión 2.8 hasta la 2.14 del VDP, un error impedía que se observara este comportamiento, y cualquier cambio en el flujo de salida se aplicaba de forma global y permanente.  Esto se ha corregido en la versión 2.15 del VDP.)</p>
+<p>El búfer de destino debe ser un búfer en el que se pueda escribir, creado con <a href="#create-buffer">comando 3</a>, o uno de los dos identificadores de búfer especiales. Si el búfer no existe, o si el primer bloque del búfer de destino no es escribible, este comando no realizará ninguna acción.</p>
+<p>En realidad, esta es una forma poco adecuada de capturar información sobre el estado del VDP, ya que no se tiene control total sobre cuándo se envían los paquetes del protocolo VDP.</p>
+<p>Los dos identificadores de buffer especiales son:</p>
+<ul>
+<li><code>65535</code> (-1): Esto elimina/desconecta el flujo de salida.  Cualquier interacción posterior que provoque el envío de paquetes del protocolo VDP hará que dichas respuestas se descarten o se ignoren.<ul>
+<li>Esto incluye tanto las respuestas a los comandos de la VDU como las interacciones del usuario, tales como los eventos de actualización del teclado o del ratón.</li>
+</ul>
+</li>
+<li><code>0</code>: Esto restablecerá el flujo de salida a su valor original para el flujo de comandos actual.  Normalmente, será el canal de comunicaciones del VDP al MOS que se ejecuta en el eZ80, pero puede que no sea así si se ha realizado una llamada anidada.<ul>
+<li>Nota: Desde la versión 2.8 hasta la 2.14 del VDP, establecer el flujo de salida en 0 siempre restablecía el flujo de salida al canal de comunicación del MOS.  Se trataba de un error que se ha corregido en la versión 2.15 del VDP.</li>
+</ul>
+</li>
+</ul>
+<p>Cabe señalar que solo se puede escribir en los buffers grabables hasta que se haya ; una vez que esto ocurra, no se escribirán más datos en el buffer.  Actualmente no es posible «rebobinar» un flujo de salida.  Si utilizas el comando para capturar paquetes del protocolo VDP, debes asegurarte de que el buffer sea lo suficientemente grande como para capturar todos los datos que se espera que se escriban en él.  La única forma actual de «rebobinar» un flujo de salida es borrar el buffer y crear uno nuevo, para luego volver a llamar a «set output stream» con el buffer recién creado.</p>
+<p>Este comando debe utilizarse con precaución, ya que puede provocar un comportamiento inesperado si se utiliza incorrectamente.  Se recomienda encarecidamente utilizar este comando únicamente desde dentro de una secuencia de comandos con buffer.  Si lo utilizas fuera de una secuencia de comandos almacenada en buffer, es importante recordar restablecer el canal de salida original utilizando <code>VDU 23, 0, &amp;A0, 0; 4</code>.  Si no lo haces, el VDP dejará de comunicarse con el MOS, por lo que no se transmitirá información básica como las pulsaciones de teclas, lo que provocará que tu Agon se cuelgue.</p>
+<p>A partir de la versión 2.15, cuando este comando se utilice fuera de una secuencia de comandos almacenada en el buffer, el cambio será temporal, lo que te protegerá del bloqueo que acabamos de describir.  Tan pronto como el VDP detecte que el flujo de comandos actual ha finalizado (es decir, no hay comandos pendientes y se ha realizado una actualización de pantalla), el flujo de salida se restablecerá para comunicarse con MOS.  Esto puede resultar útil para realizar algunas operaciones que establecerán <a href="VDP-Variables.html">Variables VDP</a> sin tener que preocuparse de que también envíen datos de vuelta a MOS.</p>
+<h2 id="command-5">Comando 5: Ajustar el contenido del buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 5, operation, offset; [count;] &lt;operand&gt;, [arguments]</code></p>
+<p>Este comando ajustará el contenido de un buffer, en una posición determinada.  La naturaleza exacta del ajuste dependerá de la operación utilizada.</p>
+<p>Si se pasa un <code>bufferId</code> de -1 (65535) a este comando, se ajustará el contenido del buffer actual.  Esto solo funcionará si este comando se utiliza dentro de una secuencia de comandos almacenada en el buffer; de lo contrario, el comando no hará nada.</p>
+<p>El conjunto básico de operaciones de ajuste es el siguiente:</p>
+<table>
+<thead>
+<tr>
+<th>Operación</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>NOT</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Negación</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Establecer valor</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Suma</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Suma con acarreo</td>
+</tr>
+<tr>
+<td>5</td>
+<td>AND</td>
+</tr>
+<tr>
+<td>6</td>
+<td>OR</td>
+</tr>
+<tr>
+<td>7</td>
+<td>XOR</td>
+</tr>
+</tbody>
+</table>
+<p>Todas estas operaciones modificarán un byte situado en el desplazamiento indicado del buffer.  La única excepción es la operación «Suma con acarreo», que además almacenará el valor del «acarre» en el byte situado en el desplazamiento <em>siguiente</em>.  A excepción de NOT y Negar, cada comando requiere que se especifique un valor de operando.</p>
+<p>Para invertir los bits de un byte en el desplazamiento 12 del buffer 3, habría que utilizar la operación NOT, por lo que se emplearía el siguiente comando:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>VDU 23, 0, &amp;A0, 3; 5, 0, 12;
+</code></pre></div></p>
+<p>Para sumar 42 al byte situado en el desplazamiento 12 del buffer 3, habría que utilizar la operación «Suma», por lo que se emplearía el siguiente comando:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>VDU 23, 0, &amp;A0, 3; 5, 3, 12; 42
+</code></pre></div></p>
+<p>Al utilizar la suma con acarreo, el valor de acarreo se almacena en el byte situado en el desplazamiento siguiente. Por lo tanto, para sumar 42 al byte situado en el desplazamiento 12 del buffer 3 y almacenar el valor de acarreo en el byte situado en el desplazamiento 13, habría que utilizar la operación «Suma con acarreo», por lo que se emplearía el siguiente comando:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>VDU 23, 0, &amp;A0, 3; 5, 4, 12; 42
+</code></pre></div></p>
+<h3 id="operaciones-avanzadas">Operaciones avanzadas</h3>
+<p>Aunque estas operaciones son útiles, no son especialmente potentes, ya que solo operan con un byte a la vez, con un valor de operando fijo, y es posible que no puedan alcanzar todos los bytes del buffer. Para solucionar esto, la API admite una serie de operaciones avanzadas.</p>
+<p>El valor de la operación utilizado es un valor de 8 bits en el que se pueden activar determinados bits para modificar el comportamiento de la operación. Se definen los siguientes bits:</p>
+<table>
+<thead>
+<tr>
+<th>Bit</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&amp;10</td>
+<td>Utilizar desplazamientos «avanzados»</td>
+</tr>
+<tr>
+<td>&amp;20</td>
+<td>El operando es un valor obtenido del buffer (ID del buffer y un desplazamiento)</td>
+</tr>
+<tr>
+<td>&amp;40</td>
+<td>Se deben ajustar varios valores de destino</td>
+</tr>
+<tr>
+<td>&amp;80</td>
+<td>Se deben utilizar varios valores de operando</td>
+</tr>
+</tbody>
+</table>
+<p>Estos bits se pueden combinar entre sí para modificar el comportamiento de la operación.</p>
+<p>Básicamente, este comando ajusta los valores del buffer en un desplazamiento determinado, un byte cada vez.  Cuando se utiliza cualquiera de las variantes «múltiples», debe proporcionarse un valor de 16 bits <code>count</code> para indicar cuántos bytes deben modificarse.</p>
+<p>Los desplazamientos avanzados se envían como un valor de 24 bits en orden little-endian, lo que permite ajustar buffers de más de 64 kb.  Si se activa el bit más significativo de este valor de 24 bits, el valor de 16 bits que sigue inmediatamente al desplazamiento se utiliza como número de índice de bloque, y los 23 bits restantes del valor de desplazamiento se utilizan como desplazamiento dentro de ese bloque.  Cuando se ha activado el bit de modo de desplazamiento «avanzado», todos los desplazamientos asociados a este comando deben enviarse como desplazamientos avanzados.</p>
+<p>El modo «valor obtenido del buffer» permite que el valor del operando se obtenga de un buffer.  El operando enviado como parte del comando en este caso es un par de valores de 16 bits que indican el identificador del buffer y el desplazamiento para señalar de dónde debe obtenerse el valor real del operando.  Un identificador de buffer de operando de -1 (65535) se interpretará como «este buffer» y, por lo tanto, solo puede utilizarse dentro de una secuencia de comandos con buffer. Si se utiliza el modo de desplazamiento avanzado, el valor del operando es un valor de desplazamiento avanzado.</p>
+<p>El modo de «valores de destino múltiples» permite ajustar varios bytes a la vez.  Cuando se utiliza este modo, debe proporcionarse el valor <code>count</code> para indicar cuántos bytes deben ajustarse.  A menos que también se utilice el modo de «valores de operando múltiples», el valor del operando se aplica a todos los bytes ajustados.</p>
+<p>El modo «múltiples valores de operando» permite utilizar varios valores de operando.  Cuando se utiliza este modo, debe proporcionarse el valor <code>count</code> para indicar cuántos valores de operando deben utilizarse.  Esto permite, por ejemplo, sumar varios bytes en un buffer.  Cuando este modo se utiliza junto con el modo de «múltiples valores de destino», el número de valores de operando debe coincidir con el número de valores de destino, y la operación se realiza byte a byte.</p>
+<p>A continuación se muestran algunos ejemplos de operaciones avanzadas:</p>
+<p>Invertir los bits de 7 bytes del buffer 3 a partir del desplazamiento 12:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>VDU 23, 0, &amp;A0, 3; 5, &amp;40, 12; 7;
+</code></pre></div>
+Esto utiliza la operación 0 (NOT) con el modificador de «múltiples valores de destino» (&amp;40).</p>
+<p>Suma 42 a cada uno de los 7 bytes del buffer 3 a partir del desplazamiento 12:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>VDU 23, 0, &amp;A0, 3; 5, &amp;43, 12; 7; 42
+</code></pre></div></p>
+<p>Establece el byte en el desplazamiento 12 del cuarto bloque del buffer 3 en 42:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>VDU 23, 0, &amp;A0, 3; 5, &amp;12, 12; &amp;80, 4; 42
+</code></pre></div>
+Aquí se utiliza la operación 2 (Establecer) con el modificador «desplazamientos avanzados» (&amp;10).  Dado que BBC BASIC no entiende de forma nativa cómo enviar valores de 24 bits, se envía como el valor de 16bit <code>12;</code> seguido de un byte con su bit más significativo activado <code>&amp;80</code> para completar el desplazamiento de 24 bits en orden little-endian.  Dado que el bit más significativo del desplazamiento está activado, esto indica que el siguiente valor de 16será un índice de bloque, <code>4;</code>.  Por último, se envía el valor que se va a escribir, <code>42</code>.</p>
+<p>Una operación como esta podría utilizarse para establecer la posición como parte de un comando de dibujo.</p>
+<p>Establecer el valor del buffer 3 en el desplazamiento 12 como la suma de los cinco valores 1, 2, 3, 4, 5:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>VDU 23, 0, &amp;A0, 3; 5, 2, 12; 0  : REM clear out the value at offset 12 (set it to 0)
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>VDU 23, 0, &amp;A0, 3; 5, &amp;83, 12; 5; 1, 2, 3, 4, 5
+</code></pre></div></p>
+<p>Realizar una operación de «AND» entre los 7 bytes del buffer 3 a partir del desplazamiento 12 y los 7 bytes del buffer 4 a partir del desplazamiento 42:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>VDU 23, 0, &amp;A0, 3; 5, &amp;E5, 12; 7; 4; 42;
+</code></pre></div></p>
+<p>Dado que trabajamos en un sistema «little-endian», los enteros de más de un byte se envían con el byte menos significativo primero.  Esto significa que la operación de suma con acarreo puede utilizarse para sumar enteros de cualquier tamaño, siempre que tengan el mismo tamaño.  Para ello, deben utilizarse tanto el modo «múltiples valores de destino» como los de «múltiples valores de operando».</p>
+<p>Los siguientes comandos sumarán un entero de 16 bits, 24 bits, 32 bits y de 40 bits, todos ellos dirigidos al valor almacenado en el buffer 3 a partir del desplazamiento 12, y todos utilizando el valor de operando 42:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>VDU 23, 0, &amp;A0, 3; 5, &amp;C4, 12; 2; 42;  : REM 2 bytes; a 16-bit integer
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>VDU 23, 0, &amp;A0, 3; 5, &amp;C4, 12; 3; 42; 0  : REM 3 bytes; a 24-bit integer
+<a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>VDU 23, 0, &amp;A0, 3; 5, &amp;C4, 12; 4; 42; 0;  : REM 4 bytes; a 32-bit integer
+<a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>VDU 23, 0, &amp;A0, 3; 5, &amp;C4, 12; 5; 42; 0; 0  : REM 5 bytes; a 40-bit integer
+</code></pre></div>
+Fíjate en cómo se rellena el valor de operando con ceros para que coincida con el tamaño del valor de destino.  <code>42;</code> se utiliza como base para enviar un valor de 16 bits, al que se añaden ceros de 8 o 16 bits para completarlo hasta el tamaño requerido.  El valor de «acumulado» se almacenará en el siguiente desplazamiento del buffer de destino tras el valor de destino completo.  Así, para un valor de 16 bits, el acumulado se almacenará en el desplazamiento 14; para un valor de 24 bits, se almacenará en el desplazamiento 15, y así sucesivamente.</p>
+<h2 id="command-6">Comando 6: Llamar a un buffer de forma condicional</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 6, operation, &lt;checkBufferId; checkOffset; | vduVariableId;&gt; [arguments]</code></p>
+<p>Este comando llamará condicionalmente a un buffer si se cumple la operación condicional.  Este comando funciona de manera similar al comando «Ajustar el contenido del buffer».</p>
+<p>Con este comando, un ID de buffer de 65535 (-1) se interpreta siempre como «buffer actual», por lo que solo puede utilizarse dentro de una secuencia de comandos almacenada en buffer.  Si se utiliza fuera de una secuencia de comandos almacenada en buffer, este comando no hará nada.</p>
+<p>El conjunto básico de operaciones de condición es el siguiente:</p>
+<table>
+<thead>
+<tr>
+<th>Operación</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Existe (el valor es distinto de cero)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>No existe (el valor es cero)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Igual</td>
+</tr>
+<tr>
+<td>3</td>
+<td>No igual</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Menor que</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Mayor que</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Menor o igual que</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Mayor o igual que</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Y</td>
+</tr>
+<tr>
+<td>9</td>
+<td>O</td>
+</tr>
+</tbody>
+</table>
+<p>El valor que se comprueba se obtiene del ID y el desplazamiento del buffer de comprobación especificado, o de una <a href="VDP-Variables.html">Variable VDP</a>.  A excepción de «Existe» y «No existe», cada comando requiere que se especifique un argumento de valor de operando con el que realizar la comprobación.</p>
+<p>El valor de operación utilizado es un valor de 8 bits que puede tener bits activados para modificar el comportamiento de la operación. Se definen los siguientes bits:</p>
+<table>
+<thead>
+<tr>
+<th>Valor del bit</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&amp;10</td>
+<td>Utilizar desplazamientos avanzados</td>
+</tr>
+<tr>
+<td>&amp;20</td>
+<td>El argumento del valor del operando es un valor obtenido del buffer (ID del buffer y un desplazamiento)</td>
+</tr>
+<tr>
+<td>&amp;40</td>
+<td>El valor que se va a comprobar es un <a href="VDP-Variables.html">VDP Variable</a> *</td>
+</tr>
+<tr>
+<td>&amp;80</td>
+<td>Comparar valores de 16*</td>
+</tr>
+</tbody>
+</table>
+<p>* Estos bits de indicador solo son compatibles a partir de la versión VDP 2.12.0.</p>
+<p>Estos modificadores se pueden combinar entre sí para modificar el comportamiento de la operación.</p>
+<p>Cuando se activa el bit <code>&amp;20</code> en el byte de operación de condición, el valor con el que se va a comparar se obtiene de un buffer, por lo que los argumentos proporcionados deben ser un identificador de buffer y un desplazamiento (que puede ser un desplazamiento avanzado, si se activa el bit correspondiente).</p>
+<p>Hasta la versión VDP 2.11.0, ambas incluidas, todas las comparaciones se realizaban únicamente con valores de 8 bits.  A partir de la versión VDP 2.12.0, es posible especificar que los valores a comparar sean de 16 bits activando el bit <code>&amp;80</code> en el byte de operación; en ese caso, el argumento del valor del operando debe ser un valor de 16 bits.</p>
+<p>Las comparaciones de valores superiores a 16 bits no son compatibles directamente.  Si necesitas comparar valores más grandes, tendrás que desglosarlos en valores más pequeños y compararlos por separado, repartiendo las comparaciones entre varios buffers.</p>
+<p>Si el valor que se va a comprobar es una variable VDP, se deben omitir el argumento de ID del buffer de comprobación y el desplazamiento, y enviar en su lugar un ID de variable de 16 bits. Las operaciones «exists» y «not exists» para variables son una comprobación real de existencia, en lugar de comparar el valor con cero.  Para todas las demás operaciones, si la variable no existe, el resultado de la operación se considerará falso.</p>
+<p>(Cuando el valor que se va a comprobar <em>no</em> es una variable VDP, siempre se debe proporcionar el argumento <code>checkOffset;</code> . Al igual que con otros comandos, este puede ser un desplazamiento avanzado.)</p>
+<p>Las operaciones <code>AND</code> y <code>OR</code> son operaciones lógicas, por lo que el valor del operando se utiliza como valor booleano.  Cualquier valor distinto de cero se considera verdadero, y el cero se considera falso.  Por lo tanto, estas operaciones resultan más útiles cuando se utilizan con valores de operando extraídos del buffer (operaciones &amp;28, &amp;29, &amp;38 y &amp;39).</p>
+<p>A continuación se muestran algunos ejemplos de operaciones condicionales:</p>
+<p>Llamar al buffer 7 si el valor del buffer 12 en el desplazamiento 5 existe (es distinto de cero):
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>VDU 23, 0, &amp;A0, 7; 6, 0, 12; 5;
+</code></pre></div></p>
+<p>Llama al buffer 8 si el valor del buffer 12 en el desplazamiento 5 no existe (es cero):
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>VDU 23, 0, &amp;A0, 8; 6, 1, 12; 5;
+</code></pre></div></p>
+<p>Combinar los dos ejemplos anteriores equivale, en la práctica, a «si el valor existe, llama al buffer 7; de lo contrario, llama al buffer 8»:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>VDU 23, 0, &amp;A0, 7; 6, 0, 12; 5;
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>VDU 23, 0, &amp;A0, 8; 6, 1, 12; 5;
+</code></pre></div></p>
+<p>Llama al buffer 3 si el valor del buffer 4 en el desplazamiento 12 es igual a 42:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>VDU 23, 0, &amp;A0, 3; 6, 2, 4; 12; 42
+</code></pre></div></p>
+<p>Llama al buffer 5 si el valor del buffer 2 en el desplazamiento 7 es menor que el valor del buffer 2 en el desplazamiento 8:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>VDU 23, 0, &amp;A0, 5; 6, &amp;24, 2; 7; 2; 8;
+</code></pre></div></p>
+<h2 id="command-7">Comando 7: Saltar a un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 7</code></p>
+<p>Este comando saltará al buffer con el ID indicado. Si el buffer no existe o está vacío, este comando no hará nada.</p>
+<p>Básicamente, funciona igual que el comando de llamada (comando 1), salvo que no devuelve el control al llamante.  Por lo tanto, este comando resulta útil para crear bucles.</p>
+<p>El uso de este comando para saltar al buffer 65535 (ID de buffer -1) se interpreta como un «salto al final del buffer actual». Esto devolverá la ejecución al llamante y puede resultar útil para salir de un bucle.</p>
+<h2 id="command-8">Comando 8: Salto condicional a un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 8, operation, checkBufferId; checkOffset; [arguments]</code></p>
+<p>Este comando funciona de manera similar al comando «Llamar condicionalmente a un buffer» (comando 6), salvo que saltará al buffer si se cumple la condición.</p>
+<p>Al igual que con el comando «Salto a un buffer» (comando 7), un salto al buffer 65535 se trata como un «salto al final del buffer actual».</p>
+<h2 id="comando-9-salto-a-un-desplazamiento-en-un-buffer">Comando 9: Salto a un desplazamiento en un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 9, offset; offsetHighByte, [blockNumber;]</code></p>
+<p>Este comando saltará al desplazamiento indicado en el buffer con el ID especificado. Si el buffer no existe o está vacío, este comando no realizará ninguna acción.</p>
+<p>El desplazamiento en este comando es siempre un desplazamiento «avanzado» , expresado como un valor de 24 bits en orden little-endian.  Al igual que con otros usos de desplazamientos avanzados, si el bit más significativo está activado en el byte alto del valor del desplazamiento, también debe proporcionarse un número de bloque.</p>
+<p>Al saltar a un desplazamiento, el uso del ID de buffer 65535 se interpreta como «salto dentro del buffer actual».  Esto puede resultar útil para crear bucles dentro de un buffer o al construir secuencias de comandos que puedan copiarse en varios buffers.</p>
+<p>Saltar a un desplazamiento que se encuentre más allá del final del buffer equivale a saltar al final del buffer.</p>
+<h2 id="command-10">Comando 10: Salto condicional a un desplazamiento en un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 10, offset; offsetHighByte, [blockNumber;] operation, &lt;checkBufferId; checkOffset; | vduVariableId;&gt; [arguments]</code></p>
+<p>Un salto condicional con un desplazamiento funciona de manera similar al comando «Llamada condicional a un buffer» (comando 6), excepto que saltará al desplazamiento indicado en el buffer si se cumple la condición.</p>
+<p>Al igual que con el comando «Salto a un desplazamiento en un buffer» (comando 9), el desplazamiento en este comando es siempre un desplazamiento «avanzado» , expresado como un valor de 24 bits en orden little-endian, y se aplican las reglas habituales para los desplazamientos avanzados.  Del mismo modo, el uso del ID de buffer 65535 se interpreta como «saltar dentro del buffer actual».</p>
+<h2 id="comando-11-llamada-a-un-buffer-con-un-desplazamiento">Comando 11: Llamada a un buffer con un desplazamiento</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 11, offset; offsetHighByte, [blockNumber;]</code></p>
+<p>Funciona igual que «Llamar a un buffer» (comando 1), salvo que también acepta un desplazamiento avanzado.</p>
+<h2 id="comando-12-llamada-condicional-a-un-buffer-con-un-desplazamiento">Comando 12: Llamada condicional a un buffer con un desplazamiento</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 12, offset; offsetHighByte, [blockNumber;] operation, &lt;checkBufferId; checkOffset; | vduVariableId;&gt; [arguments]</code></p>
+<p>Funciona igual que el comando «Llamada condicional a un buffer» (comando 6), salvo que también acepta un desplazamiento avanzado. Comando 13: Copiar bloques de varios buffers a un único buffer {#command-13}</p>
+<p><code>VDU 23, 0, &amp;A0, targetBufferId; 13, sourceBufferId1; sourceBufferId2; ... 65535;</code></p>
+<p>Este comando copiará el contenido de varios buffers a un único buffer.  Los buffers de los que se va a copiar se especifican como una lista de identificadores de buffer, terminada por un identificador de buffer de -1 (65535).  Los buffers se copian en el orden en que se especifican.</p>
+<p>Se trata de una copia por bloques, por lo que los bloques de los buffers de origen se copian en el buffer de destino. Los bloques se copian en el orden en que aparecen en los buffers de origen.</p>
+<p>El buffer de destino se sobrescribirá con el contenido de los buffers de origen.  Sin embargo, esto no se llevará a cabo hasta que se hayan recopilado y copiado todos los datos.  Por lo tanto, el buffer de destino puede incluirse en la lista de buffers de origen.</p>
+<p>Si se especifica un buffer de origen que no existe, o un buffer de origen que está vacío, dicho buffer se ignorará.  Si no se especifica ningún buffer de origen, o todos los búferes de origen están vacíos, el búfer de destino se vaciará.</p>
+<p>La lista de búferes de origen puede contener ID de búfer repetidos. Si se repite un ID de búfer, los bloques de ese búfer se copiarán varias veces en el búfer de destino.</p>
+<p>Si no hay memoria suficiente disponible en el VDP para completar este comando, este fallará y el buffer de destino permanecerá sin cambios.</p>
+<h2 id="command-14">Comando 14: Consolidar bloques en un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 14</code></p>
+<p>Toma todos los bloques del buffer y los consolida en un único bloque.  Esto resulta útil para los mapas de bits, ya que permite construir un mapa de bits a lo largo del tiempo en varios bloques y, a continuación, consolidarlo en un único bloque para utilizarlo como mapa de bits.</p>
+<p>Si no hay memoria suficiente disponible en el VDP para completar este comando, fallará y el buffer permanecerá sin cambios.</p>
+<h2 id="command-15">Comando 15: Dividir un buffer en varios bloques</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 15, blockSize;</code></p>
+<p>Divide un buffer en varios bloques.  El parámetro <code>blockSize</code> es un entero de 16bits que especifica el tamaño deseado de cada bloque.  Si los datos de origen no son un múltiplo del tamaño del bloque, el último bloque será más pequeño que el tamaño especificado.</p>
+<p>Si este comando se utiliza en un buffer que ya está dividido en varios bloques, estos se consolidarán primero y, a continuación, se volverán a dividir según el nuevo tamaño de bloque.</p>
+<p>Si no hay memoria suficiente disponible en el VDP para completar este comando, este fallará y el buffer permanecerá sin cambios.</p>
+<h2 id="comando-16-dividir-un-buffer-en-varios-bloques-y-distribuirlos-entre-varios-buferes">Comando 16: Dividir un buffer en varios bloques y distribuirlos entre varios búferes</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 16, blockSize; [targetBufferId1;] [targetBufferId2;] ... 65535;</code></p>
+<p>Divide un buffer en varios bloques, tal y como se describe en el comando 15, pero a continuación distribuye los bloques resultantes entre los búferes de destino. Los búferes de destino se especifican como una lista de identificadores de búfer, terminada por un identificador de búfer de -1 (65535).</p>
+<p>Los bloques se distribuyen entre los buffers de destino en el orden en que se especifican, y la distribución se repetirá entre los buffers hasta que se hayan repartido todos los bloques.  Los buffers de destino se vaciarán antes de que los bloques se distribuyan entre ellos.</p>
+<p>Esto significa que, si el buffer de origen tiene, por ejemplo, un tamaño de 100 bytes y lo dividimos utilizando un tamaño de bloque de 10 bytes, obtendremos 10 bloques.  Si a continuación distribuimos esos bloques entre 3 bufferes de destino, el primer buffer contendrá los bloques 1, 4, 7 y 10; el segundo, los bloques 2, 5 y 8; y el tercero, los bloques 3, 6 y 9.</p>
+<p>Este comando intenta garantizar que, en caso de que no haya memoria suficiente disponible en el VDP para completar el comando, los destinos se mantengan tal y como estaban antes de ejecutar el comando.  Sin embargo, esto puede que no siempre sea posible. El primer paso de este comando consiste en consolidar el buffer de origen en un único bloque, y esto puede fallar por falta de memoria. Si eso ocurre, todos los buffers se mantendrán tal y como estaban. No obstante, tras esto, los buffers de destino se borrarán. Si no hay memoria suficiente para dividir correctamente el buffer en varios bloques, la llamada se interrumpirá y los buffers de destino quedarán vacíos.</p>
+<h2 id="comando-17-dividir-un-buffer-y-distribuirlo-entre-bloques-comenzando-por-el-id-del-buffer-de-destino">Comando 17: Dividir un buffer y distribuirlo entre bloques, comenzando por el ID del buffer de destino</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 17, blockSize; targetBufferId;</code></p>
+<p>Al igual que los dos comandos anteriores, este dividirá un buffer en varios bloques. A continuación, distribuirá los bloques entre los buffers a partir del ID del buffer de destino, incrementando dicho ID hasta que se hayan distribuido todos los bloques.</p>
+<p>Los bloques de destino se borrarán antes de que se almacene un bloque en ellos.  Cada buffer de destino contendrá un único bloque.  La excepción a esto se da si el ID del buffer de destino alcanza el 65534, ya que no es posible almacenar un bloque en el buffer 65535.  En este caso, se colocarán varios bloques en el buffer 65534.</p>
+<p>Con este comando, si no hay memoria suficiente disponible en el VDP para completarlo, fallará y los buffers de destino permanecerán sin cambios.</p>
+<h2 id="comando-18-dividir-un-buffer-en-bloques-por-ancho">Comando 18: Dividir un buffer en bloques por ancho</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 18, width; blockCount;</code></p>
+<p>Este comando divide un buffer en un número determinado de bloques; para ello, primero divide el buffer en bloques de un ancho determinado (número de bytes) y, a continuación, agrupa esos bloques en el número de bloques especificado.</p>
+<p>Esto resulta útil para dividir un mapa de bits en varias columnas independientes, que luego pueden manipularse individualmente.  Esto puede resultar útil para trabajar con hojas de.</p>
+<h2 id="comando-19-dividir-por-ancho-en-bloques-y-distribuir-entre-los-buffers-de-destino">Comando 19: Dividir por ancho en bloques y distribuir entre los buffers de destino</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 19, width; [targetBufferId1;] [targetBufferId2;] ... 65535;</code></p>
+<p>Este comando funciona esencialmente igual que el comando 18, pero el número de bloques viene determinado por el número de búferes de destino especificados.  Los bloques se distribuyen entre los búferes de destino en el orden en que se especifican, colocándose un bloque en cada uno de ellos.  Los búferes de destino se especifican como una lista de identificadores de buffer, terminada por un identificador de buffer de -1 (65535).</p>
+<h2 id="comando-20-dividir-por-anchura-en-bloques-y-distribuirlos-entre-los-bloques-a-partir-del-identificador-del-buffer-de-destino">Comando 20: Dividir por anchura en bloques y distribuirlos entre los bloques a partir del identificador del buffer de destino</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 20, width; blockCount; targetBufferId;</code></p>
+<p>Este comando funciona básicamente igual que el comando 18, pero los bloques generados se distribuyen entre los bloques a partir del ID del buffer de destino, tal y como se indica en el comando 17.</p>
+<h2 id="comando-21-distribuir-los-bloques-de-un-bufer-entre-varios-buferes-de-destino">Comando 21: Distribuir los bloques de un búfer entre varios búferes de destino</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 21, [targetBufferId1;] [targetBufferId2;] ... 65535;</code></p>
+<p>Distribuye los bloques de un búfer entre varios búferes de destino.  Los búferes de destino se especifican como una lista de identificadores de búfer, terminada por un identificador de búfer de -1 (65535).  Los bloques se distribuyen entre los buffers de destino en el orden en que se especifican, y la distribución se repetirá entre los buffers hasta que se hayan distribuido todos los bloques.</p>
+<p>Cabe señalar que este comando no copia los bloques ni los mueve. A menos que el buffer de origen se haya incluido en la lista de destinos, permanecerá completamente intacto. Los bloques distribuidos entre los buffers de destino apuntarán a la misma memoria que los bloques del buffer de origen. Las operaciones para modificar los datos del buffer de origen también modificarán los datos de los buffers de destino. Sin embargo, el borrado del buffer de origen no borrará los buffers de destino.</p>
+<h2 id="comando-22-distribuir-bloques-de-un-buffer-entre-los-bloques-que-comienzan-en-el-id-del-buffer-de-destino">Comando 22: Distribuir bloques de un buffer entre los bloques que comienzan en el ID del buffer de destino</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 22, targetBufferId;</code></p>
+<p>Distribuye los bloques de un buffer entre los bloques que comienzan en el ID del buffer de destino.</p>
+<p>Esto funciona esencialmente igual que el comando 21, y se aplican las mismas notas sobre la copia y el desplazamiento de bloques.  Los bloques se distribuyen de la misma manera que en los comandos 17 y 20.</p>
+<h2 id="comando-23-invertir-el-orden-de-los-bloques-de-un-buffer">Comando 23: Invertir el orden de los bloques de un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 23</code></p>
+<p>Invierte el orden de los bloques de un buffer.</p>
+<h2 id="comando-24-invertir-el-orden-de-los-datos-de-los-bloques-dentro-de-un-buffer">Comando 24: Invertir el orden de los datos de los bloques dentro de un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 24, options, [valueSize;] [chunkSize;]</code></p>
+<p>Invierte el orden de los datos dentro de los bloques de un buffer.  El parámetro <code>options</code> es un valor de 8 bits en el que los bits activados en ese byte determinan el comportamiento de la operación.  Se definen los siguientes bits:</p>
+<table>
+<thead>
+<tr>
+<th>Valor del bit</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Los valores tienen un tamaño de 16 bits</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Los valores tienen un tamaño de 32 bits</td>
+</tr>
+<tr>
+<td>3 (1+2)</td>
+<td>Si ambos bits de tamaño de valor están activados, entonces se debe enviar un argumento <code>valueSize;</code> como valor de 16 bits</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Invierte los datos del tamaño elegido dentro de los fragmentos de datos, utilizando un <code>chunkSize;</code> enviado como valor de 16 bits</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Invierte bloques</td>
+</tr>
+</tbody>
+</table>
+<p>Si no se establece ningún tamaño de valor en el byte de opciones (es decir, los dos bits inferiores son ambos cero), se supone que el tamaño del valor es de 8 bits.</p>
+<p>Para mayor claridad, la tabla anterior muestra cómo se utilizan los bits dentro del byte <code>options</code>.  Estos se pueden combinar, por lo que utilizar un valor de <code>6</code> para las opciones indicaría valores de 32 bits (bit 2) y la inversión dentro de los fragmentos (bit 4), y un argumento <code>chunkSize;</code> debe enviarse como un valor de 16 bits.</p>
+<p>Probablemente, la forma más sencilla de comprender de qué es capaz esta operación es repasar algunos ejemplos de cómo se puede utilizar para manipular mapas de bits.  El VDP admite dos formatos diferentes de mapas de bits en color: ya sea RGBA8888, que utiliza 4 bytes por píxel (es decir, valores de 32 bits), o RGBA2222, que utiliza un solo byte por píxel.</p>
+<p>El ejemplo más sencillo es rotar un mapa de bits RGBA2222 180 grados, lo cual se puede hacer simplemente invirtiendo el orden de los bytes en el buffer:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>VDU 23, 0, &amp;A0, bufferId; 24, 0
+</code></pre></div></p>
+<p>Girar un mapa de bits RGBA8888 180 grados es, en principio, un poco más complejo, ya que cada píxel está compuesto por 4 bytes.  Sin embargo, con este comando sigue siendo una operación sencilla, ya que basta con invertir el orden de los valores de 32bits que componen el mapa de bits utilizando un valor de opción de <code>2</code>:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>VDU 23, 0, &amp;A0, bufferId; 24, 2
+</code></pre></div></p>
+<p>Invertir un mapa de bits respecto al eje x consiste simplemente en invertir el orden de las filas de píxeles.  Esto se puede hacer estableciendo un tamaño de valor personalizado que se corresponda con el ancho de nuestro mapa de bits.  Como se puede observar en la tabla anterior, al establecer los dos bits inferiores del byte <code>options</code>, que tendrá un valor de <code>3</code>, indicará que estamos utilizando un tamaño de valor personalizado, por lo que tendremos que añadir a continuación un argumento <code>valueSize;</code> como valor de 16.  Por lo tanto, el siguiente comando reflejará un mapa de bits RGBA2222 alrededor del eje x:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>VDU 23, 0, &amp;A0, bufferId; 24, 3, width;
+</code></pre></div></p>
+<p>Dado que un mapa de bits RGBA8888 utiliza 4 bytes por píxel, tendríamos que multiplicar nuestro ancho por 4:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>VDU 23, 0, &amp;A0, bufferId; 24, 3, width * 4;
+</code></pre></div></p>
+<p>Para reflejar un mapa de bits respecto al eje y, debemos invertir el orden de los píxeles dentro de cada fila.  Esto se consigue estableciendo el bit «invertir dentro de los bloques» en el byte de opciones.  Así pues, si enviamos un valor de opciones de <code>4</code>, tendremos que enviar un argumento <code>chunkSize;</code> para indicar el ancho de cada fila.  Por lo tanto, el siguiente comando reflejará un mapa de bits RGBA2222 respecto al eje y:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>VDU 23, 0, &amp;A0, bufferId; 24, 4, width;
+</code></pre></div></p>
+<p>Para un mapa de bits RGBA8888, debemos configurar nuestras opciones para indicar valores de 32 bits, así como un tamaño de bloque personalizado:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>VDU 23, 0, &amp;A0, bufferId; 24, 6, width * 4;
+</code></pre></div></p>
+<p>Nota: en estos dos últimos ejemplos, nuestras opciones indican que solo estamos enviando un argumento <code>chunkSize;</code>, por lo que no incluyen un argumento <code>valueSize;</code>.  Es posible combinar ambos utilizando un valor de opciones de <code>7</code>, cuyos usos se dejan como ejercicio para el lector.</p>
+<h2 id="comando-25-copiar-bloques-desde-varios-buffers-por-referencia">Comando 25: Copiar bloques desde varios buffers por referencia</h2>
+<p><code>VDU 23, 0, &amp;A0, targetBufferId; 25, sourceBufferId1; sourceBufferId2; ...; 65535;</code></p>
+<p>Este comando es, en esencia, una versión del <a href="#command-13">comando 13</a> que copia bloques por referencia en lugar de por valor.  Los parámetros de este comando son los mismos que los del comando 13, y se aplican las mismas reglas.</p>
+<p>Si el buffer de destino está incluido en la lista de buffers de origen, se omitirá para evitar un bucle de referencias.</p>
+<p>Copiar por referencia significa que los bloques del buffer de destino apuntarán a la misma memoria que los bloques de los buffers de origen.  Por lo tanto, las operaciones para modificar bloques de datos en los buffers de origen también modificarán esos bloques en el buffer de destino . Borrar los buffers de origen no borrará el buffer de destino : seguirá apuntando a los bloques de datos originales.  Los bloques de datos solo se liberan de la memoria cuando ya no queda ningún buffer que haga referencia a ellos.</p>
+<p>Los buffers que se consolidan se convierten en nuevos bloques, por lo que perderán sus enlaces con los bloques originales; así, tras una operación de «consolidación», las modificaciones en los bloques originales ya no se reflejarán en el buffer consolid.</p>
+<p>Este comando resulta útil para construir un único buffer a partir de múltiples fuentes sin la sobrecarga que supone la copia, que puede resultar costosa.  Por ejemplo, puede resultar útil para construir un mapa de bits a partir de múltiples partes constitutivas antes de consolidarlo en un único bloque.  En un ejemplo de este tipo, si se utilizara el comando 13, primero se haría una copia del contenido de los buffers de origen y, a continuación, se consolidarían en un único bloque.  Al utilizar este comando no se realiza esa primera copia, por lo que resultaría más rápido.</p>
+<p>Este comando también resulta útil para crear varios buffers que apunten todos a los mismos datos.</p>
+<h2 id="comando-26-copiar-bloques-de-varios-buffers-y-consolidarlos">Comando 26: Copiar bloques de varios buffers y consolidarlos</h2>
+<p><code>VDU 23, 0, &amp;A0, targetBufferId; 26, sourceBufferId1; sourceBufferId2; ...; 65535;</code></p>
+<p>Este comando es similar a realizar una operación de «copia» seguida de una operación de «consolidación», por lo que tiene un comportamiento similar al del <a href="#command-13">comando 13</a> y/o al del comando 25.  Los parámetros de este comando son los mismos que los del comando 25.  Al igual que con el comando 25, no se puede incluir el buffer de destino en la lista de buffers de origen.  Si se hace, se omitirá.</p>
+<p>Este comando sustituirá el buffer de destino por un nuevo buffer que contiene un único bloque, resultado de la consolidación de los bloques de los buffers de origen.  Si el buffer de destino ya contiene un único bloque del mismo tamaño que los , reutilizará la memoria, por lo que será más rápido que realizar por separado una operación de «copia por referencia» y otra de «consolidación».</p>
+<p>Resulta útil para construir un único buffer a partir de múltiples fuentes, como por ejemplo para construir un mapa de bits a partir de múltiples partes constitutivas.</p>
+<h2 id="comandos-32-y-33-crear-o-manipular-una-matriz-de-transformacion-afin-en-2d-o-3d">Comandos 32 y 33: Crear o manipular una matriz de transformación afín en 2D o 3D</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 32, operation, [&lt;format&gt;, &lt;arguments...&gt;]</code><br>
+<code>VDU 23, 0, &amp;A0, bufferId; 33, operation, [&lt;format&gt;, &lt;arguments...&gt;]</code></p>
+<p>En el momento de redactar este documento, este comando es experimental y está sujeto a cambios.  Está incluido en la versión 2.9.0 de VDP, pero para utilizar este comando es necesario habilitar la función activando el indicador de prueba de transformaciones afines.  Esto se hace mediante el comando <code>VDU 23, 0, &amp;F8, 1; 1;</code>.  Las operaciones y los argumentos exactos que admite este comando pueden cambiar en el futuro.  El comando 33 se añadió en la versión 2.10.0 de VDP.</p>
+<p>El objetivo de estos comandos es crear o manipular una matriz de transformación afín almacenada en un buffer.  Las transformaciones afines se utilizan para manipular puntos en 2D o 3D, y pueden emplearse para realizar operaciones como traslación, rotación, escalado y cizallamiento.  El comando 32 crea o manipula una matriz de transformación afín en 2D, y el comando 33 crea o manipula una matriz de transformación afín en 3D.  Las transformaciones afines se utilizan para manipular puntos en 2D o 3D, y pueden emplearse para realizar operaciones como traslación, rotación, escalado y sesgado.</p>
+<p>Para utilizar esta API no es necesario comprender los fundamentos matemáticos de las transformaciones afines.  La API está diseñada para ser fácil de usar y para permitir construir transformaciones complejas a partir de operaciones sencillas.</p>
+<p>Técnicamente, una matriz de transformación afín en 2D es una matriz de 3x3 que puede utilizarse para realizar transformaciones en puntos bidimensionales y puede aplicarse a operaciones de dibujo.  Una transformación afín en 3D utiliza una matriz de 4x4 para tener en cuenta la dimensión adicional.  La matriz se almacena en orden de filas y se guarda como valores de coma flotante IEEE-754 de 32 bits y precisión simple.  La matriz se almacena en un único bloque del buffer.  El sistema de dibujo puede almacenar un segundo bloque en el buffer para almacenar en caché la inversa de la matriz, pero no debes dar por sentado que esté ahí.</p>
+<p>Una dificultad de esta API es que, por naturaleza, ni el sistema de comandos VDU ni la CPU eZ80 admiten directamente la aritmética de coma flotante.  Por lo tanto, la API admite el envío de números en diversos formatos para facilitar esto, y convertirá los valores enviados a valores de coma flotante según sea necesario.  La API admite el envío de valores de punto fijo, enteros de 16 y 32 bits, y valores de coma flotante de 16 y 32.  Los valores solo deben enviarse como bytes en el flujo de comandos de la VDU en orden «little-endian», al igual que debe enviarse cualquier otro byte de valor.</p>
+<p>Este comando admite varias operaciones diferentes.  Cuando se realiza una operación, el resultado se almacena de nuevo en el buffer, sustituyendo cualquier dato existente que pudiera haber allí.  La mayoría de las operaciones combinarán su resultado con la matriz existente en el buffer.  Esto significa que se pueden combinar, por ejemplo, la rotación y el escalado en una sola matriz de transformación.  Se admiten las siguientes operaciones:</p>
+<table>
+<thead>
+<tr>
+<th>Operación</th>
+<th>Argumentos</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>Establecer una «matriz identidad» (en la práctica, una operación de «reinicio»)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0</td>
+<td>Invertir la matriz (esto solo se realizará correctamente si el buffer ya contiene una matriz de transformación válida)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1 (3 para 3D)</td>
+<td>Gira en sentido antihorario un ángulo en grados</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1 (3 para 3D)</td>
+<td>Gira en sentido antihorario un ángulo en radianes</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1</td>
+<td>Multiplica todos los valores de las primeras 8 posiciones de la matriz por un factor</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2 (3 para 3D)</td>
+<td>Escalar X e Y (y Z para 3D) por los factores de escala indicados</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2 (3 para 3D)</td>
+<td>Trasladar X e Y (y Z para 3D) un número de píxeles</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2 (3 para 3D)</td>
+<td>Trasladar X e Y utilizando las unidades del sistema de coordenadas gráficas seleccionado actualmente (transformación Z en píxeles para la versión 3D)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>2 (3 para 3D)</td>
+<td>Inclinación de X e Y según los valores indicados</td>
+</tr>
+<tr>
+<td>9</td>
+<td>2 (3 para 3D)</td>
+<td>Inclinar X e Y según un ángulo en grados</td>
+</tr>
+<tr>
+<td>10</td>
+<td>2 (3 para 3D)</td>
+<td>Inclinar X e Y según un ángulo en radianes</td>
+</tr>
+<tr>
+<td>11</td>
+<td>6 (12 para 3D)</td>
+<td>Transformar (combinar con otra matriz de transformación; requiere el envío de 6 valores, o 12 valores para 3D; la última fila de la matriz se establecerá en <code>0, 0, 1</code>, o en <code>0, 0, 0, 1</code> si se trata de una matriz 3D)</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>bitmapId;</code>, 2</td>
+<td>Traslaza X e Y en una proporción del tamaño (anchura/altura) de un mapa de bits dado.  Esta operación requiere que un identificador de mapa de bits de 16 bits siga inmediatamente al byte de operación, antes del byte de formato y de los valores X, Y.  Nota: la versión 3D de este comando también realizará únicamente una traslación en X e Y y, por lo tanto, solo acepta 2 argumentos</td>
+</tr>
+</tbody>
+</table>
+<p>Al llamar repetidamente a este comando con diferentes operaciones, se irá construyendo una matriz de transformación en el buffer.  Cabe señalar que, si el buffer no se borra antes de empezar a construir una nueva matriz (o se establece en una matriz identidad), es posible que los resultados no sean los esperados.</p>
+<p>Cada operación que requiera la introducción de argumentos debe enviar a continuación un byte para indicar el formato de los argumentos que le siguen.  El byte de formato es el siguiente:</p>
+<table>
+<thead>
+<tr>
+<th>Valor del bit</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-&amp;1F</td>
+<td>Desplazamiento (utilizado para valores de punto fijo; se ignora para punto flotante)</td>
+</tr>
+<tr>
+<td>&amp;20</td>
+<td>Sin usar; debe ser cero (reservado para uso futuro)</td>
+</tr>
+<tr>
+<td>&amp;40</td>
+<td>Cuando está activado, los datos se proporcionan en formato de punto fijo; en caso contrario, son de punto flotante IEEE-754</td>
+</tr>
+<tr>
+<td>&amp;80</td>
+<td>Cuando está activado, los datos se presentan como valores de 16 bits; en caso contrario, son valores de 32 bits</td>
+</tr>
+</tbody>
+</table>
+<p>El formato de punto fijo que admite este comando significa, en esencia, que los valores enviados se interpretarán como un número binario con un «punto binario».  El punto binario comienza a la derecha del bit más a la derecha del valor (el bit menos significativo), lo que significa que, cuando se utiliza un valor de desplazamiento igual a cero, el número que se envía es un entero.  Un desplazamiento de 1 moverá el punto binario una posición hacia la izquierda, dividiendo efectivamente el número entre 2.  Un desplazamiento de 2 dividirá el número enviado entre 4, y así sucesivamente.</p>
+<p>El valor de desplazamiento es un valor de 5 bits, y su uso varía en función de si se envía un valor de 16 bits o de 32 bits (es decir, si se ha activado el bit 7).  Cuando se envía un valor de 32 bits (el bit 7 está desactivado), el desplazamiento se interpreta como un entero sin signo de 5 bits, es decir, tiene un rango de 0 a 31.  Para los valores de 16, el desplazamiento de 5 bits es un entero con signo, lo que da un rango de -16 a +15.  Esto permite aplicar un desplazamiento negativo a los valores de 16 bits, lo que significa que el número enviado se multiplicará por 2 cuando se especifique un desplazamiento de -1, por 4 para un desplazamiento de -2, y así sucesivamente.</p>
+<p>Como se puede observar, la API también admite el envío de valores de coma flotante IEEE-754.  Estos pueden enviarse bien como valores de precisión simple (utilizando 32 bits), bien como valores de media precisión (en 16 bits).  Los bits de «desplazamiento» del byte de formato se ignorarán al enviar valores de coma flotante.  Por lo tanto, un valor de formato de <code>0</code> indica que los valores se enviarán como valores de coma flotante IEEE-754 de 32 bits de precisión simple, y un valor de formato de <code>&amp;80</code> indica que los valores se enviarán como valores IEEE-754 de media precisión de 16 bits.</p>
+<p>En todos los casos, los datos deben enviarse en orden de bytes «little-endian».</p>
+<h3 id="operaciones-avanzadas_1">Operaciones avanzadas</h3>
+<p>Al igual que con el comando «Adjust», es posible realizar algunas operaciones avanzadas con este comando configurando algunos de los bits superiores del byte de operación. Se definen los siguientes bits:</p>
+<table>
+<thead>
+<tr>
+<th>Valor del bit</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&amp;10</td>
+<td>Utilizar desplazamientos avanzados (cuando se utilizan valores obtenidos de un buffer)</td>
+</tr>
+<tr>
+<td>&amp;20</td>
+<td>Obtener valores de un buffer (y desplazamiento), en lugar de del flujo de comandos</td>
+</tr>
+<tr>
+<td>&amp;40</td>
+<td>Los argumentos separados tendrán bytes de formato individuales</td>
+</tr>
+</tbody>
+</table>
+<p>El más importante de ellos es el bit de «obtención de valores de un buffer».  Cuando este bit está activado, se sigue leyendo un byte de formato del flujo de comandos de la VDU, pero a continuación los dos bytes siguientes del flujo se interpretan como un identificador de buffer, al que debe seguir un desplazamiento (2 bytes más, a menos que el esté activado el bit «utilizar desplazamientos avanzados»).  A continuación, el valor que se utilizará en la operación se recuperará del buffer en el desplazamiento indicado, e interpretado según el formato descrito en el byte de formato.  Esto permite construir matrices de transformación a lo largo del tiempo en varios buffers y, posteriormente, combinarlas en un único buffer.  Esto puede resultar útil para construir transformaciones complejas de forma modular.</p>
+<p>Cuando se activa esta bandera, todos los argumentos se obtienen del buffer indicado, en el desplazamiento especificado. Si la operación requiere varios bytes, estos se leerán consecutivamente del buffer. El byte de formato sigue utilizándose para interpretar los valores obtenidos del buffer.</p>
+<p>Cuando se activa el indicador «Los argumentos separados tienen bits de formato individuales», cada argumento irá precedido de su propio byte de formato, en lugar de que se utilice un único byte para determinar el formato de todos los argumentos. Esto puede resultar útil al enviar varios argumentos de diferentes tipos. Se puede combinar con las demás banderas (flags).</p>
+<h2 id="comando-34-crear-o-combinar-una-matriz-de-dimensiones-arbitrarias">Comando 34: Crear o combinar una matriz de dimensiones arbitrarias</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 34, operation, rows, columns, [&lt;arguments&gt;]</code></p>
+<p>En el momento de redactar este documento, este comando es experimental y está sujeto a cambios.  Aparece en la versión VDP 2.10.0, pero para utilizarlo es necesario habilitar la función activando el indicador de prueba de transformaciones afines.  Esto se hace mediante el comando <code>VDU 23, 0, &amp;F8, 1; 1;</code>.  Las operaciones y los argumentos exactos que admite este comando pueden cambiar en el futuro.</p>
+<p>Este comando amplía los comandos 32 y 33 para permitir la creación de una matriz de dimensiones arbitrarias.  La matriz se almacena en un buffer, y se guarda en orden por filas.  La matriz se almacena como valores de coma flotante IEEE-754 de 32 bits y precisión simple.  La matriz se almacena en un único bloque del buffer.</p>
+<p>Este comando funciona de manera similar a los comandos 32 y 33 y, cuando procede, admite los mismos formatos de datos de coma flotante.  Las operaciones que admite este comando son las siguientes:</p>
+<table>
+<thead>
+<tr>
+<th>Operación</th>
+<th>Argumentos</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td><code>format, &lt;arguments...&gt;</code></td>
+<td>Establece la matriz con los valores proporcionados</td>
+</tr>
+<tr>
+<td>1</td>
+<td><code>sourceBufferId; row, column, format, &lt;arguments...&gt;</code></td>
+<td>Copia la matriz de origen y establece un valor individual</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>format, &lt;value&gt;</code></td>
+<td>Crea una matriz con todas las entradas rellenadas con el valor dado</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>format, &lt;value&gt;</code></td>
+<td>Crea una matriz llena de ceros y establece la diagonal con el valor dado</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>sourceBufferId1; sourceBufferId2;</code></td>
+<td>Suma dos matrices</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>sourceBufferId1; sourceBufferId2;</code></td>
+<td>Restar matrices (destino = fuente1 - fuente2)</td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>sourceBufferId1; sourceBufferId2;</code></td>
+<td>Multiplicar dos matrices</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>sourceBufferId; format, &lt;value&gt;</code></td>
+<td>Multiplicar una matriz por un valor escalar</td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>sourceBufferId; row, column</code></td>
+<td>Extraer una submatriz de una matriz de origen en la fila y columna indicadas. La matriz de destino se rellenará desde la esquina superior izquierda, truncando o rellenando con ceros según sea necesario</td>
+</tr>
+<tr>
+<td>9</td>
+<td><code>sourceBufferId; row</code></td>
+<td>Crear una nueva copia de la matriz de origen, insertando una fila en el desplazamiento indicado</td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>sourceBufferId; column</code></td>
+<td>Crear una nueva copia de la matriz de origen, insertando una columna en el desplazamiento indicado</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>sourceBufferId; row</code></td>
+<td>Crea una nueva copia de la matriz de origen, eliminando una fila en el desplazamiento indicado</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>sourceBufferId; column</code></td>
+<td>Crear una nueva copia de la matriz de origen, eliminando una columna en el desplazamiento indicado</td>
+</tr>
+</tbody>
+</table>
+<p>La matriz de destino siempre se creará con el número de filas y columnas indicado en el comando. Si la matriz de origen no tiene el mismo tamaño que la matriz de destino, la matriz de origen se truncará o se rellenará con ceros según sea necesario.</p>
+<p>Al multiplicar dos matrices diferentes, normalmente se requiere que la segunda matriz tenga el mismo número de filas que de columnas tiene la primera matriz.  Sin embargo, este comando permite multiplicar matrices de diferentes dimensiones.  Para ello, convierte las matrices en cuadradas y las rellena con ceros cuando es necesario, siendo el tamaño del cuadrado el máximo de las dimensiones de las matrices de origen y destino.</p>
+<h3 id="operaciones-avanzadas_2">Operaciones avanzadas</h3>
+<p>Al igual que con los comandos 32 y 33, es posible realizar algunas operaciones avanzadas con este comando configurando algunos de los bits superiores del byte de operación.  Se definen los siguientes bits:</p>
+<table>
+<thead>
+<tr>
+<th>Valor del bit</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&amp;10</td>
+<td>Utilizar desplazamientos avanzados (cuando se utilizan valores recuperados del buffer)</td>
+</tr>
+<tr>
+<td>&amp;20</td>
+<td>Recuperar valores de un buffer (y desplazamiento), en lugar de la secuencia de comandos</td>
+</tr>
+</tbody>
+</table>
+<h2 id="comando-40-crear-un-mapa-de-bits-transformado">Comando 40: Crear un mapa de bits transformado</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 40, options, transformBufferId; sourceBitmapId; [width; height;]</code></p>
+<p>En el momento de redactar este documento, este comando es experimental y está sujeto a cambios.  Se incluye en la versión 2.10.0 de VDP, pero para utilizarlo es necesario habilitar la función estableciendo el indicador de prueba de transformaciones afines.  Esto se hace mediante el comando <code>VDU 23, 0, &amp;F8, 1; 1;</code>.  Las opciones y argumentos exactos que admite este comando pueden cambiar en el futuro.</p>
+<p>Este comando aplica una transformación afín a un mapa de bits, creando un nuevo mapa de bits en formato RGBA2222.  Sustituirá el buffer de destino por el nuevo mapa de bits y creará un mapa de bits correspondiente.</p>
+<p>El parámetro <code>options</code> es un valor de 8 bits en el que se pueden activar determinados bits para modificar el comportamiento de la operación.  Se definen los siguientes bits, que pueden combinarse entre sí:</p>
+<table>
+<thead>
+<tr>
+<th>Valor del bit</th>
+<th>Argumentos</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td></td>
+<td>Se debe redimensionar el mapa de bits de destino.  Si <em>no</em> se activa, el destino tendrá las mismas dimensiones que el mapa de bits original.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>width; height;</code></td>
+<td>El mapa de bits de destino se redimensionará a las dimensiones indicadas explícitamente</td>
+</tr>
+<tr>
+<td>4</td>
+<td></td>
+<td>Trasladar automáticamente la posición del mapa de bits de destino.  Cuando se activa, las coordenadas x e y mínimas calculadas tras la transformación se situarán en la esquina superior izquierda del destino</td>
+</tr>
+</tbody>
+</table>
+<p>Normalmente, el mapa de bits de destino tendrá el mismo tamaño que el mapa de bits de origen, pero es posible cambiar el tamaño del mapa de bits de destino a uno diferente.  Cuando no se especifica un tamaño explícito, pero se ha activado el bit «resize», el tamaño del mapa de bits de destino dependerá de la transformación que se aplique.  Esto podría significar, por ejemplo, que aplicar una serie progresiva de rotaciones a un mapa de bits pueda dar lugar a varios tamaños diferentes del mapa de bits de destino.</p>
+<h2 id="comando-41-aplicar-una-matriz-de-transformacion-a-los-datos-de-un-buffer">Comando 41: Aplicar una matriz de transformación a los datos de un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 41, options, format, transformBufferId; sourceBufferId; [&lt;arguments&gt;]</code></p>
+<p>En el momento de redactar este documento, este comando es experimental y está sujeto a cambios.  Está incluido en la versión 2.10.0 del VDP, pero para utilizar este comando es necesario habilitar la función estableciendo el indicador de prueba de transformaciones afines.  Esto se hace mediante el comando <code>VDU 23, 0, &amp;F8, 1; 1;</code>.  Las opciones y argumentos exactos que admite este comando pueden cambiar en el futuro.</p>
+<p>Este comando copiará el buffer de origen y transformará los conjuntos de valores que contiene utilizando el formato y la matriz de transformación especificados.  Los valores transformados se almacenarán en el buffer de destino, sustituyendo cualquier dato existente que pudiera haber allí.  El byte de opciones y los argumentos opcionales (dependiendo de qué bits del byte de opciones estén activados) controlan cómo se aplica la transformación.</p>
+<p>El parámetro <code>options</code> es un valor de 8 bits en el que se pueden activar determinados bits para modificar el comportamiento de este comando, incluyendo qué argumentos deben enviarse.  Se definen los siguientes bits, que pueden combinarse entre sí:</p>
+<table>
+<thead>
+<tr>
+<th>Valor del bit</th>
+<th>Argumentos</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&amp;01</td>
+<td><code>size</code></td>
+<td>Tamaño explícito del conjunto de datos (de lo contrario, el tamaño de los datos será uno menos que el número de filas de la matriz de transformación)</td>
+</tr>
+<tr>
+<td>&amp;02</td>
+<td><code>offset;</code></td>
+<td>Tiene un desplazamiento dentro del buffer que indica dónde se encuentra el primer conjunto de datos (nota: puede tratarse de un «desplazamiento avanzado» si se ha activado esa opción)</td>
+</tr>
+<tr>
+<td>&amp;04</td>
+<td><code>stride;</code></td>
+<td>Tiene un paso explícito (en bytes) entre conjuntos de valores</td>
+</tr>
+<tr>
+<td>&amp;08</td>
+<td><code>limit;</code></td>
+<td>Tiene un límite explícito en el número de elementos de datos que se van a transformar</td>
+</tr>
+<tr>
+<td>&amp;10</td>
+<td></td>
+<td>Se deben utilizar «desplazamientos avanzados»</td>
+</tr>
+<tr>
+<td>&amp;20</td>
+<td></td>
+<td>Los valores de los argumentos opcionales deben obtenerse de los búferes (y, por lo tanto, deben ser un «bufferId» y un «offset» en el flujo de comandos)</td>
+</tr>
+<tr>
+<td>&amp;40</td>
+<td></td>
+<td>Las transformaciones de datos deben aplicarse bloque a bloque sobre los datos del búfer de origen</td>
+</tr>
+</tbody>
+</table>
+<p>El argumento <code>format</code> indica el formato de los datos del buffer de origen, utilizando el mismo formato que para los comandos de transformación afín.  Esto significa que los valores que se van a transformar se interpretarán como valores de punto fijo o de punto flotante, de 16 o 32 bits.  Si se utiliza el formato de punto fijocon un valor de desplazamiento igual a cero interpretará los valores como enteros (por ejemplo, un formato de <code>&amp;C0</code> significa que los datos de origen están en enteros de 16 bits).  Los datos del buffer de destino se almacenarán en el mismo formato que el buffer de origen.</p>
+<p>Este comando funciona con conjuntos de datos.  Normalmente, si utilizas este comando para transformar puntos 2D, el tamaño del conjunto de datos será dos, para indicar que estás transformando dos valores: las coordenadas X e Y.  Estos conjuntos de valores de datos deben aparecer de forma contigua en el buffer de origen.  El <code>stride</code> determina a qué distancia (en bytes) se encuentra el inicio de cada conjunto de datos en el buffer de origen. El parámetro <code>limit</code> puede utilizarse para limitar el número de conjuntos de datos que se transforman.</p>
+<p>A modo de ejemplo, este comando puede utilizarse para transformar conjuntos de coordenadas en un buffer que contenga una serie de comandos PLOT.  Un comando PLOT completo para la pantalla de visualización (VDU) es una secuencia de 6 bytes, en la que el primer byte es <code>25</code> para PLOT, el segundo byte es el código de operación de PLOT y, a continuación, hay dos valores enteros de 16para las coordenadas X e Y.  Por lo tanto, el <code>offset</code> se establecería en <code>2</code>, y el <code>stride</code> se establecería en <code>6</code>.  Nuestro <code>format</code> debe indicar que estamos utilizando valores de punto fijo de 16 bits sin desplazamiento, por lo que equivale a <code>&amp;C0</code>.  Como queremos establecer un desplazamiento (inicial) y un paso explícitos, necesitamos un valor <code>options</code> de <code>6</code> (que es 2 + 4).  Un comando para utilizar una matriz de transformación 2D almacenada en el buffer <code>10</code> en una secuencia de comandos con los datos almacenados en el buffer 20, escribiendo los datos transformados en el buffer 30, tendría este aspecto:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>VDU 23, 0, &amp;A0, 30; 41, 6, &amp;C0, 10; 20; 2; 6;
+</code></pre></div>
+<p>Este ejemplo parte de dos supuestos importantes.  El primero, como se ha mencionado anteriormente, es que el buffer de origen solo contiene una serie de comandos PLOT.  El segundo supuesto es que estamos utilizando una matriz de transformación afín 2D creada por el comando 32, que habrá generado una matriz de 3x3; por lo tanto, no se necesita un argumento explícito <code>size</code>, ya que se derivará automáticamente como un tamaño de conjunto de datos de 2, es decir, las coordenadas X e Y.</p>
+<p>Una vez ejecutado este comando de ejemplo, el buffer 30 contendría la misma secuencia de comandos PLOT que el buffer 20, pero con las coordenadas X e Y transformadas por la matriz almacenada en el buffer 10. A continuación, se podría llamar al buffer 30 y se dibujaría en pantalla una versión transformada de los comandos PLOT.</p>
+<p>Cabe señalar que, dado que solo se transforman las coordenadas, la naturaleza de los propios comandos PLOT no se verá alterada.  Si la matriz de transformación se creara únicamente con operaciones de «traslación» o «escalado», el efecto funcionaría según lo esperado para todos los comandos PLOT (excepto para los trazados de mapas de bits, que no se dibujarían a escala, ya que solo habrían cambiado las coordenadas de destino); sin embargo, si la transformación incluyera «rotación», «cizallamiento» o «skew», los resultados pueden variar. Los comandos PLOT que solo dibujan líneas o rellenan triángulos dibujarán versiones debidamente transformadas de esas figuras. El efecto en otros comandos PLOT, como los que rellenan un rectángulo o trazan un círculo, arco o sector, variará, ya que solo se transforman las coordenadas.  Es posible que un rectángulo se dibuje con un tamaño diferente, pero sus lados seguirán alineados con los ejes X e Y, y un círculo seguirá siendo redondo.</p>
+<h2 id="command-48">Comando 48: Leer una variable VDP en un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 48, options, offset; variableId; [default[;]]</code></p>
+<p>Este comando copiará el valor actual leído de una <a href="VDP-Variables.html">variable VDP</a> con el <code>variableId;</code> indicado en un buffer en la posición especificada.  La compatibilidad con este comando se añadió en VDP 2.12.0 y se amplió en VDP 2.15.0.</p>
+<p>El argumento <code>options</code> es un valor de 8 bits en el que se pueden activar determinados bits para modificar el comportamiento de este comando. Se definen los siguientes bits:</p>
+<table>
+<thead>
+<tr>
+<th>Valor del bit</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&amp;01</td>
+<td>Leer el valor en formato big-endian (añadido en VDP 2.15.0)</td>
+</tr>
+<tr>
+<td>&amp;10</td>
+<td>Utilizar desplazamientos avanzados</td>
+</tr>
+<tr>
+<td>&amp;40</td>
+<td>Utilizar el valor por defecto proporcionado si no se ha establecido ninguna variable con el ID dado</td>
+</tr>
+<tr>
+<td>&amp;80</td>
+<td>Utilizar valores de 16 bits</td>
+</tr>
+</tbody>
+</table>
+<p>El tamaño del valor para este comando será, por defecto, un solo byte. Sin embargo, las variables VDP se almacenan como valores de 16 bits, por lo que el bit <code>&amp;80</code> del byte <code>options</code> puede establecerse para indicar que el valor debe leer como un valor de 16 bits.  Dichos valores se almacenan en orden «little-endian».</p>
+<p>Si deseas leer únicamente el byte superior de un valor de 16, puede activar el bit <code>&amp;01</code> en el byte <code>options</code>.  Esto invertirá el orden de los bytes en el valor leído; por lo tanto, si está leyendo un valor de 8 bits, se devolverá el byte superior delvalor de 16 bits.  Esto puede resultar útil para leer una variable VDP que almacena dos valores de 8 bits en una única variable de 16 bits, como la variable de eventos del teclado <a href="VDP-Variables.html#key-event">keycode variable</a>.</p>
+<p>Si la variable no existe, el buffer no se modificará a menos que se haya establecido el bit <code>&amp;40</code> en el byte de opciones, y se haya proporcionado un valor por defecto.  El tamaño del valor por defecto enviado debe coincidir con el tamaño del valor que se lee de la variable (tal y como lo determina el bit <code>&amp;80</code>).</p>
+<p>Si el <code>bufferId</code> no existe, o si el desplazamiento está fuera de límites, el comando fallará.</p>
+<h2 id="comando-64-comprimir-un-buffer">Comando 64: Comprimir un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, targetBufferId; 64, sourceBufferId;</code></p>
+<p>Este comando comprimirá el contenido de un buffer, sustituyendo el buffer de destino por los datos comprimidos.  A menos que el buffer de destino sea el mismo que el de origen, el buffer de origen permanecerá sin cambios.</p>
+<h2 id="comando-65-descomprimir-un-buffer">Comando 65: Descomprimir un buffer</h2>
+<p><code>VDU 23, 0, &amp;A0, targetBufferId; 65, sourceBufferId;</code></p>
+<p>Este comando descomprimirá el contenido de un buffer, sustituyendo el buffer de destino por los datos descomprimidos. A menos que el buffer de destino sea el mismo que el de origen, el buffer de origen permanecerá sin cambios.</p>
+<p>El buffer de origen debe contener un conjunto completo de datos comprimidos, pero no es necesario que se encuentre en un único bloque.  Los datos descomprimidos se almacenarán en un único bloque en el buffer de destino.</p>
+<p>Mediante este comando, los datos pueden enviarse desde MOS en formato comprimido y, a continuación, descomprimirse en el VDP.  Esto puede resultar útil para enviar grandes cantidades de datos al VDP, ya que permite reducir la cantidad de datos que es necesario enviar.</p>
+<p>El algoritmo de compresión compatible con este comando y con el comando «compress» correspondiente es la compresión «estilo TurboVega».  El código fuente de las rutinas de compresión y descompresión, así como las herramientas para utilizarlas en otros sistemas, se pueden encontrar en el <a href="https://github.com/TurboVega/agon_compression">repositorio de compresión agon_compression de TurboVega</a>.</p>
+<h2 id="comando-72-expandir-un-mapa-de-bits">Comando 72: Expandir un mapa de bits</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 72, options, sourceBufferId; [width;] &lt;mappingDataBufferId; | mapping-data...&gt;</code></p>
+<p>Este comando expandirá un mapa de bits almacenado en el buffer de origen indicado por <code>sourceBufferId</code>, que utiliza un número arbitrario de bits por píxel, a un nuevo buffer (indicado por <code>bufferId</code>) que utiliza 8 bits por píxel.</p>
+<p>El objetivo principal de este comando es permitir que el VDP admita otros formatos de mapa de bits distintos de los formatos compatibles de forma nativa.  El mapa de bits debe asignarse a valores de color RGBA2222 válidos, lo que permite que el buffer de destino se configure como un mapa de bits en formato RGBA2222.  Cabe señalar que el buffer de destino no se marca automáticamente como mapa de bits.</p>
+<p>También cabe señalar que este comando podría utilizarse para fines distintos a la ampliación de mapas de bits, aunque el lenguaje utilizado para describir la función de este comando se basa en los mapas de bits.  Esto queda a criterio del usuario.</p>
+<p>El parámetro <code>options</code> es un valor de 8 bits en el que se pueden activar determinados bits para modificar el comportamiento de la operación.  Se definen los siguientes bits:</p>
+<table>
+<thead>
+<tr>
+<th>Bits</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-2</td>
+<td>Número de bits por píxel en el mapa de bits de origen</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Cuando está activado, el mapa de bits de origen se alinea al siguiente byte a un ancho determinado (en píxeles)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Cuando está activado, los datos de mapeo se encuentran en un buffer</td>
+</tr>
+<tr>
+<td>5-7</td>
+<td>Reservado para uso futuro (establecido en cero)</td>
+</tr>
+</tbody>
+</table>
+<p>El número de bits por píxel en el mapa de bits de origen se especifica mediante los 3 bits inferiores del parámetro <code>options</code>.  Puede ser cualquier valor entre 1 y 8, donde un 0 se interpreta como 8.</p>
+<p>Se supone que los píxeles se almacenan en el buffer de origen de forma continua, un byte cada vez, comenzando por los bits más altos del primer byte.</p>
+<p>Si se ha activado el bit 3 del byte de opciones, entonces, tras el parámetro <code>sourceBufferId</code>, debe aparecer un parámetro de 16 bits denominado <code>width</code>.  Este valor se utiliza como recuento de píxeles, tras lo cual el sistema se alineará con el siguiente byte.  Esto resulta útil cuando se trabaja con mapas de bits cuyo ancho no se alinea con un límite de byte.</p>
+<p>Los distintos valores a los que se asignarán los píxeles deben aparecer inmediatamente a continuación en el flujo de comandos, y el número de bits por píxel indicado determina cuántos bytes de valores de asignación se envían (por lo que 1 bit por píxel tendrá 2 valores, 2 bits por píxel tendrán 4 valores, y así sucesivamente).  Si se ha activado el bit 4 del byte de opciones, tras el parámetro <code>width</code> debe aparecer un parámetro de 16 bits denominado <code>mappingDataBufferId</code> de 16 bits.  Este buffer debe contener los datos de mapeo que se utilizarán en lugar de los valores enviados como parte del flujo de comandos.</p>
+<p>Cuando se utiliza un buffer para los datos de mapeo, dicho buffer debe existir, y debe contener un único bloque con, como mínimo, el número de valores necesarios para el número dado de bits por píxel.</p>
+<h2 id="command-80">Comando 80: Establecer un buffer para su uso como llamada de retorno</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 80, eventType;</code></p>
+<p>Establece un buffer que se utilizará como llamada de retorno cuando se active un determinado evento en el VDP.</p>
+<p>La compatibilidad con las llamadas de retorno se añadió en la versión 2.12.0 del VDP y se amplió en la versión 2.15.0.</p>
+<p>El argumento <code>eventType;</code> es un valor de 16 bits que especifica para qué tipo de evento se va a utilizar un buffer de devolución de llamada. Se admiten los siguientes tipos:</p>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Evento</th>
+<th>Causado por</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>VSYNC</td>
+<td>Se ha mostrado un nuevo fotograma de vídeo</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Cambio de modo</td>
+<td>Se ha cambiado el modo de pantalla</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Actualización del teclado *</td>
+<td>Se ha pulsado o soltado una tecla</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Actualización del ratón *</td>
+<td>Se ha detectado un cambio en el ratón (movimiento o pulsación de botón)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Cambio de paleta *</td>
+<td>Se ha modificado una entrada de la paleta utilizando <a href="VDU-Commands.html#vdu-19"><code>VDU 19</code></a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Píxel leído *</td>
+<td>Se ha leído un píxel de la pantalla mediante <a href="System-Commands.html#vdu-23-0-84"><code>VDU 23, 0, &amp;84, x; y;</code></a></td>
+</tr>
+<tr>
+<td>&amp;100-&amp;17F</td>
+<td>Protocolo VDP: a punto de enviar un paquete *</td>
+<td>Indica que se va a enviar un paquete del protocolo VDP a MOS</td>
+</tr>
+<tr>
+<td>&amp;180-&amp;1FF</td>
+<td>Protocolo VDP: paquete enviado *</td>
+<td>Se acaba de enviar un paquete del protocolo VDP a MOS</td>
+</tr>
+</tbody>
+</table>
+<p>* En la versión 2.15.0 de VDP se añadió compatibilidad con eventos de teclado, ratón, cambio de paleta y del protocolo VDP.</p>
+<p>Cuando se produce un evento que tiene uno o más buffers configurados como devoluciones de llamada, dichos buffers se ejecutarán en el orden en que se añadieron como devoluciones de llamada para ese tipo de evento. Añadir el mismo buffer como devolución de llamada para el mismo tipo de evento varias veces no tendrá ningún efecto; solo se invocará una vez cuando se produzca el evento.</p>
+<p>Un buffer permanecerá como llamada de retorno hasta que se elimine o se borre el buffer.  Si deseas que una llamada de retorno sea de «una sola vez» , debes eliminar el buffer de la llamada de retorno una vez que se haya activado.</p>
+<p>En versiones posteriores del VDP se añadirán tipos de eventos de llamada de retorno adicionales.  Es probable que estos incluyan llamadas de retorno para eventos del sistema de audio.</p>
+<p>Las llamadas de retorno registradas para eventos VSYNC se borrarán tras cualquier cambio de modo.  Para garantizar que tus llamadas de retorno VSYNC permanezcan activas tras un cambio de modo, tendrás que volver a registrarlas una vez que se haya producido dicho cambio.  Puedes hacerlo mediante un buffer registrado para responder a eventos de cambio de modo.</p>
+<p>Las funciones de devolución de llamada del teclado, el ratón y la lectura de píxeles se activan cuando el VDP procesa dichos eventos, antes de que intente enviar datos a MOS.  Esto permite que la llamada de retorno pueda modificar los datos antes de que se envíen.</p>
+<h3 id="funciones-de-llamada-de-eventos-de-cambio-de-paleta">Funciones de llamada de eventos de cambio de paleta</h3>
+<p>Si utilizas una función de llamada de eventos de cambio de paleta para derivar otras entradas de paleta, debes tener en cuenta que llamar a <a href="VDU-Commands.html#vdu-19"><code>VDU 19</code></a> desde dentro de tu rutina de función de llamada también activará dicha función, lo que creará un bucle infinito.  Hay varias formas de evitarlo.  La más sencilla es configurar tu paleta derivada utilizando las correspondientes <a href="VDP-Variables.html#palette-entries">variables de entrada de paleta</a>.  Esto no activará la llamada de retorno ni actualizará la <a href="VDP-Variables.html#last-colour">«último color» VDP</a>.  Existen otros métodos que permiten utilizar <code>VDU 19</code> sin provocar un bucle infinito; esto se deja como ejercicio para el lector.</p>
+<h3 id="callbacks-de-eventos-del-protocolo-vdp">Callbacks de eventos del protocolo VDP</h3>
+<p>Los eventos en el rango &amp;100-&amp;1FF están relacionados con el <a href="System-Commands.html#vdp-serial-protocol">protocolo VDP</a>.  La mitad inferior de este rango (&amp;100-&amp;17F) se activará antes de que se envíe un paquete del protocolo VDP a MOS, y la mitad superior (&amp;180-&amp;1FF, se activan después de que se haya recibido un paquete del protocolo VDP procedente de MOS.  Los 7 bits inferiores del tipo de evento corresponden al tipo de paquete del protocolo VDP.</p>
+<p>Estas funciones de devolución de llamada pueden utilizarse para modificar el estado de las variables VDP antes y después de que se envíe un paquete del protocolo VDP.</p>
+<p>Nota: estas funciones de devolución de llamada de eventos del protocolo VDP se activarán independientemente de cómo esté configurado el <a href="#command-4">flujo de salida actual</a>.  Incluso si el flujo de salida se ha desactivado (establecida en <code>-1</code>), las funciones de devolución de llamada de eventos del protocolo VDP se activarán igualmente cuando se envíe un paquete del protocolo VDP.  No obstante, cabe señalar que, dado que el comando para <a href="#command-4">establecer el flujo de salida</a> solo se aplica en el contexto de una llamada al buffer, este comando no puede ser utilizado por las funciones de llamada de retorno para impedir que se envíen paquetes del protocolo VDP, ya que el flujo de salida se restablecerá cuando finalice la llamada de retorno del buffer.</p>
+<p>No obstante, es posible suprimir el envío de un paquete del protocolo VDP desde una función de llamada de retorno del evento «antes del envío» del protocolo VDP estableciendo la variable VDP &amp;103 en cualquier valor, por ejemplo:</p>
+<p><code>VDU 23, 0, &amp;F8, &amp;103; 0;</code></p>
+<p>Si se suprime un paquete de esta forma, no se activará la llamada de retorno correspondiente al evento «paquete enviado».</p>
+<h2 id="comando-81-eliminar-un-buffer-de-una-llamada-de-retorno">Comando 81: Eliminar un buffer de una llamada de retorno</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 81, type;</code></p>
+<p>Elimina un buffer para que no se utilice como llamada de retorno para un determinado tipo de evento.</p>
+<p>La compatibilidad con las llamadas de retorno se añadió en VDP 2.12.0.</p>
+<p>Los tipos son los descritos en <a href="#command-80">comando 80</a>, con la salvedad de que al enviar un tipo de <code>65535</code> se eliminará el buffer de todos los tipos de devolución de llamada.</p>
+<p>Al llamar a este comando con un valor de bufferId igual a <code>65535</code>, se borrarán todas las devoluciones de llamada para el tipo indicado.  Por lo tanto, si deseas borrar todas las devoluciones de llamada para todos los tipos, puedes llamar a este comando con un bufferId igual a <code>65535</code> y un tipo igual a <code>65535</code>.</p>
+<h2 id="comando-128-comando-de-informacion-de-depuracion">Comando 128: Comando de información de depuración</h2>
+<p><code>VDU 23, 0, &amp;A0, bufferId; 128</code></p>
+<p>Este comando es un comando de depuración que mostrará información sobre un buffer en la consola serie USB.  Esto resulta útil con fines de depuración, y puede utilizarse para comprobar el contenido de un buffer después de que se hayan realizado una serie de operaciones sobre él.</p>
+<p>La información mostrada en la consola te indicará cuántos bloques/flujos se almacenan en el <code>bufferId</code>.  Si el buffer contiene una matriz de transformación, dicha matriz se mostrará en un formato legible para el usuario.  En el caso de otros buffers, se enviará a la consola la totalidad del primer bloque o flujo en formato hexadecimal.  Ten en cuenta que se enviará el bloque oflujo, así que ten en cuenta que, si el buffer es grande, se enviarán muchos datos a la consola.</p>
+<p>Antes de la versión 2.10.0 de VDP, este comando solo funcionaba si se utilizaba un VDP compilado con la bandera <code>DEBUG</code> activada. A partir de la versión 2.10.0, este comando funciona sin necesidad de activar las banderas (flags).</p>
+<h2 id="ejemplos">Ejemplos</h2>
+<p>A continuación se muestran algunos ejemplos de cómo se puede utilizar la API de comandos con buffer del VDP para realizar diversas tareas.</p>
+<h3 id="carga-de-una-muestra">Carga de una muestra</h3>
+<p>Los archivos de muestras de sonido pueden ser de gran tamaño, por lo que no resulta práctico enviarlos al VDP en un único paquete.  Incluso con código máquina optimizado, enviar una sola muestra al VDP podría llevar varios segundos.  Esto bloquearía la pantalla e impediría mostrar el progreso al usuario.  Mediante la API de comandos en buffer del VDP, podemos enviar una muestra al VDP en varios paquetes.</p>
+<p>El siguiente ejemplo cargará una muestra de sonido desde un archivo llamado <code>sound.bin</code> y la enviará al VDP.  Las líneas 10-50 preparan todo lo necesario: abren el archivo y obtienen su longitud.  La línea 70 borra el buffer 42 para que esté listo para almacenar la muestra.  El bucle de las líneas 90 a 170 envía la muestra bloque a bloque, añadiendo los datos de la muestra al buffer 42.  Por último, las líneas 200-220 crean la muestra, configuran el canal 1 para utilizarla y, a continuación, la reproducen.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a> 10 blockSize% = 1000
+<a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a> 20 infile% = OPENIN "sound.bin"
+<a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a> 30 length% = EXT#infile%
+<a id="__codelineno-25-4" name="__codelineno-25-4" href="#__codelineno-25-4"></a> 40 PRINT "Sound sample length: "; length%; "bytes"
+<a id="__codelineno-25-5" name="__codelineno-25-5" href="#__codelineno-25-5"></a> 50 remaining% = length%
+<a id="__codelineno-25-6" name="__codelineno-25-6" href="#__codelineno-25-6"></a> 60 REM Load sample data into buffer 42
+<a id="__codelineno-25-7" name="__codelineno-25-7" href="#__codelineno-25-7"></a> 70 VDU 23, 0, &amp;A0, 42; 2       : REM Clear out buffer 42
+<a id="__codelineno-25-8" name="__codelineno-25-8" href="#__codelineno-25-8"></a> 80 PRINT "Loading sample";
+<a id="__codelineno-25-9" name="__codelineno-25-9" href="#__codelineno-25-9"></a> 90 REPEAT
+<a id="__codelineno-25-10" name="__codelineno-25-10" href="#__codelineno-25-10"></a>100   IF remaining% &lt; blockSize% THEN blockSize% = remaining%
+<a id="__codelineno-25-11" name="__codelineno-25-11" href="#__codelineno-25-11"></a>110   remaining% = remaining% - blockSize%
+<a id="__codelineno-25-12" name="__codelineno-25-12" href="#__codelineno-25-12"></a>120   PRINT ".";       : REM Show progress
+<a id="__codelineno-25-13" name="__codelineno-25-13" href="#__codelineno-25-13"></a>130   VDU 23, 0, &amp;A0, 42; 0, blockSize%; : REM Send next blockSize% bytes to buffer 42
+<a id="__codelineno-25-14" name="__codelineno-25-14" href="#__codelineno-25-14"></a>140   FOR i% = 1 TO blockSize%
+<a id="__codelineno-25-15" name="__codelineno-25-15" href="#__codelineno-25-15"></a>150     VDU BGET#infile%
+<a id="__codelineno-25-16" name="__codelineno-25-16" href="#__codelineno-25-16"></a>160   NEXT
+<a id="__codelineno-25-17" name="__codelineno-25-17" href="#__codelineno-25-17"></a>170 UNTIL remaining% = 0
+<a id="__codelineno-25-18" name="__codelineno-25-18" href="#__codelineno-25-18"></a>180 CLOSE #infile%
+<a id="__codelineno-25-19" name="__codelineno-25-19" href="#__codelineno-25-19"></a>190 REM Set buffer 42 to be an 8-bit unsigned sample
+<a id="__codelineno-25-20" name="__codelineno-25-20" href="#__codelineno-25-20"></a>200 VDU 23, 0, &amp;85, 1, 5, 2, 42; 1     : REM Channel is ignored in this command
+<a id="__codelineno-25-21" name="__codelineno-25-21" href="#__codelineno-25-21"></a>210 VDU 23, 0, &amp;85, 1, 4, 8, 42;       : REM Set sample for channel 1 to buffer 42
+<a id="__codelineno-25-22" name="__codelineno-25-22" href="#__codelineno-25-22"></a>220 VDU 23, 0, &amp;85, 1, 0, 100, 750; length% DIV 16;  : REM Play sample on channel 1
+</code></pre></div>
+<p>Ten en cuenta que el código BASIC aquí no es rápido, debido a que tiene que leer el archivo de muestra un byte a la vez.  Esto se debe a que BBC BASIC no ofrece una forma de leer un fragmento de un archivo de una sola vez.  No se trata de una limitación de la API de comandos con buffer del VDP, sino más bien de BBC BASIC.</p>
+<p>Esto se puede optimizar escribiendo una pequeña rutina en código máquina para leer un fragmento del archivo de una sola vez y, a continuación, llamándola desde BASIC.  Esto se deja como ejercicio para el lector.</p>
+<p>Aunque este ejemplo ilustra la carga de una muestra, se puede adaptar fácilmente para cargar un mapa de bits.</p>
+<h3 id="repeticion-de-un-comando">Repetición de un comando</h3>
+<p>Este ejemplo mostrará «Hello » 20 veces.</p>
+<p>Hay que reconocer que se trata de un ejemplo artificial, ya que existe una forma obvia de lograr lo que hace este código en BASIC puro, pero su objetivo es ilustrar la API.  La técnica utilizada aquí puede adaptarse con bastante facilidad a escenarios más complejos.</p>
+<p>Este ejemplo utiliza tres buffers.  El primer buffer se utiliza para imprimir una cadena.  El segundo buffer se utiliza para almacenar un valor que servirá para controlar cuántas veces se llama al buffer de impresión de la cadena.  El tercer buffer se utiliza para llamar al buffer de impresión de la cadena el número de veces necesario, y se va acumulando gradualmente.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a> 10 REM Clear the buffers we're going to use (1-3)
+<a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a> 20 VDU 23, 0, &amp;A0, 1; 2       : REM Clear out buffer 1
+<a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a> 30 VDU 23, 0, &amp;A0, 2; 2       : REM Clear out buffer 2
+<a id="__codelineno-26-4" name="__codelineno-26-4" href="#__codelineno-26-4"></a> 40 VDU 23, 0, &amp;A0, 3; 2       : REM Clear out buffer 3
+<a id="__codelineno-26-5" name="__codelineno-26-5" href="#__codelineno-26-5"></a> 50 VDU 23, 0, &amp;A0, 1; 0, 6;   : REM Send the next 6 bytes to buffer 1
+<a id="__codelineno-26-6" name="__codelineno-26-6" href="#__codelineno-26-6"></a> 60 PRINT "Hello ";            : REM The print will be captured into buffer 1
+<a id="__codelineno-26-7" name="__codelineno-26-7" href="#__codelineno-26-7"></a> 70 REM Create a writable buffer with ID 2, 1 byte long for our iteration counter
+<a id="__codelineno-26-8" name="__codelineno-26-8" href="#__codelineno-26-8"></a> 80 VDU 23, 0, &amp;A0, 2; 3, 1;
+<a id="__codelineno-26-9" name="__codelineno-26-9" href="#__codelineno-26-9"></a> 90 REM set our iteration counter to 20 - adjust (5), set value (2), offset 0, value 20
+<a id="__codelineno-26-10" name="__codelineno-26-10" href="#__codelineno-26-10"></a>100 VDU 23, 0, &amp;A0, 2; 5, 2, 0; 20
+<a id="__codelineno-26-11" name="__codelineno-26-11" href="#__codelineno-26-11"></a>110 REM gradually build up our command buffer in buffer 3
+<a id="__codelineno-26-12" name="__codelineno-26-12" href="#__codelineno-26-12"></a>120 VDU 23, 0, &amp;A0, 3; 0, 6;   : REM 6 bytes for the following "call" command
+<a id="__codelineno-26-13" name="__codelineno-26-13" href="#__codelineno-26-13"></a>130 VDU 23, 0, &amp;A0, 1; 1       : REM Call buffer 1 to print "Hello "
+<a id="__codelineno-26-14" name="__codelineno-26-14" href="#__codelineno-26-14"></a>140 VDU 23, 0, &amp;A0, 3; 0, 10;  : REM 10 bytes for the following "adjust" command
+<a id="__codelineno-26-15" name="__codelineno-26-15" href="#__codelineno-26-15"></a>150 REM Decrement the iteration counter in buffer 2
+<a id="__codelineno-26-16" name="__codelineno-26-16" href="#__codelineno-26-16"></a>160 VDU 23, 0, &amp;A0, 2; 5, 3, 0; -1
+<a id="__codelineno-26-17" name="__codelineno-26-17" href="#__codelineno-26-17"></a>170 VDU 23, 0, &amp;A0, 3; 0, 11;  : REM 11 bytes for the following "conditional call" command
+<a id="__codelineno-26-18" name="__codelineno-26-18" href="#__codelineno-26-18"></a>180 REM If the iteration counter is not zero, then call buffer 3 again
+<a id="__codelineno-26-19" name="__codelineno-26-19" href="#__codelineno-26-19"></a>190 VDU 23, 0, &amp;A0, 3; 6, 0, 2; 0;
+<a id="__codelineno-26-20" name="__codelineno-26-20" href="#__codelineno-26-20"></a>200 REM That's all the commands for buffer 3
+<a id="__codelineno-26-21" name="__codelineno-26-21" href="#__codelineno-26-21"></a>210 REM Now call buffer 3 to execute those commands
+<a id="__codelineno-26-22" name="__codelineno-26-22" href="#__codelineno-26-22"></a>220 VDU 23, 0, &amp;A0, 3; 1
+</code></pre></div>
+<p>Cabe señalar que, una vez ejecutado este código, el contador de iteraciones del buffer con ID 2 se habrá reducido a cero.  Si se vuelve a llamar al buffer 3 en ese momento, el contador volverá a 255 en su primera disminución y, a partir de ahí, contará hacia atrás a partir de ahí, por lo que se observará que el bucle se ejecuta 256 veces.  Para evitarlo, el contador de iteraciones del buffer 2 debe restablecerse al valor deseado antes de volver a llamar al buffer 3.</p>
+<p>Otra cosa a tener en cuenta es que, si se añadieran comandos adicionales al buffer 3 más allá de la llamada condicional final, es probable que el VDP se bloquee, lo cual obviamente no es lo ideal.  Esto ocurriría porque la profundidad de la pila de llamadas (es decir, el número de «llamadas dentro de una llamada») se habrá vuelto demasiado profunda, y el intérprete de comandos del VDP se habrá quedado sin memoria.  Este código funciona tal cual porque la llamada condicional es el último comando del buffer 3; el VDP utiliza un método denominado «optimización de llamada de cola» para evitar tener que volver al llamante.  La llamada se convierte automáticamente en un «salto».  Se trata de una técnica que se utiliza en muchos lenguajes de programación y que conviene conocer.</p>
+<p>Una forma más segura de escribir este código sería utilizar un salto condicional (comando 8) en lugar de una llamada condicional.  Esto evitaría el problema de la profundidad de la pila de llamadas y permitiría colocar comandos adicionales en el buffer 3 después de ese salto.</p>
+<p>Como ejemplo muy sencillo, imagina sustituir el buffer 1 por un buffer que dibuje algo en la pantalla. Esas llamadas de dibujo podrían utilizar posicionamiento relativo, lo que permitiría dibujar patrones repetidos. De hecho, podría hacer cualquier cosa. El objetivo aquí es simplemente ilustrar la técnica.</p>
+<h3 id="un-ejemplo-sencillo-de-restablecer-todos-los-canales-de-audio">Un ejemplo sencillo de «restablecer todos los canales de audio»</h3>
+<p>A veces solo querrás poder llamar muy rápidamente a una rutina para realizar una acción masiva.  Un posible ejemplo de esto es restablecer todos los canales de audio a su estado predeterminado (forma de onda predeterminada y eliminar cualquier envolvente que se haya aplicado).  La API de audio proporciona una llamada para restablecer canales individuales, pero no existe ninguna llamada para restablecerlos todos.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a> 10 REM Clear the buffer we're going to use
+<a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a> 20 resetAllChannels% = 7
+<a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a> 30 VDU 23, 0, &amp;A0, resetAllChannels%; 2       : REM Clear out buffer
+<a id="__codelineno-27-4" name="__codelineno-27-4" href="#__codelineno-27-4"></a> 40 FOR channel = 0 TO 31
+<a id="__codelineno-27-5" name="__codelineno-27-5" href="#__codelineno-27-5"></a> 50   VDU 23, 0, &amp;A0, resetAllChannels%; 0, 5; : REM 5 bytes for the following "reset channel" command
+<a id="__codelineno-27-6" name="__codelineno-27-6" href="#__codelineno-27-6"></a> 60   VDU 23, 0, &amp;85, channel, 10
+<a id="__codelineno-27-7" name="__codelineno-27-7" href="#__codelineno-27-7"></a> 70 NEXT
+<a id="__codelineno-27-8" name="__codelineno-27-8" href="#__codelineno-27-8"></a> 80 REM Call the clear command
+<a id="__codelineno-27-9" name="__codelineno-27-9" href="#__codelineno-27-9"></a> 90 VDU 23, 0, &amp;A0, resetAllChannels%; 1
+</code></pre></div>
+<p>En este ejemplo adoptamos un enfoque sencillo para crear un comando que restablezca todos los canales de audio.  La naturaleza de la API de audio es tal que se puede solicitar el restablecimiento de cualquier canal, incluso si no se ha habilitado, por lo que basta con recorrer en bucle los 32 canales posibles.  Un enfoque alternativo podría haber sido desactivar todos los canales y, a continuación, activar un número predeterminado de canales.</p>
+<p>Una vez enviado un buffer de comandos, este permanecerá en el VDP hasta que se borre dicho buffer.  Esto significa que la llamada a <code>VDU 23, 0, &amp;A0, clearCommand%; 1</code> se puede realizar muchas veces.  Esto puede resultar útil si, por ejemplo, se desea restablecer todos los canales de audio al inicio de un bucle de juego, por ejemplo.</p>
+<p>Es posible escribir una versión más sofisticada de este ejemplo que utilice un bucle en el VDP, en lugar de basarse en el envío de múltiples comandos de «reinicio de canal» .  Eso requeriría el uso de algunos buffers más.  Sin embargo, la realidad de este enfoque es que resulta significativamente más complejo de llevar a cabo y requiere bastante más código BASIC.  Dado que hay mucha memoria libre disponible en el VDP para almacenar comandos, no es necesario preocuparse en exceso por el número de comandos enviados, por lo que, a menudo, un enfoque más sencillo, como el de este ejemplo, resulta, en definitiva, la mejor opción.</p>
+<h3 id="otras-ideas-tecnicas-y-principios">Otras ideas, técnicas y principios</h3>
+<p>Los ejemplos anteriores pretenden ilustrar algunos de los principios sobre cómo se puede utilizar la API de comandos en buffer del VDP. No pretenden ser soluciones completas ni ilustraciones de todo lo que es posible.</p>
+<h4 id="profundidad-de-la-pila">Profundidad de la pila</h4>
+<p>Cabe señalar que el VDP no dispone de una pila de llamadas muy profunda, por lo que es posible quedarse sin espacio en la pila si se tiene un gran número de llamadas anidadas.  (En el momento de redactar este documento, el límite de profundidad parece estar en torno a las 20 llamadas.  Para quienes no entiendan qué significa «profundidad de la pila», un ejemplo de ello sería llamar al buffer 1, que a su vez llama al buffer 2, que a su vez llama al buffer 3 y así sucesivamente, hasta llamar al buffer 20.)  Si se supera el límite de profundidad, el VDP se bloqueará y será necesario pulsar el botón de reinicio.</p>
+<p>Como se ha señalado anteriormente en el ejemplo de «repeat», el VDP utilizará una técnica denominada «optimización de llamadas de cola» para ayudar a evitar o mitigar este problema.  Consiste en que una llamada se convierte automáticamente en un «salto» si es el último comando de un buffer.  Esto evita tener que volver al llamante, lo que elimina la necesidad de iniciar un nuevo intérprete de comandos de la VDU y, por lo tanto, evita el problema de la profundidad de la pila (stack) de llamadas.</p>
+<p>A menudo, el problema de la profundidad de la pila (stack) puede evitarse utilizando un comando «salto» en lugar de un comando «llamada»» (ya que esto tampoco requiere iniciar un nuevo intérprete de comandos de la VDU).  Un salto se diferencia de una llamada en que simplemente cambia la secuencia de comandos que se está ejecutando y no lleva un registro de dónde se le ha llamado.</p>
+<p>La desventaja de utilizar un salto es que su uso excesivo puede dar lugar a «código espagueti», que puede resultar difícil de seguir.  Por lo tanto, se recomienda utilizar los saltos con moderación y recurrir a las llamadas siempre que sea posible.</p>
+<h4 id="uso-de-muchos-bufferes">Uso de muchos bufferes</h4>
+<p>La API utiliza identificadores de buffer de 16 bits para permitir una gran libertad.  Los identificadores de buffer no tienen por qué utilizarse de forma secuencial, por lo que eres libre de utilizar los que prefieras.  Se sugiere que planifiques diferentes rangos de identificadores de buffer para tus propios usos.  Por ejemplo, podrías decidir utilizar los identificadores de buffer &amp;100-&amp;1FF para la gestión de sprites, &amp;200-&amp;2FF para la gestión de sonido y &amp;400-&amp;4FF para la manipulación de datos. Esto depende <em>totalmente</em> de ti.</p>
+<p>Los buffers de comandos pueden ser tan cortos o tan largos como quieras.  A menudo resultará más fácil disponer de muchos buffers cortos para permitir un comportamiento sofisticado.</p>
+<p>El VDP también cuenta con mucha más memoria libre disponible para almacenar comandos y datos que el eZ80, por lo que no es realmente necesario preocuparse en exceso por el número de comandos enviados.  (Actualmente hay 4 megabytes de memoria libre disponible en el VDP para almacenar comandos, muestras de sonido y mapas de bits. La memoria conectada al VDP es, en realidad, un chip de 8 megabytes, y es posible que una versión posterior del software del VDP permita utilizar aún más de esa memoria.)</p>
+<h4 id="codigo-automodificable">Código automodificable</h4>
+<p>Una técnica bastante habitual en la era de los ordenadores domésticos de 8 bits consistía en utilizar código automodificable.  Se trata de que un programa modifique su propio código para lograr algún efecto.  La API de comandos en buffer del VDP permite utilizar esta técnica mediante el comando «ajustar el contenido del buffer».  Por ejemplo, esto podría utilizarse para ajustar las coordenadas que forman parte de una secuencia de comandos para dibujar un mapa de bits, lo que permite dibujar dicho mapa en diferentes ubicaciones de la pantalla.</p>
+<h4 id="tablas-de-salto">Tablas de salto</h4>
+<p>Existen varias formas de implementar tablas de salto utilizando la API de comandos con búfer del VDP.</p>
+<p>Un ejemplo sería asignar un rango de identificadores de búfer para utilizarlos como entradas de la tabla de salto, y emplear el comando «ajustar búfer» para cambiar el byte inferior del identificador de búfer en un comando «salto» o «call» (o una versión «condicional») para que apunte al identificador de buffer de la entrada de la tabla de saltos.</p>
+<p>Una forma alternativa podría ser utilizar el comando «jump with offset» con un desplazamiento avanzado, especificando un bloque dentro de un buffer al que saltar y ajustando dicho bloque según sea necesario.  Esto permitiría crear una tabla de saltos dentro de un único buffer.</p>
+<h4 id="uso-del-flujo-de-salida">Uso del flujo de salida</h4>
+<p>Algunos comandos de la VDU envían paquetes de respuesta de vuelta al MOS que se ejecuta en el eZ80. Estos paquetes pueden capturarse utilizando el comando «set output stream». Esto puede utilizarse para capturar los paquetes de respuesta de un comando.</p>
+<p>Cuando se dispone de un paquete de respuesta capturado, se puede examinar el contenido del buffer para determinar cuál fue la respuesta.  Los valores se pueden extraer del buffer mediante el comando «adjust buffer contents» y utilizarse para modificar otros comandos.</p>
+<p>Por ejemplo, puede que desees averiguar dónde se encuentra la posición del cursor de texto en la pantalla y, a continuación, utilizar esa información para determinar si el cursor de texto debe desplazarse antes de imprimir una nueva salida.</p>
+<p>Hay que tener cuidado al utilizar «set output stream» para asegurarte de que la secuencia de comandos que estás utilizando nogenere más paquetes de respuesta de los que esperas.  Por lo general, es mejor utilizar este comando dentro de una secuencia de comandos almacenada en el buffer, ya que así se garantiza que el flujo de salida se restablezca a su valor original una vez que la secuencia de comandos almacenada en el buffer haya finalizado.</p>
+<p>Si utilizas este comando como parte de una secuencia más larga, se recomienda utilizar el comando «set output stream» para restablecer el flujo de salida a su valor original (utilizando un ID de buffer de 0) una vez que hayas capturado el paquete de respuesta que te interesa.</p>
+<p>Ten en cuenta que, en la actualidad, el número de comandos que envían paquetes de respuesta es muy limitado, por lo que esta técnica no resulta tan útil como podría serlo. Es probable que esto cambie en el futuro.</p>
+<p>También hay que tener en cuenta que los paquetes de respuesta se escribirán de forma secuencial en el flujo de salida.  No existe ningún mecanismo para controlar en qué punto del flujo de salida se escribe un paquete de respuesta.  Esto significa que, si estás capturando paquetes de respuesta, deberás tener cuidado de asegurarte de que los paquetes de respuesta que te interesan no se entremezclen con otros paquetes de respuesta que no te interesan.  Se recomienda borrar y volver a crear un buffer antes de capturar paquetes de respuesta.</p>
+<h4 id="usa-tu-imaginacion">¡Usa tu imaginación!</h4>
+<p>Como se puede observar, al disponer de secuencias de comandos que pueden ajustar el contenido de los buffers y llamar de forma condicional a otras secuencias de comandos, es posible crear comportamientos bastante sofisticados.  En la práctica, dispones de un ordenador programable dentro del VDP.</p>
+<p>Depende de tu imaginación cómo se puede utilizar exactamente la API.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.instant", "navigation.top", "search.suggest", "search.highlight", "content.tabs.link", "content.code.annotate", "content.code.copy", "content.footnote.tooltips", "content.action.edit"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
