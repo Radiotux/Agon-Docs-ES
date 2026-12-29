@@ -1,4 +1,4 @@
-# Documentación de Agon Plataforma (Español)
+# Documentación de Agon Comunity (Español)
 
 Traducción al español de la documentación comunitaria para **Agon Light**, **Olimex Agon Light 2** y **Agon Console8** (incluyendo MOS, VDP, GPIO y BBC BASIC).
 
